@@ -4,15 +4,15 @@
 
 ## 每日要闻
 
-2026-11-27，完整列表见 [news/news_digest.md](news/news_digest.md)。
+2026-11-28，完整列表见 [news/news_digest.md](news/news_digest.md)。
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
-| 1 | [美股三大股指创下逾一年来最佳单周表现，AI乐观情绪全面回潮](news/2026/2026-11-27.md#news-1) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-best-week-in-over-a-year-as-ai-optimism-makes-comeback/cNb6EtcR9VK?.tsrc=rss) | 2026-11-27 16:29 | 利好 | DIA IVV QQQ SPY TSLA VOO |
-| 2 | [美拟议关税清单豁免芯片与服务器，台积电等半导体股走高](news/2026/2026-11-27.md#news-2) | [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-climb-1-84-194609822.html?.tsrc=rss) | 2026-11-27 14:46 | 利好 | AMD NVDA QCOM QQQ TSM |
-| 3 | [黄仁勋下周赴国会听证，英伟达近期剧震后出现逢低买入信号](news/2026/2026-11-27.md#news-3) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/nvda-stock-hit-bottom-jensen-haung-congress/cNRRYXMR9Vp?.tsrc=rss) | 2026-11-28 00:31 | 中性 | MAGS NVDA QQQ VGT |
-| 4 | [优步收购Delivery Hero跨过关键门槛，已锁定87%股权](news/2026/2026-11-27.md#news-4) | [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/uber-moves-closer-delivery-hero-163636526.html?.tsrc=rss) | 2026-11-27 11:36 | 利好 | UBER |
-| 5 | [通胀压力下消费者寻求性价比，零售商对黑五销售维持乐观](news/2026/2026-11-27.md#news-5) | [CNBC Top News](https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html) | 2026-11-27 17:00 | 中性 | COST HD SPY WMT |
+| 1 | [美股迎来一年多来最佳单周表现，AI乐观情绪重燃](news/2026/2026-11-28.md#news-1) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-best-week-in-over-a-year-as-ai-optimism-makes-comeback/cNb6EtcR9VK?.tsrc=rss) | 2026-11-27 16:29 | 利好 | DIA QQQ SPY TSLA |
+| 2 | [万事达卡数据：美国黑色星期五零售额同比增长5.8%](news/2026/2026-11-28.md#news-2) | [Yahoo Finance](https://finance.yahoo.com/media-advertising/articles/mastercard-spendingpulse-tech-takes-center-180000655.html?.tsrc=rss) | 2026-11-28 13:00 | 利好 | COST MA SPY WMT |
+| 3 | [迈克尔·伯里平仓纳斯达克空单，转向全面看多](news/2026/2026-11-28.md#news-3) | [Yahoo Finance](https://247wallst.com/investing/2026/11/28/the-big-long-michael-burry-closes-nasdaq-100-short-says-his-portfolio-is-now-almost-entirely-long/?.tsrc=rss) | 2026-11-28 10:55 | 利好 | QQQ SPY |
+| 4 | [英伟达CEO黄仁勋赴国会山，特斯拉引领反弹](news/2026/2026-11-28.md#news-4) | [Yahoo Finance](https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures%3A-what-to-do.html?.tsrc=rss) | 2026-11-28 09:13 | 中性 | NVDA QQQ TSLA |
+| 5 | [SpaceX与甲骨文信用违约违约成本创新高，债市按垃圾债计价](news/2026/2026-11-28.md#news-5) | [Yahoo Finance](https://247wallst.com/investing/2026/11/28/the-cost-of-insuring-spacex-and-oracle-against-default-just-hit-record-highs-wall-street-is-pricing-their-debt-like-junk/?.tsrc=rss) | 2026-11-28 11:07 | 利空 | ORCL |
 
 ## 宏观数据
 
