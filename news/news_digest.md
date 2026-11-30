@@ -2,6 +2,11 @@
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
+| 1 | [特斯拉与 SpaceX 接近达成合并协议，股东可能要求 20% 溢价](2026/2026-11-29.md#news-1) | [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/tesla-shareholders-may-demand-20-054018122.html?.tsrc=rss) | 2026-11-30 00:40 | 利好 | SPCX TSLA |
+| 2 | [本周美股聚焦：黄仁勋国会听证、就业报告及 Salesforce 财报](2026/2026-11-29.md#news-2) | [Yahoo Finance](https://finance.yahoo.com/m/49cdfa98-ff1c-364c-a9c2-839dbb49c988/jobs-report%2C-huang%E2%80%99s.html?.tsrc=rss) | 2026-11-29 14:00 | 不确定 | CRM NVDA QQQ SPY |
+| 3 | [美股三大股指期货延续反弹趋势，大盘经历大涨后迎多重考验](2026/2026-11-29.md#news-3) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-build-on-thanksgiving-rally-as-nvidia-hearing-jobs-report-loom-tsla-spcx-mrk-jnj-abbv-ma-stocks-in-focus/cNREUrOR9n8?.tsrc=rss) | 2026-11-29 20:51 | 利好 | DIA IVV QQQ SPY VOO |
+| 4 | [美国扩大先进 AI 芯片出口管制，限制向东南亚及中东转运](2026/2026-11-29.md#news-4) | [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/asian-stocks-caught-between-u-052755824.html?.tsrc=rss) | 2026-11-30 00:27 | 利空 | AMD AVGO NVDA QCOM TSM |
+| 5 | [英国拟探讨让 Netflix 和 Amazon Prime 订阅用户缴纳 BBC 许可费](2026/2026-11-29.md#news-5) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/nflx-amzn-dis-skyd-stocks-uk-bbc-license-fee-streaming-subscribers/cNR4TWWR9nw?.tsrc=rss) | 2026-11-29 23:44 | 利空 | AMZN NFLX |
 | 1 | [美股迎来一年多来最佳单周表现，AI乐观情绪重燃](2026/2026-11-28.md#news-1) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-best-week-in-over-a-year-as-ai-optimism-makes-comeback/cNb6EtcR9VK?.tsrc=rss) | 2026-11-27 16:29 | 利好 | DIA QQQ SPY TSLA |
 | 2 | [万事达卡数据：美国黑色星期五零售额同比增长5.8%](2026/2026-11-28.md#news-2) | [Yahoo Finance](https://finance.yahoo.com/media-advertising/articles/mastercard-spendingpulse-tech-takes-center-180000655.html?.tsrc=rss) | 2026-11-28 13:00 | 利好 | COST MA SPY WMT |
 | 3 | [迈克尔·伯里平仓纳斯达克空单，转向全面看多](2026/2026-11-28.md#news-3) | [Yahoo Finance](https://247wallst.com/investing/2026/11/28/the-big-long-michael-burry-closes-nasdaq-100-short-says-his-portfolio-is-now-almost-entirely-long/?.tsrc=rss) | 2026-11-28 10:55 | 利好 | QQQ SPY |
