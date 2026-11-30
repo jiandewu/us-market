@@ -24,7 +24,7 @@
 | 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-11-25 | 4.61 | 4.63 |
 | 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-11-25 | 4.85 | 4.91 |
 | 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-11-27 | 0.25 | 0.24 |
-| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-11-26 | 26.80 | 28.29 |
+| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-11-27 | 23.81 | 26.80 |
 | WTI 原油价格 | [DCOILWTICO](https://fred.stlouisfed.org/series/DCOILWTICO) | 日 | 2026-11-24 | 82.24 | 81.42 |
 | 广义美元指数 | [DTWEXBGS](https://fred.stlouisfed.org/series/DTWEXBGS) | 日 | 2026-11-20 | 123.5978 | 123.5253 |
 | 首次申请失业救济人数 | [ICSA](https://fred.stlouisfed.org/series/ICSA) | 周 | 2026-11-21 | 189000 | 202000 |
@@ -67,6 +67,13 @@
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-11-30 14:27 | XOM | ExxonMobil Holdings Corp | [4](https://www.sec.gov/Archives/edgar/data/2115436/000211543626000052/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-11-30 14:24 | XOM | ExxonMobil Holdings Corp | [4](https://www.sec.gov/Archives/edgar/data/2115436/000211543626000050/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-11-30 14:22 | XOM | ExxonMobil Holdings Corp | [4](https://www.sec.gov/Archives/edgar/data/2115436/000211543626000048/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-11-30 14:21 | XOM | ExxonMobil Holdings Corp | [4](https://www.sec.gov/Archives/edgar/data/2115436/000211543626000046/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-11-30 12:54 | CAT | CATERPILLAR INC | [4](https://www.sec.gov/Archives/edgar/data/18230/000110465926132719/xslF345X06/tm2630771-3_4seq1.xml) | 内部人交易 |
+| 2026-11-30 12:53 | CAT | CATERPILLAR INC | [4](https://www.sec.gov/Archives/edgar/data/18230/000110465926132718/xslF345X06/tm2630771-2_4seq1.xml) | 内部人交易 |
+| 2026-11-30 12:53 | CAT | CATERPILLAR INC | [4](https://www.sec.gov/Archives/edgar/data/18230/000110465926132717/xslF345X06/tm2630771-1_4seq1.xml) | 内部人交易 |
 | 2026-11-27 13:24 | KO | COCA COLA CO | [144](https://www.sec.gov/Archives/edgar/data/21344/000195004726011581/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
 | 2026-11-27 13:06 | AAPL | Apple Inc. | [144](https://www.sec.gov/Archives/edgar/data/320193/000195004726011560/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
 | 2026-11-27 13:02 | QCOM | QUALCOMM INC/DE | [144](https://www.sec.gov/Archives/edgar/data/804328/000195004726011557/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
@@ -75,10 +82,3 @@
 | 2026-11-25 18:30 | AAPL | Apple Inc. | [4](https://www.sec.gov/Archives/edgar/data/320193/000114036126045775/xslF345X06/form4.xml) | 内部人交易 |
 | 2026-11-25 18:01 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000206/xslF345X06/form4.xml) | 内部人交易 |
 | 2026-11-25 16:23 | WMT | Walmart Inc. | [4](https://www.sec.gov/Archives/edgar/data/104169/000211064326000023/xslF345X06/wk-form4_1795641814.xml) | 内部人交易 |
-| 2026-11-25 16:18 | HD | HOME DEPOT, INC. | [4](https://www.sec.gov/Archives/edgar/data/354950/000035495026000192/xslF345X06/wk-form4_1795641486.xml) | 内部人交易 |
-| 2026-11-25 16:17 | HD | HOME DEPOT, INC. | [4](https://www.sec.gov/Archives/edgar/data/354950/000035495026000191/xslF345X06/wk-form4_1795641444.xml) | 内部人交易 |
-| 2026-11-25 16:07 | V | VISA INC. | [4](https://www.sec.gov/Archives/edgar/data/1403161/000140316126000162/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-11-25 16:05 | V | VISA INC. | [4](https://www.sec.gov/Archives/edgar/data/1403161/000140316126000160/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-11-25 16:03 | AAPL | Apple Inc. | [144](https://www.sec.gov/Archives/edgar/data/320193/000195004726011519/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
-| 2026-11-25 16:00 | HD | HOME DEPOT, INC. | [144](https://www.sec.gov/Archives/edgar/data/354950/000195004726011515/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
-| 2026-11-25 13:44 | BAC | BANK OF AMERICA CORP /DE/ | [4](https://www.sec.gov/Archives/edgar/data/70858/000007085826000609/xslF345X06/primary_doc.xml) | 内部人交易 |
