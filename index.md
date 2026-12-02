@@ -20,11 +20,11 @@
 
 | 指标 | FRED | 频率 | 最新日期 | 最新值 | 前值 |
 |---|---|---|---|---|---|
-| 联邦基金有效利率 | [DFF](https://fred.stlouisfed.org/series/DFF) | 日 | 2026-11-27 | 3.88 | 3.88 |
-| 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-11-27 | 4.69 | 4.61 |
-| 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-11-27 | 4.94 | 4.85 |
+| 联邦基金有效利率 | [DFF](https://fred.stlouisfed.org/series/DFF) | 日 | 2026-11-30 | 3.89 | 3.88 |
+| 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-11-30 | 4.74 | 4.69 |
+| 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-11-30 | 4.93 | 4.94 |
 | 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-11-30 | 0.19 | 0.25 |
-| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-11-27 | 23.81 | 26.80 |
+| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-11-30 | 21.96 | 23.81 |
 | WTI 原油价格 | [DCOILWTICO](https://fred.stlouisfed.org/series/DCOILWTICO) | 日 | 2026-11-24 | 82.24 | 81.42 |
 | 广义美元指数 | [DTWEXBGS](https://fred.stlouisfed.org/series/DTWEXBGS) | 日 | 2026-11-27 | 123.9881 | 124.1034 |
 | 首次申请失业救济人数 | [ICSA](https://fred.stlouisfed.org/series/ICSA) | 周 | 2026-11-21 | 189000 | 202000 |
@@ -42,6 +42,8 @@
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-01 16:28 | JNJ | JOHNSON & JOHNSON | [8-K](https://www.sec.gov/Archives/edgar/data/200406/000020040626000201/jnj-20261201.htm) | Reg FD 披露；财务报表和附件 |
+| 2026-12-01 16:06 | LIN | LINDE PLC | [8-K](https://www.sec.gov/Archives/edgar/data/1707925/000119312526483696/d127082d8k.htm) | 签订重大协议；新增债务；财务报表和附件 |
 | 2026-11-30 16:08 | WMT | Walmart Inc. | [10-Q](https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm) | 季报 |
 | 2026-11-25 16:30 | AXP | AMERICAN EXPRESS CO | [8-K](https://www.sec.gov/Archives/edgar/data/4962/000000496226000440/axp-20261125.htm) | 董事或高管变动 |
 | 2026-11-25 12:16 | INTU | INTUIT INC. | [DEF 14A](https://www.sec.gov/Archives/edgar/data/896878/000089687826000053/intu-20261125.htm) | 股东大会委托书 |
@@ -60,25 +62,23 @@
 | 2026-11-20 16:30 | ORCL | ORACLE CORP | [8-K](https://www.sec.gov/Archives/edgar/data/1341439/000119312526470351/orcl-20261118.htm) | 股东投票结果 |
 | 2026-11-20 16:21 | HD | HOME DEPOT, INC. | [10-Q](https://www.sec.gov/Archives/edgar/data/354950/000162828026075287/hd-20261101.htm) | 季报 |
 | 2026-11-20 16:19 | AMD | ADVANCED MICRO DEVICES INC | [8-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000218/amd-20261118.htm) | 章程修订；财务报表和附件 |
-| 2026-11-20 16:01 | MS | MORGAN STANLEY | [8-K](https://www.sec.gov/Archives/edgar/data/895421/000089542126000358/ms-20261120.htm) | 其他事件；财务报表和附件 |
-| 2026-11-19 17:26 | INTU | INTUIT INC. | [8-K](https://www.sec.gov/Archives/edgar/data/896878/000119312526468834/d182669d8k.htm) | 签订重大协议；其他事件；财务报表和附件 |
 
 ## 最新内部人交易（Form 3/4/144）
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-01 17:58 | MSFT | MICROSOFT CORP | [4](https://www.sec.gov/Archives/edgar/data/789019/000078901926000240/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-01 17:58 | MSFT | MICROSOFT CORP | [4](https://www.sec.gov/Archives/edgar/data/789019/000078901926000239/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-01 16:54 | WMT | Walmart Inc. | [144](https://www.sec.gov/Archives/edgar/data/104169/000195724426000020/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
+| 2026-12-01 16:34 | WMT | Walmart Inc. | [4](https://www.sec.gov/Archives/edgar/data/104169/000178119826000010/xslF345X06/wk-form4_1796160851.xml) | 内部人交易 |
+| 2026-12-01 16:28 | PLTR | Palantir Technologies Inc. | [144](https://www.sec.gov/Archives/edgar/data/1321655/000195004726011699/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
+| 2026-12-01 16:27 | PLTR | Palantir Technologies Inc. | [144](https://www.sec.gov/Archives/edgar/data/1321655/000195004726011697/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
+| 2026-12-01 16:14 | V | VISA INC. | [144](https://www.sec.gov/Archives/edgar/data/1403161/000196430626000527/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
+| 2026-12-01 16:03 | GS | GOLDMAN SACHS GROUP INC | [4](https://www.sec.gov/Archives/edgar/data/886982/000191038826000018/xslF345X06/wk-form4_1796159003.xml) | 内部人交易 |
+| 2026-12-01 16:01 | GOOGL | Alphabet Inc. | [144](https://www.sec.gov/Archives/edgar/data/1652044/000192109426001265/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
+| 2026-12-01 12:37 | CRCL | Circle Internet Group, Inc. | [144](https://www.sec.gov/Archives/edgar/data/1876042/000195917326008434/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
+| 2026-12-01 12:35 | KO | COCA COLA CO | [4](https://www.sec.gov/Archives/edgar/data/21344/000002134426000179/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-01 10:58 | CRCL | Circle Internet Group, Inc. | [144](https://www.sec.gov/Archives/edgar/data/1876042/000195917326008417/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
 | 2026-11-30 21:07 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526482552/xslF345X06/ownership.xml) | 内部人交易 |
 | 2026-11-30 21:06 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526482550/xslF345X06/ownership.xml) | 内部人交易 |
 | 2026-11-30 21:06 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526482548/xslF345X06/ownership.xml) | 内部人交易 |
-| 2026-11-30 21:06 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526482547/xslF345X06/ownership.xml) | 内部人交易 |
-| 2026-11-30 21:06 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526482545/xslF345X06/ownership.xml) | 内部人交易 |
-| 2026-11-30 21:06 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526482544/xslF345X06/ownership.xml) | 内部人交易 |
-| 2026-11-30 18:30 | AAPL | Apple Inc. | [4](https://www.sec.gov/Archives/edgar/data/320193/000114036126046128/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-11-30 17:53 | XOM | ExxonMobil Holdings Corp | [4](https://www.sec.gov/Archives/edgar/data/2115436/000211543626000054/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-11-30 16:53 | QCOM | QUALCOMM INC/DE | [4](https://www.sec.gov/Archives/edgar/data/804328/000080432826000141/xslF345X06/edgardoc.xml) | 内部人交易 |
-| 2026-11-30 16:38 | CRCL | Circle Internet Group, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000318/xslF345X06/wk-form4_1796074680.xml) | 内部人交易 |
-| 2026-11-30 16:00 | META | Meta Platforms, Inc. | [144](https://www.sec.gov/Archives/edgar/data/1326801/000192109426001260/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
-| 2026-11-30 14:27 | XOM | ExxonMobil Holdings Corp | [4](https://www.sec.gov/Archives/edgar/data/2115436/000211543626000052/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-11-30 14:24 | XOM | ExxonMobil Holdings Corp | [4](https://www.sec.gov/Archives/edgar/data/2115436/000211543626000050/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-11-30 14:22 | XOM | ExxonMobil Holdings Corp | [4](https://www.sec.gov/Archives/edgar/data/2115436/000211543626000048/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-11-30 14:21 | XOM | ExxonMobil Holdings Corp | [4](https://www.sec.gov/Archives/edgar/data/2115436/000211543626000046/xslF345X06/form4.xml) | 内部人交易 |
