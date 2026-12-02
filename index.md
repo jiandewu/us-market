@@ -4,19 +4,19 @@
 
 ## 每日要闻
 
-2026-11-29，完整列表见 [news/news_digest.md](news/news_digest.md)。
+2026-12-01，完整列表见 [news/news_digest.md](news/news_digest.md)。
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
-| 1 | [特斯拉与 SpaceX 接近达成合并协议，股东可能要求 20% 溢价](news/2026/2026-11-29.md#news-1) | [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/tesla-shareholders-may-demand-20-054018122.html?.tsrc=rss) | 2026-11-30 00:40 | 利好 | SPCX TSLA |
-| 2 | [本周美股聚焦：黄仁勋国会听证、就业报告及 Salesforce 财报](news/2026/2026-11-29.md#news-2) | [Yahoo Finance](https://finance.yahoo.com/m/49cdfa98-ff1c-364c-a9c2-839dbb49c988/jobs-report%2C-huang%E2%80%99s.html?.tsrc=rss) | 2026-11-29 14:00 | 不确定 | CRM NVDA QQQ SPY |
-| 3 | [美股三大股指期货延续反弹趋势，大盘经历大涨后迎多重考验](news/2026/2026-11-29.md#news-3) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-build-on-thanksgiving-rally-as-nvidia-hearing-jobs-report-loom-tsla-spcx-mrk-jnj-abbv-ma-stocks-in-focus/cNREUrOR9n8?.tsrc=rss) | 2026-11-29 20:51 | 利好 | DIA IVV QQQ SPY VOO |
-| 4 | [美国扩大先进 AI 芯片出口管制，限制向东南亚及中东转运](news/2026/2026-11-29.md#news-4) | [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/asian-stocks-caught-between-u-052755824.html?.tsrc=rss) | 2026-11-30 00:27 | 利空 | AMD AVGO NVDA QCOM TSM |
-| 5 | [英国拟探讨让 Netflix 和 Amazon Prime 订阅用户缴纳 BBC 许可费](news/2026/2026-11-29.md#news-5) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/nflx-amzn-dis-skyd-stocks-uk-bbc-license-fee-streaming-subscribers/cNR4TWWR9nw?.tsrc=rss) | 2026-11-29 23:44 | 利空 | AMZN NFLX |
+| 1 | [“股神”沃伦·巴菲特逝世，享年96岁](news/2026/2026-12-01.md#news-1) | [CNBC Markets](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html) | 2026-12-01 20:10 | 不确定 | BRK-B |
+| 2 | [美国10月职位空缺增至774万，创两年多新高](news/2026/2026-12-01.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html) | 2026-12-01 12:01 | 利空 | DIA QQQ SPY |
+| 3 | [参议院银行委员会主席拟强制拉特尼克就英伟达调查出庭作证](news/2026/2026-12-01.md#news-3) | [CNBC Top News](https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html) | 2026-12-01 23:20 | 利空 | AMD AVGO NVDA |
+| 4 | [Uber在旧金山湾区启动完全无人驾驶自动驾驶出租车测试](news/2026/2026-12-01.md#news-4) | [Yahoo Finance](https://finance.yahoo.com/technology/articles/uber-uber-starts-fully-driverless-031445791.html?.tsrc=rss) | 2026-12-01 22:14 | 利好 | GOOGL TSLA UBER |
+| 5 | [瑞银升评高盛至“买入”，称企业加速并购潮拉开序幕](news/2026/2026-12-01.md#news-5) | [Yahoo Finance](https://www.tikr.com/blog/ubs-says-the-shot-clock-on-ma-has-begun-thats-great-news-for-goldman-sachs?ref=yahoofinance&tlnk=yf-261202-rp7fh4qq&.tsrc=rss) | 2026-12-02 05:35 | 利好 | GS JPM MS |
 
 ## 宏观数据
 
-**AI 解读（2026-11-27）**：11月25日与26日联邦基金有效利率均持平于3.88%。美债收益率在11月25日有所下行，10年期美债收益率降至4.85%（变动-6个基点），2年期降至4.61%（变动-2个基点），11月27日10年与2年期利差升至0.25个基点。VIX波动率指数在11月25日升至28.29后于26日回落至26.80（下降5.27%），反映长假期间市场恐慌情绪略有释放。
+**AI 解读（2026-12-01）**：11月27日数据显示，美债收益率显著走高，10年期美债收益率上行9个基点至4.94%，2年期美债收益率上升8基点至4.69%；联邦基金有效利率维持在3.88%。广义美元指数在11月23日至27日期间呈震荡走势，27日收于123.9881。11月30日10年减2年期美债利差收窄6个基点至0.19%，显示收益率曲线平坦化压力。
 
 | 指标 | FRED | 频率 | 最新日期 | 最新值 | 前值 |
 |---|---|---|---|---|---|
