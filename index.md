@@ -4,15 +4,15 @@
 
 ## 每日要闻
 
-2026-12-01，完整列表见 [news/news_digest.md](news/news_digest.md)。
+2026-12-02，完整列表见 [news/news_digest.md](news/news_digest.md)。
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
-| 1 | [“股神”沃伦·巴菲特逝世，享年96岁](news/2026/2026-12-01.md#news-1) | [CNBC Markets](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html) | 2026-12-01 20:10 | 不确定 | BRK-B |
-| 2 | [美国10月职位空缺增至774万，创两年多新高](news/2026/2026-12-01.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html) | 2026-12-01 12:01 | 利空 | DIA QQQ SPY |
-| 3 | [参议院银行委员会主席拟强制拉特尼克就英伟达调查出庭作证](news/2026/2026-12-01.md#news-3) | [CNBC Top News](https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html) | 2026-12-01 23:20 | 利空 | AMD AVGO NVDA |
-| 4 | [Uber在旧金山湾区启动完全无人驾驶自动驾驶出租车测试](news/2026/2026-12-01.md#news-4) | [Yahoo Finance](https://finance.yahoo.com/technology/articles/uber-uber-starts-fully-driverless-031445791.html?.tsrc=rss) | 2026-12-01 22:14 | 利好 | GOOGL TSLA UBER |
-| 5 | [瑞银升评高盛至“买入”，称企业加速并购潮拉开序幕](news/2026/2026-12-01.md#news-5) | [Yahoo Finance](https://www.tikr.com/blog/ubs-says-the-shot-clock-on-ma-has-begun-thats-great-news-for-goldman-sachs?ref=yahoofinance&tlnk=yf-261202-rp7fh4qq&.tsrc=rss) | 2026-12-02 05:35 | 利好 | GS JPM MS |
+| 1 | [Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms](news/2026/2026-12-02.md#news-1) | [CNBC Economy](https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html) | 2026-12-02 21:44 | 不确定 |  |
+| 2 | [Private companies added 76,000 jobs in November, close to expectations](news/2026/2026-12-02.md#news-2) | [CNBC Economy](https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html) | 2026-12-02 10:25 | 不确定 |  |
+| 3 | [Salesforce stock sinks 10% on weak earnings and revenue forecast](news/2026/2026-12-02.md#news-3) | [CNBC Top News](https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html) | 2026-12-03 04:16 | 不确定 |  |
+| 4 | [Snowflake pops 10% on Q3 revenue beat, strong forecast](news/2026/2026-12-02.md#news-4) | [CNBC Top News](https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html) | 2026-12-02 16:37 | 不确定 |  |
+| 5 | [Billionaires plan to double down on moonshots and stocks: New UBS survey](news/2026/2026-12-02.md#news-5) | [CNBC Top News](https://www.cnbc.com/2026/12/03/billionaires-plan-to-double-down-on-stocks-and-infrastructure.html) | 2026-12-03 05:28 | 不确定 |  |
 
 ## 宏观数据
 
