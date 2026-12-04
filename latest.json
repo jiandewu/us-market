@@ -1,22 +1,22 @@
 {
- "date": "2026-12-02",
- "updated": "2026-12-03T16:30:25+00:00",
- "summary": "",
+ "date": "2026-12-03",
+ "updated": "2026-12-04T13:26:21+00:00",
+ "summary": "今日美股盘前承压，科技股受 OpenAI 营收不及预期的传闻以及英伟达 CEO 参议院听证会后的政策监管隐忧打压。同时，市场正密切关注即将公布的非农就业报告，期权市场则现年终追涨押注。",
  "items": [
   {
-   "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
-   "impact": "不确定",
-   "url": "news/2026/2026-12-02.html#news-1"
+   "title": "OpenAI 营收传闻不及内部目标，全球 AI 芯片及云服务股票下挫",
+   "impact": "利空",
+   "url": "news/2026/2026-12-03.html#news-1"
   },
   {
-   "title": "Private companies added 76,000 jobs in November, close to expectations",
-   "impact": "不确定",
-   "url": "news/2026/2026-12-02.html#news-2"
+   "title": "英伟达 CEO 黄仁勋出席国会听证会，芯片出海审查风险悬加",
+   "impact": "利空",
+   "url": "news/2026/2026-12-03.html#news-2"
   },
   {
-   "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+   "title": "美国11月非农就业报告即将公布，市场紧盯美联储降息政策轨迹",
    "impact": "不确定",
-   "url": "news/2026/2026-12-02.html#news-3"
+   "url": "news/2026/2026-12-03.html#news-3"
   }
  ],
  "macro": [

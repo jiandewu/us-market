@@ -4,19 +4,19 @@
 
 ## 每日要闻
 
-2026-12-02，完整列表见 [news/news_digest.md](news/news_digest.md)。
+2026-12-03，完整列表见 [news/news_digest.md](news/news_digest.md)。
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
-| 1 | [Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms](news/2026/2026-12-02.md#news-1) | [CNBC Economy](https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html) | 2026-12-02 21:44 | 不确定 |  |
-| 2 | [Private companies added 76,000 jobs in November, close to expectations](news/2026/2026-12-02.md#news-2) | [CNBC Economy](https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html) | 2026-12-02 10:25 | 不确定 |  |
-| 3 | [Salesforce stock sinks 10% on weak earnings and revenue forecast](news/2026/2026-12-02.md#news-3) | [CNBC Top News](https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html) | 2026-12-03 04:16 | 不确定 |  |
-| 4 | [Snowflake pops 10% on Q3 revenue beat, strong forecast](news/2026/2026-12-02.md#news-4) | [CNBC Top News](https://www.cnbc.com/2026/12/02/snowflake-snow-q3-earnings-report-2027.html) | 2026-12-02 16:37 | 不确定 |  |
-| 5 | [Billionaires plan to double down on moonshots and stocks: New UBS survey](news/2026/2026-12-02.md#news-5) | [CNBC Top News](https://www.cnbc.com/2026/12/03/billionaires-plan-to-double-down-on-stocks-and-infrastructure.html) | 2026-12-03 05:28 | 不确定 |  |
+| 1 | [OpenAI 营收传闻不及内部目标，全球 AI 芯片及云服务股票下挫](news/2026/2026-12-03.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html) | 2026-12-04 05:35 | 利空 | AMD AVGO MSFT NVDA QQQ |
+| 2 | [英伟达 CEO 黄仁勋出席国会听证会，芯片出海审查风险悬加](news/2026/2026-12-03.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html) | 2026-12-03 17:08 | 利空 | NVDA QQQ SPY |
+| 3 | [美国11月非农就业报告即将公布，市场紧盯美联储降息政策轨迹](news/2026/2026-12-03.md#news-3) | [CNBC Top News](https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html) | 2026-12-03 16:28 | 不确定 | DIA QQQ SPY |
+| 4 | [期权市场大额看涨押注增加，交易员博弈美股年终冲刺行情](news/2026/2026-12-03.md#news-4) | [CNBC Top News](https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html) | 2026-12-03 23:57 | 利好 | QQQ SPY |
+| 5 | [高盛上调美光科技评级至买入，看好估值修复与长期增长潜力](news/2026/2026-12-03.md#news-5) | [Yahoo Finance](https://www.tikr.com/blog/micron-has-slid-since-its-june-high-why-goldman-sachs-finally-sees-45-upside?ref=yahoofinance&tlnk=yf-261204-82495mjx&.tsrc=rss) | 2026-12-04 05:05 | 利好 | MU NVDA |
 
 ## 宏观数据
 
-**AI 解读（2026-12-01）**：11月27日数据显示，美债收益率显著走高，10年期美债收益率上行9个基点至4.94%，2年期美债收益率上升8基点至4.69%；联邦基金有效利率维持在3.88%。广义美元指数在11月23日至27日期间呈震荡走势，27日收于123.9881。11月30日10年减2年期美债利差收窄6个基点至0.19%，显示收益率曲线平坦化压力。
+**AI 解读（2026-12-03）**：12月1日，10年期美债收益率上升13个基点至5.06%，2年期收益率上升10个基点至4.84%，利差稍扩至0.22%；WTI原油在经历连续回调后于12月1日单日大涨4.77%至86.72美元。截至11月28日当周，首次申请失业救济人数降至18.1万人；VIX波动率指数连日走低至18.38。高企的长端美债收益率与反弹的原油价格反映出通胀及利率端的压制压力。
 
 | 指标 | FRED | 频率 | 最新日期 | 最新值 | 前值 |
 |---|---|---|---|---|---|

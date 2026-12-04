@@ -2,6 +2,11 @@
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
+| 1 | [OpenAI 营收传闻不及内部目标，全球 AI 芯片及云服务股票下挫](2026/2026-12-03.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html) | 2026-12-04 05:35 | 利空 | AMD AVGO MSFT NVDA QQQ |
+| 2 | [英伟达 CEO 黄仁勋出席国会听证会，芯片出海审查风险悬加](2026/2026-12-03.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html) | 2026-12-03 17:08 | 利空 | NVDA QQQ SPY |
+| 3 | [美国11月非农就业报告即将公布，市场紧盯美联储降息政策轨迹](2026/2026-12-03.md#news-3) | [CNBC Top News](https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html) | 2026-12-03 16:28 | 不确定 | DIA QQQ SPY |
+| 4 | [期权市场大额看涨押注增加，交易员博弈美股年终冲刺行情](2026/2026-12-03.md#news-4) | [CNBC Top News](https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html) | 2026-12-03 23:57 | 利好 | QQQ SPY |
+| 5 | [高盛上调美光科技评级至买入，看好估值修复与长期增长潜力](2026/2026-12-03.md#news-5) | [Yahoo Finance](https://www.tikr.com/blog/micron-has-slid-since-its-june-high-why-goldman-sachs-finally-sees-45-upside?ref=yahoofinance&tlnk=yf-261204-82495mjx&.tsrc=rss) | 2026-12-04 05:05 | 利好 | MU NVDA |
 | 1 | [Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms](2026/2026-12-02.md#news-1) | [CNBC Economy](https://www.cnbc.com/2026/12/03/global-economy-jobs-skills-gap.html) | 2026-12-02 21:44 | 不确定 |  |
 | 2 | [Private companies added 76,000 jobs in November, close to expectations](2026/2026-12-02.md#news-2) | [CNBC Economy](https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html) | 2026-12-02 10:25 | 不确定 |  |
 | 3 | [Salesforce stock sinks 10% on weak earnings and revenue forecast](2026/2026-12-02.md#news-3) | [CNBC Top News](https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html) | 2026-12-03 04:16 | 不确定 |  |
