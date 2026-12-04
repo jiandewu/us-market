@@ -20,11 +20,11 @@
 
 | 指标 | FRED | 频率 | 最新日期 | 最新值 | 前值 |
 |---|---|---|---|---|---|
-| 联邦基金有效利率 | [DFF](https://fred.stlouisfed.org/series/DFF) | 日 | 2026-12-02 | 3.89 | 3.89 |
-| 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-12-02 | 4.86 | 4.84 |
-| 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-12-02 | 5.07 | 5.06 |
-| 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-12-03 | 0.22 | 0.21 |
-| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-02 | 18.38 | 19.26 |
+| 联邦基金有效利率 | [DFF](https://fred.stlouisfed.org/series/DFF) | 日 | 2026-12-03 | 3.89 | 3.89 |
+| 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-12-03 | 4.86 | 4.86 |
+| 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-12-03 | 5.08 | 5.07 |
+| 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-12-04 | 0.22 | 0.22 |
+| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-03 | 18.46 | 18.38 |
 | WTI 原油价格 | [DCOILWTICO](https://fred.stlouisfed.org/series/DCOILWTICO) | 日 | 2026-12-01 | 86.72 | 82.77 |
 | 广义美元指数 | [DTWEXBGS](https://fred.stlouisfed.org/series/DTWEXBGS) | 日 | 2026-11-27 | 123.9881 | 124.1034 |
 | 首次申请失业救济人数 | [ICSA](https://fred.stlouisfed.org/series/ICSA) | 周 | 2026-11-28 | 181000 | 191000 |
@@ -32,8 +32,8 @@
 | CPI | [CPIAUCSL](https://fred.stlouisfed.org/series/CPIAUCSL) | 月 | 2026-10-01 | 337.476 | 336.298 |
 | 核心 CPI | [CPILFESL](https://fred.stlouisfed.org/series/CPILFESL) | 月 | 2026-10-01 | 339.900 | 338.896 |
 | 核心 PCE 物价指数 | [PCEPILFE](https://fred.stlouisfed.org/series/PCEPILFE) | 月 | 2026-10-01 | 131.312 | 130.929 |
-| 失业率 | [UNRATE](https://fred.stlouisfed.org/series/UNRATE) | 月 | 2026-10-01 | 4.1 | 4.2 |
-| 非农就业人数 | [PAYEMS](https://fred.stlouisfed.org/series/PAYEMS) | 月 | 2026-10-01 | 159293 | 159128 |
+| 失业率 | [UNRATE](https://fred.stlouisfed.org/series/UNRATE) | 月 | 2026-11-01 | 4.0 | 4.1 |
+| 非农就业人数 | [PAYEMS](https://fred.stlouisfed.org/series/PAYEMS) | 月 | 2026-11-01 | 159209 | 159215 |
 | 零售销售 | [RSAFS](https://fred.stlouisfed.org/series/RSAFS) | 月 | 2026-10-01 | 748220 | 746637 |
 | 密歇根消费者信心 | [UMCSENT](https://fred.stlouisfed.org/series/UMCSENT) | 月 | 2026-10-01 | 48.0 | 48.1 |
 | 实际 GDP | [GDPC1](https://fred.stlouisfed.org/series/GDPC1) | 季 | 2026-07-01 | 24665.201 | 24408.011 |
@@ -42,6 +42,15 @@
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-04 17:05 | AMZN | AMAZON COM INC | [8-K](https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm) | 其他事件；财务报表和附件 |
+| 2026-12-04 16:13 | SPCX | SPACE EXPLORATION TECHNOLOGIES CORP | [8-K](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm) | 新增债务 |
+| 2026-12-04 16:11 | MRK | Merck & Co., Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/310158/000031015826000257/mrk-20261201.htm) | 董事或高管变动 |
+| 2026-12-04 12:58 | JPM | JPMORGAN CHASE & CO | [SCHEDULE 13G/A](https://www.sec.gov/Archives/edgar/data/19617/000001961726000421/xslSCHEDULE_13G_X02/primary_doc.xml) | 5% 以上股东（被动，修订） |
+| 2026-12-04 12:58 | JPM | JPMORGAN CHASE & CO | [SCHEDULE 13G/A](https://www.sec.gov/Archives/edgar/data/19617/000001961726000420/xslSCHEDULE_13G_X02/primary_doc.xml) | 5% 以上股东（被动，修订） |
+| 2026-12-04 12:58 | JPM | JPMORGAN CHASE & CO | [SCHEDULE 13G/A](https://www.sec.gov/Archives/edgar/data/19617/000001961726000419/xslSCHEDULE_13G_X02/primary_doc.xml) | 5% 以上股东（被动，修订） |
+| 2026-12-04 12:58 | JPM | JPMORGAN CHASE & CO | [SCHEDULE 13G/A](https://www.sec.gov/Archives/edgar/data/19617/000001961726000418/xslSCHEDULE_13G_X02/primary_doc.xml) | 5% 以上股东（被动，修订） |
+| 2026-12-04 12:58 | JPM | JPMORGAN CHASE & CO | [SCHEDULE 13G/A](https://www.sec.gov/Archives/edgar/data/19617/000001961726000417/xslSCHEDULE_13G_X02/primary_doc.xml) | 5% 以上股东（被动，修订） |
+| 2026-12-04 12:24 | QQQ | Invesco QQQ Trust, Series 1 | [N-CSR](https://www.sec.gov/Archives/edgar/data/1067839/000119312526488043/8df522241e0b31c.htm) | 基金年报 |
 | 2026-12-03 21:36 | TSLA | Tesla, Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm) | 股东投票结果 |
 | 2026-12-03 08:32 | AXP | AMERICAN EXPRESS CO | [8-K](https://www.sec.gov/Archives/edgar/data/4962/000000496226000443/axp-20261202.htm) | 董事或高管变动；Reg FD 披露；财务报表和附件 |
 | 2026-12-02 18:25 | CRM | Salesforce, Inc. | [10-Q](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm) | 季报 |
@@ -53,32 +62,23 @@
 | 2026-11-25 12:16 | INTU | INTUIT INC. | [DEF 14A](https://www.sec.gov/Archives/edgar/data/896878/000089687826000053/intu-20261125.htm) | 股东大会委托书 |
 | 2026-11-25 06:11 | TSM | TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD | [6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000807/tsm-dividendadjustmentx202.htm) | 外国公司临时报告 |
 | 2026-11-25 06:02 | TSM | TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD | [6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000805/tsm-monthend6kx20261125.htm) | 外国公司临时报告 |
-| 2026-11-24 16:49 | GOOGL | Alphabet Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm) | 其他事件；财务报表和附件 |
-| 2026-11-24 16:32 | QCOM | QUALCOMM INC/DE | [8-K](https://www.sec.gov/Archives/edgar/data/804328/000080432826000138/qcom-20261120.htm) | 董事或高管变动；财务报表和附件 |
-| 2026-11-24 16:23 | GLDM | World Gold Trust | [10-K](https://www.sec.gov/Archives/edgar/data/1618181/000143774926038191/gldm20260930_10k.htm) | 年报 |
-| 2026-11-24 16:23 | GLD | SPDR GOLD TRUST | [10-K](https://www.sec.gov/Archives/edgar/data/1222333/000143774926038190/gld20260930_10k.htm) | 年报 |
-| 2026-11-24 16:22 | MU | MICRON TECHNOLOGY INC | [DEF 14A](https://www.sec.gov/Archives/edgar/data/723125/000072312526000034/mu-20261124.htm) | 股东大会委托书 |
-| 2026-11-23 16:54 | META | Meta Platforms, Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm) | 其他事件 |
-| 2026-11-23 16:35 | KO | COCA COLA CO | [8-K](https://www.sec.gov/Archives/edgar/data/21344/000155278126000567/e26458_ko-8k.htm) | 董事或高管变动；财务报表和附件 |
-| 2026-11-23 16:13 | V | VISA INC. | [8-K](https://www.sec.gov/Archives/edgar/data/1403161/000140316126000143/v-20261118.htm) | 董事或高管变动 |
-| 2026-11-23 08:57 | NVDA | NVIDIA CORP | [8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm) | 董事或高管变动；财务报表和附件 |
 
 ## 最新内部人交易（Form 3/4/144）
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-04 17:17 | WELL | WELLTOWER INC. | [4](https://www.sec.gov/Archives/edgar/data/766704/000119312526488540/xslF345X06/ownership.xml) | 内部人交易 |
+| 2026-12-04 17:14 | WELL | WELLTOWER INC. | [4](https://www.sec.gov/Archives/edgar/data/766704/000119312526488533/xslF345X06/ownership.xml) | 内部人交易 |
+| 2026-12-04 17:08 | WELL | WELLTOWER INC. | [4](https://www.sec.gov/Archives/edgar/data/766704/000119312526488522/xslF345X06/ownership.xml) | 内部人交易 |
+| 2026-12-04 17:07 | WELL | WELLTOWER INC. | [4](https://www.sec.gov/Archives/edgar/data/766704/000119312526488520/xslF345X06/ownership.xml) | 内部人交易 |
+| 2026-12-04 17:03 | WELL | WELLTOWER INC. | [4](https://www.sec.gov/Archives/edgar/data/766704/000119312526488513/xslF345X06/ownership.xml) | 内部人交易 |
+| 2026-12-04 17:00 | WELL | WELLTOWER INC. | [4](https://www.sec.gov/Archives/edgar/data/766704/000119312526488506/xslF345X06/ownership.xml) | 内部人交易 |
+| 2026-12-04 16:41 | V | VISA INC. | [4](https://www.sec.gov/Archives/edgar/data/1403161/000140316126000170/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-04 16:38 | V | VISA INC. | [4](https://www.sec.gov/Archives/edgar/data/1403161/000140316126000169/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-04 16:32 | NVDA | NVIDIA CORP | [4](https://www.sec.gov/Archives/edgar/data/1045810/000119764726000015/xslF345X06/wk-form4_1796419973.xml) | 内部人交易 |
+| 2026-12-04 16:19 | MA | Mastercard Inc | [4](https://www.sec.gov/Archives/edgar/data/1141391/000114139126000130/xslF345X06/wk-form4_1796419142.xml) | 内部人交易 |
+| 2026-12-04 16:12 | LIN | LINDE PLC | [144](https://www.sec.gov/Archives/edgar/data/1707925/000195917326008604/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
+| 2026-12-04 15:10 | LIN | LINDE PLC | [4](https://www.sec.gov/Archives/edgar/data/1707925/000162828026077410/xslF345X06/wk-form4_1796415008.xml) | 内部人交易 |
 | 2026-12-03 20:05 | PLTR | Palantir Technologies Inc. | [4](https://www.sec.gov/Archives/edgar/data/1321655/000184024426000025/xslF345X06/wk-form4_1796346326.xml) | 内部人交易 |
 | 2026-12-03 20:04 | PLTR | Palantir Technologies Inc. | [4](https://www.sec.gov/Archives/edgar/data/1321655/000182415926000023/xslF345X06/wk-form4_1796346242.xml) | 内部人交易 |
 | 2026-12-03 18:35 | AAPL | Apple Inc. | [4](https://www.sec.gov/Archives/edgar/data/320193/000114036126046868/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-03 17:05 | CRCL | Circle Internet Group, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000324/xslF345X06/wk-form4_1796335517.xml) | 内部人交易 |
-| 2026-12-03 17:03 | CRCL | Circle Internet Group, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000323/xslF345X06/wk-form4_1796335384.xml) | 内部人交易 |
-| 2026-12-03 17:03 | CRCL | Circle Internet Group, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1876042/000187440926000001/xslF345X06/wk-form4_1796335415.xml) | 内部人交易 |
-| 2026-12-03 17:02 | CRCL | Circle Internet Group, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000322/xslF345X06/wk-form4_1796335356.xml) | 内部人交易 |
-| 2026-12-03 17:00 | CRCL | Circle Internet Group, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000321/xslF345X06/wk-form4_1796335245.xml) | 内部人交易 |
-| 2026-12-03 17:00 | CRCL | Circle Internet Group, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000320/xslF345X06/wk-form4_1796335218.xml) | 内部人交易 |
-| 2026-12-03 16:57 | WMT | Walmart Inc. | [4](https://www.sec.gov/Archives/edgar/data/104169/000211064326000024/xslF345X06/wk-form4_1796335061.xml) | 内部人交易 |
-| 2026-12-03 16:57 | WMT | Walmart Inc. | [4](https://www.sec.gov/Archives/edgar/data/104169/000211030426000026/xslF345X06/wk-form4_1796335067.xml) | 内部人交易 |
-| 2026-12-03 16:57 | WMT | Walmart Inc. | [4](https://www.sec.gov/Archives/edgar/data/104169/000205830926000022/xslF345X06/wk-form4_1796335055.xml) | 内部人交易 |
-| 2026-12-03 16:57 | WMT | Walmart Inc. | [4](https://www.sec.gov/Archives/edgar/data/104169/000188636726000032/xslF345X06/wk-form4_1796335049.xml) | 内部人交易 |
-| 2026-12-03 16:57 | WMT | Walmart Inc. | [4](https://www.sec.gov/Archives/edgar/data/104169/000157929926000031/xslF345X06/wk-form4_1796335073.xml) | 内部人交易 |
-| 2026-12-03 16:23 | AMZN | AMAZON COM INC | [4](https://www.sec.gov/Archives/edgar/data/1018724/000101872426000060/xslF345X06/wk-form4_1796333012.xml) | 内部人交易 |
