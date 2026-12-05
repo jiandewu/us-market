@@ -4,19 +4,19 @@
 
 ## 每日要闻
 
-2026-12-03，完整列表见 [news/news_digest.md](news/news_digest.md)。
+2026-12-04，完整列表见 [news/news_digest.md](news/news_digest.md)。
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
-| 1 | [OpenAI 营收传闻不及内部目标，全球 AI 芯片及云服务股票下挫](news/2026/2026-12-03.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html) | 2026-12-04 05:35 | 利空 | AMD AVGO MSFT NVDA QQQ |
-| 2 | [英伟达 CEO 黄仁勋出席国会听证会，芯片出海审查风险悬加](news/2026/2026-12-03.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html) | 2026-12-03 17:08 | 利空 | NVDA QQQ SPY |
-| 3 | [美国11月非农就业报告即将公布，市场紧盯美联储降息政策轨迹](news/2026/2026-12-03.md#news-3) | [CNBC Top News](https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html) | 2026-12-03 16:28 | 不确定 | DIA QQQ SPY |
-| 4 | [期权市场大额看涨押注增加，交易员博弈美股年终冲刺行情](news/2026/2026-12-03.md#news-4) | [CNBC Top News](https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html) | 2026-12-03 23:57 | 利好 | QQQ SPY |
-| 5 | [高盛上调美光科技评级至买入，看好估值修复与长期增长潜力](news/2026/2026-12-03.md#news-5) | [Yahoo Finance](https://www.tikr.com/blog/micron-has-slid-since-its-june-high-why-goldman-sachs-finally-sees-45-upside?ref=yahoofinance&tlnk=yf-261204-82495mjx&.tsrc=rss) | 2026-12-04 05:05 | 利好 | MU NVDA |
+| 1 | [美国11月非农就业意外减少6000人，劳动力市场急剧降温令联储前景复杂化](news/2026/2026-12-04.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html) | 2026-12-04 10:52 | 利空 | DIA IVV QQQ SPY VOO |
+| 2 | [英伟达因内部控制重大缺陷推迟提交10-Q财报，股价大跌逾7%](news/2026/2026-12-04.md#news-2) | [MarketWatch](https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories) | 2026-12-04 18:08 | 利空 | MAGS NVDA QQQ SPY VGT |
+| 3 | [OpenAI被传营收增速停滞，甲骨文信贷利差创历史新高、股价下挫](news/2026/2026-12-04.md#news-3) | [Yahoo Finance](https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-oracle-falls-after-report-openai-revenue-stalled-near-usd50-billion/?.tsrc=rss) | 2026-12-04 17:17 | 利空 | MSFT ORCL QQQ SPY |
+| 4 | [台积电将亚利桑那州建厂投资扩大1000亿美元，总规模达2650亿美元](news/2026/2026-12-04.md#news-4) | [CNBC Top News](https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html) | 2026-12-04 17:03 | 利好 | AAPL AMD NVDA QCOM TSM |
+| 5 | [量子加密风险与AI担忧重挫加密货币，比特币两年来首度跌破5万美元](news/2026/2026-12-04.md#news-5) | [CNBC Top News](https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html) | 2026-12-04 15:52 | 利空 | IBIT QQQ |
 
 ## 宏观数据
 
-**AI 解读（2026-12-03）**：12月1日，10年期美债收益率上升13个基点至5.06%，2年期收益率上升10个基点至4.84%，利差稍扩至0.22%；WTI原油在经历连续回调后于12月1日单日大涨4.77%至86.72美元。截至11月28日当周，首次申请失业救济人数降至18.1万人；VIX波动率指数连日走低至18.38。高企的长端美债收益率与反弹的原油价格反映出通胀及利率端的压制压力。
+**AI 解读（2026-12-04）**：11月非农就业人数录得1.59209亿人，较上月减少6,000人，而失业率小幅降至4.0%；在此背景下，12月3日10年期与2年期美债收益率分别报5.08%和4.86%，10年减2年期利差维持在0.22%（22个基点）。虽然就业出现收缩压低了长端利率，但高企的国债收益率与劳动力市场的骤冷令美联储后续政策路径更具不确定性。
 
 | 指标 | FRED | 频率 | 最新日期 | 最新值 | 前值 |
 |---|---|---|---|---|---|
