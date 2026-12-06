@@ -2,6 +2,11 @@
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
+| 1 | [11月非农意外减少6000人 10年期美债收益率应声走低](2026/2026-12-05.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html) | 2026-12-04 16:11 | 利空 | DIA IVV QQQ SPY VOO |
+| 2 | [英伟达推迟提交10-Q季度财报 调查前高管与客户关系](2026/2026-12-05.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html) | 2026-12-04 19:09 | 利空 | MAGS NVDA QQQ SPY VGT |
+| 3 | [传OpenAI营收不及内部目标 AMD等AI芯片股面临需求质疑](2026/2026-12-05.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/advanced-micro-devices-amd-grapples-180852048.html?.tsrc=rss) | 2026-12-05 13:08 | 利空 | AMD NVDA QQQ VGT |
+| 4 | [台积电追加1000亿美元投资 将亚利桑那州建厂预算增至2650亿美元](2026/2026-12-05.md#news-4) | [CNBC Top News](https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html) | 2026-12-04 17:03 | 利好 | AAPL AMD NVDA TSM |
+| 5 | [政府停摆风险叠加CPI与美联储决议 关键政策周将至](2026/2026-12-05.md#news-5) | [Yahoo Finance](https://247wallst.com/investing/2026/12/05/a-government-shutdown-could-hit-dec-11-the-same-week-as-the-fed-decision-and-cpi/?.tsrc=rss) | 2026-12-05 10:47 | 不确定 | DIA IVV QQQ SPY VOO |
 | 1 | [美国11月非农就业意外减少6000人，劳动力市场急剧降温令联储前景复杂化](2026/2026-12-04.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html) | 2026-12-04 10:52 | 利空 | DIA IVV QQQ SPY VOO |
 | 2 | [英伟达因内部控制重大缺陷推迟提交10-Q财报，股价大跌逾7%](2026/2026-12-04.md#news-2) | [MarketWatch](https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories) | 2026-12-04 18:08 | 利空 | MAGS NVDA QQQ SPY VGT |
 | 3 | [OpenAI被传营收增速停滞，甲骨文信贷利差创历史新高、股价下挫](2026/2026-12-04.md#news-3) | [Yahoo Finance](https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-today-dec-4-oracle-falls-after-report-openai-revenue-stalled-near-usd50-billion/?.tsrc=rss) | 2026-12-04 17:17 | 利空 | MSFT ORCL QQQ SPY |
