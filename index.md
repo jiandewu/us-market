@@ -24,7 +24,7 @@
 | 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-12-03 | 4.86 | 4.86 |
 | 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-12-03 | 5.08 | 5.07 |
 | 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-12-04 | 0.22 | 0.22 |
-| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-03 | 18.46 | 18.38 |
+| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-04 | 21.67 | 18.46 |
 | WTI 原油价格 | [DCOILWTICO](https://fred.stlouisfed.org/series/DCOILWTICO) | 日 | 2026-12-01 | 86.72 | 82.77 |
 | 广义美元指数 | [DTWEXBGS](https://fred.stlouisfed.org/series/DTWEXBGS) | 日 | 2026-11-27 | 123.9881 | 124.1034 |
 | 首次申请失业救济人数 | [ICSA](https://fred.stlouisfed.org/series/ICSA) | 周 | 2026-11-28 | 181000 | 191000 |
@@ -42,6 +42,12 @@
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-07 14:33 | BAC | BANK OF AMERICA CORP /DE/ | [SCHEDULE 13G/A](https://www.sec.gov/Archives/edgar/data/70858/000007085826000620/xslSCHEDULE_13G_X02/primary_doc.xml) | 5% 以上股东（被动，修订） |
+| 2026-12-07 14:31 | BAC | BANK OF AMERICA CORP /DE/ | [SCHEDULE 13G/A](https://www.sec.gov/Archives/edgar/data/70858/000007085826000619/xslSCHEDULE_13G_X02/primary_doc.xml) | 5% 以上股东（被动，修订） |
+| 2026-12-07 12:38 | LLY | ELI LILLY & Co | [8-K](https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm) | 其他事件 |
+| 2026-12-07 12:19 | BAC | BANK OF AMERICA CORP /DE/ | [SCHEDULE 13G/A](https://www.sec.gov/Archives/edgar/data/70858/000007085826000618/xslSCHEDULE_13G_X02/primary_doc.xml) | 5% 以上股东（被动，修订） |
+| 2026-12-07 07:28 | SPCX | SPACE EXPLORATION TECHNOLOGIES CORP | [8-K](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm) | 其他事件 |
+| 2026-12-07 06:45 | TSLA | Tesla, Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm) | 其他事件 |
 | 2026-12-04 17:05 | AMZN | AMAZON COM INC | [8-K](https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm) | 其他事件；财务报表和附件 |
 | 2026-12-04 16:13 | SPCX | SPACE EXPLORATION TECHNOLOGIES CORP | [8-K](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm) | 新增债务 |
 | 2026-12-04 16:11 | MRK | Merck & Co., Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/310158/000031015826000257/mrk-20261201.htm) | 董事或高管变动 |
@@ -56,12 +62,6 @@
 | 2026-12-02 18:25 | CRM | Salesforce, Inc. | [10-Q](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000260/crm-20261031.htm) | 季报 |
 | 2026-12-02 16:06 | CRM | Salesforce, Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-20261202.htm) | 经营业绩；财务报表和附件 |
 | 2026-12-01 16:28 | JNJ | JOHNSON & JOHNSON | [8-K](https://www.sec.gov/Archives/edgar/data/200406/000020040626000201/jnj-20261201.htm) | Reg FD 披露；财务报表和附件 |
-| 2026-12-01 16:06 | LIN | LINDE PLC | [8-K](https://www.sec.gov/Archives/edgar/data/1707925/000119312526483696/d127082d8k.htm) | 签订重大协议；新增债务；财务报表和附件 |
-| 2026-11-30 16:08 | WMT | Walmart Inc. | [10-Q](https://www.sec.gov/Archives/edgar/data/104169/000010416926000174/wmt-20261031.htm) | 季报 |
-| 2026-11-25 16:30 | AXP | AMERICAN EXPRESS CO | [8-K](https://www.sec.gov/Archives/edgar/data/4962/000000496226000440/axp-20261125.htm) | 董事或高管变动 |
-| 2026-11-25 12:16 | INTU | INTUIT INC. | [DEF 14A](https://www.sec.gov/Archives/edgar/data/896878/000089687826000053/intu-20261125.htm) | 股东大会委托书 |
-| 2026-11-25 06:11 | TSM | TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD | [6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000807/tsm-dividendadjustmentx202.htm) | 外国公司临时报告 |
-| 2026-11-25 06:02 | TSM | TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD | [6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000805/tsm-monthend6kx20261125.htm) | 外国公司临时报告 |
 
 ## 最新内部人交易（Form 3/4/144）
 
