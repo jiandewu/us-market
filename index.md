@@ -4,19 +4,19 @@
 
 ## 每日要闻
 
-2026-12-06，完整列表见 [news/news_digest.md](news/news_digest.md)。
+2026-12-07，完整列表见 [news/news_digest.md](news/news_digest.md)。
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
-| 1 | [美股迈入23小时交易时代，交易所重磅改革迎全球资金](news/2026/2026-12-06.md#news-1) | [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/nasdaq-nyse-shift-23-hour-025352212.html?.tsrc=rss) | 2026-12-06 21:53 | 中性 | DIA NVDA QQQ SPY TSLA |
-| 2 | [美联储超级周重磅来袭，市场聚焦利率决议与通胀数据](news/2026/2026-12-06.md#news-2) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/dow-nasdaq-sp500-futures-slip-fed-nvidia-23-hour-trading/cN5WPeeR9tL?.tsrc=rss) | 2026-12-06 22:52 | 利空 | DIA IVV QQQ SPY VOO |
-| 3 | [英伟达因GPU安全漏洞及10-Q延期续跌，黄仁勋国会听证受关注](news/2026/2026-12-06.md#news-3) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/nvda-slips-after-south-korean-cloud-hack-linked-to-gpu-flaw-ceo-jensen-huang-faces-another-congressional-hearing/cN5WJWgR9to?.tsrc=rss) | 2026-12-07 02:05 | 利空 | AMD MAGS NVDA QQQ VGT |
-| 4 | [甲骨文股价跌至三年新低，财报前夕市场担忧OpenAI增长与债务](news/2026/2026-12-06.md#news-4) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/orcl-dips-to-over-3-year-low-debt-fears-rise-ahead-of-q2-results-as-open-ai-growth-concerns-rattle-investors/cN5WRvSR9ta?.tsrc=rss) | 2026-12-06 21:23 | 利空 | GOOGL MSFT ORCL |
-| 5 | [美光科技退出移动NAND业务，全面转向AI数据中心SSD](news/2026/2026-12-06.md#news-5) | [Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/micron-technology-mu-leaves-mobile-171124866.html?.tsrc=rss) | 2026-12-06 12:11 | 利好 | AVGO MU NVDA |
+| 1 | [美联储预计将于12月9日加息25个基点](news/2026/2026-12-07.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html) | 2026-12-07 13:39 | 利空 | DIA IVV QQQ SPY VOO |
+| 2 | [英伟达延迟提交10-Q财报并披露内部控制缺陷 股价下滑](news/2026/2026-12-07.md#news-2) | [Yahoo Finance](https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/?.tsrc=rss) | 2026-12-07 17:53 | 利空 | MAGS NVDA QQQ VGT |
+| 3 | [特斯拉与SpaceX因估值分歧终止合并谈判](news/2026/2026-12-07.md#news-3) | [CNBC Top News](https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html) | 2026-12-07 16:44 | 利空 | QQQ TSLA |
+| 4 | [礼来新一代减肥药在后期的直接对比试验中减重效果超越Zepbound](news/2026/2026-12-07.md#news-4) | [CNBC Top News](https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html) | 2026-12-07 06:30 | 利好 | LLY |
+| 5 | [伯恩斯坦下调美光科技评级 警告DRAM行业趋势放缓](news/2026/2026-12-07.md#news-5) | [Yahoo Finance](https://www.tikr.com/blog/bernstein-says-microns-dram-is-trending-less-favorably-lam-research-got-16-of-its-fiscal-2026-revenue-from-micron?ref=yahoofinance&tlnk=yf-261207-mg8rqqr6&.tsrc=rss) | 2026-12-07 18:38 | 利空 | MU QQQ VGT |
 
 ## 宏观数据
 
-**AI 解读（2026-12-04）**：11月非农就业人数录得1.59209亿人，较上月减少6,000人，而失业率小幅降至4.0%；在此背景下，12月3日10年期与2年期美债收益率分别报5.08%和4.86%，10年减2年期利差维持在0.22%（22个基点）。虽然就业出现收缩压低了长端利率，但高企的国债收益率与劳动力市场的骤冷令美联储后续政策路径更具不确定性。
+**AI 解读（2026-12-07）**：在2026年12月4日发布的数据中，VIX恐慌指数升至21.67，较前值上涨17.39%，反映出市场短期避险情绪有所升温。这与美联储即将召开议息会议、市场普遍预期政策加息以及科技股大幅波动密切相关。
 
 | 指标 | FRED | 频率 | 最新日期 | 最新值 | 前值 |
 |---|---|---|---|---|---|

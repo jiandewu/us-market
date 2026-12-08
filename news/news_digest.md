@@ -2,6 +2,11 @@
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
+| 1 | [美联储预计将于12月9日加息25个基点](2026/2026-12-07.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html) | 2026-12-07 13:39 | 利空 | DIA IVV QQQ SPY VOO |
+| 2 | [英伟达延迟提交10-Q财报并披露内部控制缺陷 股价下滑](2026/2026-12-07.md#news-2) | [Yahoo Finance](https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/?.tsrc=rss) | 2026-12-07 17:53 | 利空 | MAGS NVDA QQQ VGT |
+| 3 | [特斯拉与SpaceX因估值分歧终止合并谈判](2026/2026-12-07.md#news-3) | [CNBC Top News](https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html) | 2026-12-07 16:44 | 利空 | QQQ TSLA |
+| 4 | [礼来新一代减肥药在后期的直接对比试验中减重效果超越Zepbound](2026/2026-12-07.md#news-4) | [CNBC Top News](https://www.cnbc.com/2026/12/07/eli-lilly-retatrutide-zepbound-trial.html) | 2026-12-07 06:30 | 利好 | LLY |
+| 5 | [伯恩斯坦下调美光科技评级 警告DRAM行业趋势放缓](2026/2026-12-07.md#news-5) | [Yahoo Finance](https://www.tikr.com/blog/bernstein-says-microns-dram-is-trending-less-favorably-lam-research-got-16-of-its-fiscal-2026-revenue-from-micron?ref=yahoofinance&tlnk=yf-261207-mg8rqqr6&.tsrc=rss) | 2026-12-07 18:38 | 利空 | MU QQQ VGT |
 | 1 | [美股迈入23小时交易时代，交易所重磅改革迎全球资金](2026/2026-12-06.md#news-1) | [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/nasdaq-nyse-shift-23-hour-025352212.html?.tsrc=rss) | 2026-12-06 21:53 | 中性 | DIA NVDA QQQ SPY TSLA |
 | 2 | [美联储超级周重磅来袭，市场聚焦利率决议与通胀数据](2026/2026-12-06.md#news-2) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/dow-nasdaq-sp500-futures-slip-fed-nvidia-23-hour-trading/cN5WPeeR9tL?.tsrc=rss) | 2026-12-06 22:52 | 利空 | DIA IVV QQQ SPY VOO |
 | 3 | [英伟达因GPU安全漏洞及10-Q延期续跌，黄仁勋国会听证受关注](2026/2026-12-06.md#news-3) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/nvda-slips-after-south-korean-cloud-hack-linked-to-gpu-flaw-ceo-jensen-huang-faces-another-congressional-hearing/cN5WJWgR9to?.tsrc=rss) | 2026-12-07 02:05 | 利空 | AMD MAGS NVDA QQQ VGT |
