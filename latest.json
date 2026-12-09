@@ -24,15 +24,15 @@
    "id": "VIXCLS",
    "name": "VIX 波动率指数",
    "unit": "",
-   "date": "2026-12-07",
-   "value": 23.26,
-   "previous": 21.67
+   "date": "2026-12-08",
+   "value": 21.83,
+   "previous": 23.26
   },
   {
    "id": "DGS10",
    "name": "10 年期美债收益率",
    "unit": "%",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "value": 5.01,
    "previous": 5.01
   },
@@ -40,9 +40,9 @@
    "id": "DCOILWTICO",
    "name": "WTI 原油价格",
    "unit": "$",
-   "date": "2026-12-01",
-   "value": 86.72,
-   "previous": 82.77
+   "date": "2026-12-08",
+   "value": 84.21,
+   "previous": 83.58
   },
   {
    "id": "MORTGAGE30US",
