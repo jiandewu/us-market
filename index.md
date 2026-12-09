@@ -20,11 +20,11 @@
 
 | 指标 | FRED | 频率 | 最新日期 | 最新值 | 前值 |
 |---|---|---|---|---|---|
-| 联邦基金有效利率 | [DFF](https://fred.stlouisfed.org/series/DFF) | 日 | 2026-12-04 | 3.89 | 3.89 |
-| 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-12-04 | 4.79 | 4.86 |
-| 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-12-04 | 5.01 | 5.08 |
-| 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-12-07 | 0.22 | 0.22 |
-| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-04 | 21.67 | 18.46 |
+| 联邦基金有效利率 | [DFF](https://fred.stlouisfed.org/series/DFF) | 日 | 2026-12-07 | 3.89 | 3.89 |
+| 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-12-07 | 4.79 | 4.79 |
+| 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-12-07 | 5.01 | 5.01 |
+| 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-12-08 | 0.18 | 0.22 |
+| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-07 | 23.26 | 21.67 |
 | WTI 原油价格 | [DCOILWTICO](https://fred.stlouisfed.org/series/DCOILWTICO) | 日 | 2026-12-01 | 86.72 | 82.77 |
 | 广义美元指数 | [DTWEXBGS](https://fred.stlouisfed.org/series/DTWEXBGS) | 日 | 2026-12-04 | 124.5892 | 124.6154 |
 | 首次申请失业救济人数 | [ICSA](https://fred.stlouisfed.org/series/ICSA) | 周 | 2026-11-28 | 181000 | 191000 |
@@ -42,6 +42,11 @@
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-08 16:38 | META | Meta Platforms, Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm) | 董事或高管变动 |
+| 2026-12-08 16:09 | AMD | ADVANCED MICRO DEVICES INC | [8-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm) | 董事或高管变动 |
+| 2026-12-08 16:05 | TMUS | T-Mobile US, Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/1283699/000119312526491005/d199747d8k.htm) | 董事或高管变动 |
+| 2026-12-08 07:04 | JNJ | JOHNSON & JOHNSON | [8-K](https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/jnj-20261208.htm) | Reg FD 披露；财务报表和附件 |
+| 2026-12-07 21:01 | TMUS | T-Mobile US, Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/1283699/000119312526490052/d188855d8k.htm) | Reg FD 披露；财务报表和附件 |
 | 2026-12-07 19:50 | BAC | BANK OF AMERICA CORP /DE/ | [SCHEDULE 13G/A](https://www.sec.gov/Archives/edgar/data/70858/000007085826000623/xslSCHEDULE_13G_X02/primary_doc.xml) | 5% 以上股东（被动，修订） |
 | 2026-12-07 16:46 | MS | MORGAN STANLEY | [SCHEDULE 13G/A](https://www.sec.gov/Archives/edgar/data/895421/000089542126000361/xslSCHEDULE_13G_X02/primary_doc.xml) | 5% 以上股东（被动，修订） |
 | 2026-12-07 16:29 | BAC | BANK OF AMERICA CORP /DE/ | [SCHEDULE 13G/A](https://www.sec.gov/Archives/edgar/data/70858/000007085826000621/xslSCHEDULE_13G_X02/primary_doc.xml) | 5% 以上股东（被动，修订） |
@@ -57,28 +62,23 @@
 | 2026-12-04 16:13 | SPCX | SPACE EXPLORATION TECHNOLOGIES CORP | [8-K](https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm) | 新增债务 |
 | 2026-12-04 16:11 | MRK | Merck & Co., Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/310158/000031015826000257/mrk-20261201.htm) | 董事或高管变动 |
 | 2026-12-04 12:58 | JPM | JPMORGAN CHASE & CO | [SCHEDULE 13G/A](https://www.sec.gov/Archives/edgar/data/19617/000001961726000421/xslSCHEDULE_13G_X02/primary_doc.xml) | 5% 以上股东（被动，修订） |
-| 2026-12-04 12:58 | JPM | JPMORGAN CHASE & CO | [SCHEDULE 13G/A](https://www.sec.gov/Archives/edgar/data/19617/000001961726000420/xslSCHEDULE_13G_X02/primary_doc.xml) | 5% 以上股东（被动，修订） |
-| 2026-12-04 12:58 | JPM | JPMORGAN CHASE & CO | [SCHEDULE 13G/A](https://www.sec.gov/Archives/edgar/data/19617/000001961726000419/xslSCHEDULE_13G_X02/primary_doc.xml) | 5% 以上股东（被动，修订） |
-| 2026-12-04 12:58 | JPM | JPMORGAN CHASE & CO | [SCHEDULE 13G/A](https://www.sec.gov/Archives/edgar/data/19617/000001961726000418/xslSCHEDULE_13G_X02/primary_doc.xml) | 5% 以上股东（被动，修订） |
-| 2026-12-04 12:58 | JPM | JPMORGAN CHASE & CO | [SCHEDULE 13G/A](https://www.sec.gov/Archives/edgar/data/19617/000001961726000417/xslSCHEDULE_13G_X02/primary_doc.xml) | 5% 以上股东（被动，修订） |
-| 2026-12-04 12:24 | QQQ | Invesco QQQ Trust, Series 1 | [N-CSR](https://www.sec.gov/Archives/edgar/data/1067839/000119312526488043/8df522241e0b31c.htm) | 基金年报 |
 
 ## 最新内部人交易（Form 3/4/144）
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
-| 2026-12-07 18:50 | TMUS | T-Mobile US, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1283699/000128369926000136/xslF345X06/wk-form4_1796687419.xml) | 内部人交易 |
-| 2026-12-07 18:49 | TMUS | T-Mobile US, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1283699/000128369926000134/xslF345X06/wk-form4_1796687361.xml) | 内部人交易 |
-| 2026-12-07 18:05 | CRCL | Circle Internet Group, Inc. | [144](https://www.sec.gov/Archives/edgar/data/1876042/000196858226001230/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
-| 2026-12-07 17:00 | COST | COSTCO WHOLESALE CORP /NEW | [4](https://www.sec.gov/Archives/edgar/data/909832/000090983226000169/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-07 16:58 | COST | COSTCO WHOLESALE CORP /NEW | [4](https://www.sec.gov/Archives/edgar/data/909832/000090983226000167/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-07 16:56 | COST | COSTCO WHOLESALE CORP /NEW | [4](https://www.sec.gov/Archives/edgar/data/909832/000090983226000165/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-07 16:54 | COST | COSTCO WHOLESALE CORP /NEW | [4](https://www.sec.gov/Archives/edgar/data/909832/000090983226000163/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-07 16:52 | COST | COSTCO WHOLESALE CORP /NEW | [4](https://www.sec.gov/Archives/edgar/data/909832/000090983226000161/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-07 16:48 | COST | COSTCO WHOLESALE CORP /NEW | [4](https://www.sec.gov/Archives/edgar/data/909832/000090983226000159/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-07 16:46 | COST | COSTCO WHOLESALE CORP /NEW | [4](https://www.sec.gov/Archives/edgar/data/909832/000090983226000157/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-07 16:43 | NVDA | NVIDIA CORP | [144](https://www.sec.gov/Archives/edgar/data/1045810/000192109426001293/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
-| 2026-12-07 16:41 | META | Meta Platforms, Inc. | [144](https://www.sec.gov/Archives/edgar/data/1326801/000192109426001292/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
-| 2026-12-07 16:36 | COST | COSTCO WHOLESALE CORP /NEW | [4](https://www.sec.gov/Archives/edgar/data/909832/000090983226000154/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-07 16:34 | COST | COSTCO WHOLESALE CORP /NEW | [4](https://www.sec.gov/Archives/edgar/data/909832/000090983226000152/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-07 16:33 | COST | COSTCO WHOLESALE CORP /NEW | [4](https://www.sec.gov/Archives/edgar/data/909832/000090983226000150/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-08 18:32 | ABT | ABBOTT LABORATORIES | [144](https://www.sec.gov/Archives/edgar/data/1800/000162056426000010/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
+| 2026-12-08 18:10 | MSFT | MICROSOFT CORP | [4](https://www.sec.gov/Archives/edgar/data/789019/000078901926000264/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-08 18:09 | MSFT | MICROSOFT CORP | [4](https://www.sec.gov/Archives/edgar/data/789019/000078901926000263/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-08 18:09 | MSFT | MICROSOFT CORP | [4](https://www.sec.gov/Archives/edgar/data/789019/000078901926000262/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-08 18:09 | MSFT | MICROSOFT CORP | [4](https://www.sec.gov/Archives/edgar/data/789019/000078901926000261/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-08 18:08 | MSFT | MICROSOFT CORP | [4](https://www.sec.gov/Archives/edgar/data/789019/000078901926000260/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-08 18:08 | MSFT | MICROSOFT CORP | [4](https://www.sec.gov/Archives/edgar/data/789019/000078901926000259/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-08 18:07 | MSFT | MICROSOFT CORP | [4](https://www.sec.gov/Archives/edgar/data/789019/000078901926000258/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-08 18:07 | MSFT | MICROSOFT CORP | [4](https://www.sec.gov/Archives/edgar/data/789019/000078901926000257/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-08 18:06 | MSFT | MICROSOFT CORP | [4](https://www.sec.gov/Archives/edgar/data/789019/000078901926000256/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-08 18:06 | MSFT | MICROSOFT CORP | [4](https://www.sec.gov/Archives/edgar/data/789019/000078901926000255/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-08 18:05 | MSFT | MICROSOFT CORP | [4](https://www.sec.gov/Archives/edgar/data/789019/000078901926000254/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-08 18:05 | MSFT | MICROSOFT CORP | [4](https://www.sec.gov/Archives/edgar/data/789019/000078901926000253/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-08 17:30 | COST | COSTCO WHOLESALE CORP /NEW | [4](https://www.sec.gov/Archives/edgar/data/909832/000090983226000173/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-08 17:27 | ORCL | ORACLE CORP | [4](https://www.sec.gov/Archives/edgar/data/1341439/000134143926000129/xslF345X06/form4.xml) | 内部人交易 |
