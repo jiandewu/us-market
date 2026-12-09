@@ -2,6 +2,11 @@
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
+| 1 | [美联储决议在即市场预期加息25基点 特朗普高调要求降息](2026/2026-12-08.md#news-1) | [CNBC Economy](https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html) | 2026-12-08 22:15 | 利空 | DIA IVV QQQ SPY VOO |
+| 2 | [美司法部就向中国走私英伟达芯片对三人提起刑事指控](2026/2026-12-08.md#news-2) | [MarketWatch](https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories) | 2026-12-08 17:20 | 利空 | NVDA QQQ VGT |
+| 3 | [机构持仓转向罕见防御姿态 资金流向医疗及必需消费品](2026/2026-12-08.md#news-3) | [Yahoo Finance](https://investorshub.advfn.com/market-news/article/41500/wall-street-defensive-stocks-fed-rate-hikes-2027?.tsrc=rss) | 2026-12-08 23:00 | 中性 | JNJ KO PG SPY WMT |
+| 4 | [微软大涨4%带动科技股微幅反弹 纳指在决议前寻觅支撑](2026/2026-12-08.md#news-4) | [Yahoo Finance](https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/?.tsrc=rss) | 2026-12-08 17:11 | 利好 | MAGS MSFT QQQ SPY |
+| 5 | [强生公布喜忧参半财报指引 锁定四款百亿美元级重磅药物](2026/2026-12-08.md#news-5) | [Yahoo Finance](https://finance.yahoo.com/m/de331989-b43c-3eb1-9f62-a9a420f8af7c/j%26j-issues-mixed-profit.html?.tsrc=rss) | 2026-12-08 17:18 | 中性 | DIA JNJ SPY |
 | 1 | [美联储预计将于12月9日加息25个基点](2026/2026-12-07.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/07/fed-december-interest-rate-hike-borrowers.html) | 2026-12-07 13:39 | 利空 | DIA IVV QQQ SPY VOO |
 | 2 | [英伟达延迟提交10-Q财报并披露内部控制缺陷 股价下滑](2026/2026-12-07.md#news-2) | [Yahoo Finance](https://www.fool.com/coverage/stock-market-today/2026/12/07/stock-market-today-dec-7-nvidia-falls-after-delayed-10-q-filing-discloses-material-internal-control-weaknesses/?.tsrc=rss) | 2026-12-07 17:53 | 利空 | MAGS NVDA QQQ VGT |
 | 3 | [特斯拉与SpaceX因估值分歧终止合并谈判](2026/2026-12-07.md#news-3) | [CNBC Top News](https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html) | 2026-12-07 16:44 | 利空 | QQQ TSLA |
