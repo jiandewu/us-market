@@ -2,6 +2,11 @@
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
+| 1 | [美联储宣布加息 25 个基点，鲍威尔及美联储官员释放鹰派信号](2026/2026-12-09.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html) | 2026-12-09 17:10 | 利空 | DIA IVV QQQ SPY VOO |
+| 2 | [英伟达按时提交延期的 10-Q 财报，披露美监管部门相关调查](2026/2026-12-09.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html) | 2026-12-09 18:53 | 不确定 | MAGS NVDA QQQ |
+| 3 | [博通第四财季业绩大超预期，上调 2027 财年 AI 收入指引并宣布 200 亿美元回购](2026/2026-12-09.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-avgo-q4-2026-002025492.html?.tsrc=rss) | 2026-12-09 19:20 | 利好 | AMD AVGO NVDA QQQ |
+| 4 | [美光科技大涨 11%，《芯片法案》回购限制到期激活百亿回购计划](2026/2026-12-09.md#news-4) | [Yahoo Finance](https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-micron-jumps-as-chips-act-buyback-restriction-expires/?.tsrc=rss) | 2026-12-09 17:09 | 利好 | AVGO MU NVDA VGT |
+| 5 | [微软录得 6 月以来最大单日跌幅，网络安全隐忧与欧洲监管施压](2026/2026-12-09.md#news-5) | [MarketWatch](https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories) | 2026-12-09 17:38 | 利空 | MAGS MSFT QQQ SPY |
 | 1 | [美联储决议在即市场预期加息25基点 特朗普高调要求降息](2026/2026-12-08.md#news-1) | [CNBC Economy](https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html) | 2026-12-08 22:15 | 利空 | DIA IVV QQQ SPY VOO |
 | 2 | [美司法部就向中国走私英伟达芯片对三人提起刑事指控](2026/2026-12-08.md#news-2) | [MarketWatch](https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories) | 2026-12-08 17:20 | 利空 | NVDA QQQ VGT |
 | 3 | [机构持仓转向罕见防御姿态 资金流向医疗及必需消费品](2026/2026-12-08.md#news-3) | [Yahoo Finance](https://investorshub.advfn.com/market-news/article/41500/wall-street-defensive-stocks-fed-rate-hikes-2027?.tsrc=rss) | 2026-12-08 23:00 | 中性 | JNJ KO PG SPY WMT |

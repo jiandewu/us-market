@@ -4,19 +4,19 @@
 
 ## 每日要闻
 
-2026-12-08，完整列表见 [news/news_digest.md](news/news_digest.md)。
+2026-12-09，完整列表见 [news/news_digest.md](news/news_digest.md)。
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
-| 1 | [美联储决议在即市场预期加息25基点 特朗普高调要求降息](news/2026/2026-12-08.md#news-1) | [CNBC Economy](https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html) | 2026-12-08 22:15 | 利空 | DIA IVV QQQ SPY VOO |
-| 2 | [美司法部就向中国走私英伟达芯片对三人提起刑事指控](news/2026/2026-12-08.md#news-2) | [MarketWatch](https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories) | 2026-12-08 17:20 | 利空 | NVDA QQQ VGT |
-| 3 | [机构持仓转向罕见防御姿态 资金流向医疗及必需消费品](news/2026/2026-12-08.md#news-3) | [Yahoo Finance](https://investorshub.advfn.com/market-news/article/41500/wall-street-defensive-stocks-fed-rate-hikes-2027?.tsrc=rss) | 2026-12-08 23:00 | 中性 | JNJ KO PG SPY WMT |
-| 4 | [微软大涨4%带动科技股微幅反弹 纳指在决议前寻觅支撑](news/2026/2026-12-08.md#news-4) | [Yahoo Finance](https://www.fool.com/coverage/stock-market-today/2026/12/08/stock-market-today-dec-8-nasdaq-rebounds-as-microsoft-surges-4-and-ai-stocks-find-their-footing/?.tsrc=rss) | 2026-12-08 17:11 | 利好 | MAGS MSFT QQQ SPY |
-| 5 | [强生公布喜忧参半财报指引 锁定四款百亿美元级重磅药物](news/2026/2026-12-08.md#news-5) | [Yahoo Finance](https://finance.yahoo.com/m/de331989-b43c-3eb1-9f62-a9a420f8af7c/j%26j-issues-mixed-profit.html?.tsrc=rss) | 2026-12-08 17:18 | 中性 | DIA JNJ SPY |
+| 1 | [美联储宣布加息 25 个基点，鲍威尔及美联储官员释放鹰派信号](news/2026/2026-12-09.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html) | 2026-12-09 17:10 | 利空 | DIA IVV QQQ SPY VOO |
+| 2 | [英伟达按时提交延期的 10-Q 财报，披露美监管部门相关调查](news/2026/2026-12-09.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html) | 2026-12-09 18:53 | 不确定 | MAGS NVDA QQQ |
+| 3 | [博通第四财季业绩大超预期，上调 2027 财年 AI 收入指引并宣布 200 亿美元回购](news/2026/2026-12-09.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-avgo-q4-2026-002025492.html?.tsrc=rss) | 2026-12-09 19:20 | 利好 | AMD AVGO NVDA QQQ |
+| 4 | [美光科技大涨 11%，《芯片法案》回购限制到期激活百亿回购计划](news/2026/2026-12-09.md#news-4) | [Yahoo Finance](https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-micron-jumps-as-chips-act-buyback-restriction-expires/?.tsrc=rss) | 2026-12-09 17:09 | 利好 | AVGO MU NVDA VGT |
+| 5 | [微软录得 6 月以来最大单日跌幅，网络安全隐忧与欧洲监管施压](news/2026/2026-12-09.md#news-5) | [MarketWatch](https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories) | 2026-12-09 17:38 | 利空 | MAGS MSFT QQQ SPY |
 
 ## 宏观数据
 
-**AI 解读（2026-12-08）**：最新公布的宏观数据显示利率环境依然紧绷，联邦基金有效利率稳定在3.89%，10年期与2年期美债收益率分别维持在5.01%与4.79%高位。收益率曲线微幅收窄，10年减2年期利差自0.22%缩至0.18%，反映市场对政策收紧及增长放缓的权衡。同时VIX波动率指数在12月7日跃升7.34%至23.26，呼应了市场在美联储决议前的谨慎避险情绪。
+**AI 解读（2026-12-09）**：12月8日美债收益率曲线呈现前端上行态势，2年期美债收益率上升4个基点至4.83%，而10年期美债收益率保持在5.01%，使得10年与2年期美债利差收窄4个基点至0.14%。联邦基金有效利率维持在3.89%。与此同时，市场恐慌情绪显著回落，VIX波动率指数单日下跌6.15%至21.83，WTI原油价格微涨0.75%至84.21美元/桶。
 
 | 指标 | FRED | 频率 | 最新日期 | 最新值 | 前值 |
 |---|---|---|---|---|---|
