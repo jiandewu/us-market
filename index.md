@@ -67,6 +67,8 @@
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-09 19:03 | GE | GENERAL ELECTRIC CO | [144](https://www.sec.gov/Archives/edgar/data/40545/000197372726000066/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
+| 2026-12-09 18:05 | META | Meta Platforms, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1326801/000095010326019066/xslF345X06/ownership.xml) | 内部人交易 |
 | 2026-12-09 17:10 | WFC | WELLS FARGO & COMPANY/MN | [4](https://www.sec.gov/Archives/edgar/data/72971/000177951526000002/xslF345X06/form4-12092026_101215.xml) | 内部人交易 |
 | 2026-12-09 17:09 | WFC | WELLS FARGO & COMPANY/MN | [4](https://www.sec.gov/Archives/edgar/data/72971/000188204026000002/xslF345X06/form4-12092026_101247.xml) | 内部人交易 |
 | 2026-12-09 17:09 | WFC | WELLS FARGO & COMPANY/MN | [4](https://www.sec.gov/Archives/edgar/data/72971/000177334226000002/xslF345X06/form4-12092026_101220.xml) | 内部人交易 |
@@ -80,5 +82,3 @@
 | 2026-12-09 16:51 | CRM | Salesforce, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000264/xslF345X06/form4.xml) | 内部人交易 |
 | 2026-12-09 16:48 | NVDA | NVIDIA CORP | [4](https://www.sec.gov/Archives/edgar/data/1045810/000181822426000008/xslF345X06/wk-form4_1796852890.xml) | 内部人交易 |
 | 2026-12-09 16:45 | TMUS | T-Mobile US, Inc. | [3](https://www.sec.gov/Archives/edgar/data/1283699/000128369926000138/xslF345X06/wk-form3_1796852753.xml) | 新任内部人持股 |
-| 2026-12-09 16:05 | AXP | AMERICAN EXPRESS CO | [3](https://www.sec.gov/Archives/edgar/data/4962/000000496226000446/xslF345X06/form3.xml) | 新任内部人持股 |
-| 2026-12-09 11:06 | CRCL | Circle Internet Group, Inc. | [144](https://www.sec.gov/Archives/edgar/data/1876042/000195917326008699/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
