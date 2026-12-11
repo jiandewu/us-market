@@ -20,17 +20,17 @@
 
 | 指标 | FRED | 频率 | 最新日期 | 最新值 | 前值 |
 |---|---|---|---|---|---|
-| 联邦基金有效利率 | [DFF](https://fred.stlouisfed.org/series/DFF) | 日 | 2026-12-08 | 3.89 | 3.89 |
-| 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-12-08 | 4.83 | 4.79 |
-| 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-12-08 | 5.01 | 5.01 |
-| 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-12-09 | 0.14 | 0.18 |
-| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-08 | 21.83 | 23.26 |
+| 联邦基金有效利率 | [DFF](https://fred.stlouisfed.org/series/DFF) | 日 | 2026-12-09 | 3.89 | 3.89 |
+| 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-12-09 | 4.78 | 4.83 |
+| 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-12-09 | 4.92 | 5.01 |
+| 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-12-10 | 0.15 | 0.14 |
+| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-09 | 20.73 | 21.83 |
 | WTI 原油价格 | [DCOILWTICO](https://fred.stlouisfed.org/series/DCOILWTICO) | 日 | 2026-12-08 | 84.21 | 83.58 |
 | 广义美元指数 | [DTWEXBGS](https://fred.stlouisfed.org/series/DTWEXBGS) | 日 | 2026-12-04 | 124.5892 | 124.6154 |
-| 首次申请失业救济人数 | [ICSA](https://fred.stlouisfed.org/series/ICSA) | 周 | 2026-11-28 | 181000 | 191000 |
-| 30 年期房贷利率 | [MORTGAGE30US](https://fred.stlouisfed.org/series/MORTGAGE30US) | 周 | 2026-12-03 | 7.21 | 7.21 |
-| CPI | [CPIAUCSL](https://fred.stlouisfed.org/series/CPIAUCSL) | 月 | 2026-10-01 | 337.476 | 336.298 |
-| 核心 CPI | [CPILFESL](https://fred.stlouisfed.org/series/CPILFESL) | 月 | 2026-10-01 | 339.900 | 338.896 |
+| 首次申请失业救济人数 | [ICSA](https://fred.stlouisfed.org/series/ICSA) | 周 | 2026-12-05 | 193000 | 181000 |
+| 30 年期房贷利率 | [MORTGAGE30US](https://fred.stlouisfed.org/series/MORTGAGE30US) | 周 | 2026-12-10 | 7.23 | 7.21 |
+| CPI | [CPIAUCSL](https://fred.stlouisfed.org/series/CPIAUCSL) | 月 | 2026-11-01 | 337.196 | 337.476 |
+| 核心 CPI | [CPILFESL](https://fred.stlouisfed.org/series/CPILFESL) | 月 | 2026-11-01 | 340.732 | 339.900 |
 | 核心 PCE 物价指数 | [PCEPILFE](https://fred.stlouisfed.org/series/PCEPILFE) | 月 | 2026-10-01 | 131.312 | 130.929 |
 | 失业率 | [UNRATE](https://fred.stlouisfed.org/series/UNRATE) | 月 | 2026-11-01 | 4.0 | 4.1 |
 | 非农就业人数 | [PAYEMS](https://fred.stlouisfed.org/series/PAYEMS) | 月 | 2026-11-01 | 159209 | 159215 |
@@ -42,6 +42,10 @@
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-10 17:03 | AXP | AMERICAN EXPRESS CO | [8-K](https://www.sec.gov/Archives/edgar/data/4962/000000496226000450/axp-20261209.htm) | 5.04；财务报表和附件 |
+| 2026-12-10 16:20 | COST | COSTCO WHOLESALE CORP /NEW | [8-K](https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/cost-20261210.htm) | 经营业绩；财务报表和附件 |
+| 2026-12-10 11:38 | PM | Philip Morris International Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/1413329/000162828026078322/pm-20261210.htm) | Reg FD 披露；财务报表和附件 |
+| 2026-12-10 06:25 | TSM | TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD | [6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm) | 外国公司临时报告 |
 | 2026-12-09 16:45 | V | VISA INC. | [DEF 14A](https://www.sec.gov/Archives/edgar/data/1403161/000130817926000453/v-20261209.htm) | 股东大会委托书 |
 | 2026-12-09 16:41 | NVDA | NVIDIA CORP | [10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm) | 季报 |
 | 2026-12-09 16:39 | NVDA | NVIDIA CORP | [8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm) | 董事或高管变动 |
@@ -58,27 +62,23 @@
 | 2026-12-07 16:46 | MS | MORGAN STANLEY | [SCHEDULE 13G/A](https://www.sec.gov/Archives/edgar/data/895421/000089542126000361/xslSCHEDULE_13G_X02/primary_doc.xml) | 5% 以上股东（被动，修订） |
 | 2026-12-07 16:29 | BAC | BANK OF AMERICA CORP /DE/ | [SCHEDULE 13G/A](https://www.sec.gov/Archives/edgar/data/70858/000007085826000621/xslSCHEDULE_13G_X02/primary_doc.xml) | 5% 以上股东（被动，修订） |
 | 2026-12-07 16:16 | JPM | JPMORGAN CHASE & CO | [8-K](https://www.sec.gov/Archives/edgar/data/19617/000001961726000424/jpm-20261207.htm) | 董事或高管变动 |
-| 2026-12-07 16:05 | PM | Philip Morris International Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/1413329/000110465926135218/tm2631182d1_8k.htm) | 签订重大协议；新增债务；财务报表和附件 |
-| 2026-12-07 14:33 | BAC | BANK OF AMERICA CORP /DE/ | [SCHEDULE 13G/A](https://www.sec.gov/Archives/edgar/data/70858/000007085826000620/xslSCHEDULE_13G_X02/primary_doc.xml) | 5% 以上股东（被动，修订） |
-| 2026-12-07 14:31 | BAC | BANK OF AMERICA CORP /DE/ | [SCHEDULE 13G/A](https://www.sec.gov/Archives/edgar/data/70858/000007085826000619/xslSCHEDULE_13G_X02/primary_doc.xml) | 5% 以上股东（被动，修订） |
-| 2026-12-07 12:38 | LLY | ELI LILLY & Co | [8-K](https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm) | 其他事件 |
 
 ## 最新内部人交易（Form 3/4/144）
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
-| 2026-12-09 19:03 | GE | GENERAL ELECTRIC CO | [144](https://www.sec.gov/Archives/edgar/data/40545/000197372726000066/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
-| 2026-12-09 18:05 | META | Meta Platforms, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1326801/000095010326019066/xslF345X06/ownership.xml) | 内部人交易 |
-| 2026-12-09 17:10 | WFC | WELLS FARGO & COMPANY/MN | [4](https://www.sec.gov/Archives/edgar/data/72971/000177951526000002/xslF345X06/form4-12092026_101215.xml) | 内部人交易 |
-| 2026-12-09 17:09 | WFC | WELLS FARGO & COMPANY/MN | [4](https://www.sec.gov/Archives/edgar/data/72971/000188204026000002/xslF345X06/form4-12092026_101247.xml) | 内部人交易 |
-| 2026-12-09 17:09 | WFC | WELLS FARGO & COMPANY/MN | [4](https://www.sec.gov/Archives/edgar/data/72971/000177334226000002/xslF345X06/form4-12092026_101220.xml) | 内部人交易 |
-| 2026-12-09 17:08 | WFC | WELLS FARGO & COMPANY/MN | [4](https://www.sec.gov/Archives/edgar/data/72971/000181631626000003/xslF345X06/form4-12092026_101251.xml) | 内部人交易 |
-| 2026-12-09 17:08 | WFC | WELLS FARGO & COMPANY/MN | [4](https://www.sec.gov/Archives/edgar/data/72971/000119535826000002/xslF345X06/form4-12092026_101221.xml) | 内部人交易 |
-| 2026-12-09 17:07 | WFC | WELLS FARGO & COMPANY/MN | [4](https://www.sec.gov/Archives/edgar/data/72971/000163593026000002/xslF345X06/form4-12092026_101251.xml) | 内部人交易 |
-| 2026-12-09 17:07 | WFC | WELLS FARGO & COMPANY/MN | [4](https://www.sec.gov/Archives/edgar/data/72971/000148501726000002/xslF345X06/form4-12092026_101216.xml) | 内部人交易 |
-| 2026-12-09 17:06 | WFC | WELLS FARGO & COMPANY/MN | [4](https://www.sec.gov/Archives/edgar/data/72971/000188648126000002/xslF345X06/form4-12092026_101242.xml) | 内部人交易 |
-| 2026-12-09 17:01 | CRCL | Circle Internet Group, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000327/xslF345X06/wk-form4_1796853660.xml) | 内部人交易 |
-| 2026-12-09 17:00 | CRCL | Circle Internet Group, Inc. | [4/A](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000326/xslF345X06/wk-form4a_1796853620.xml) | 内部人交易（修订） |
-| 2026-12-09 16:51 | CRM | Salesforce, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000264/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-09 16:48 | NVDA | NVIDIA CORP | [4](https://www.sec.gov/Archives/edgar/data/1045810/000181822426000008/xslF345X06/wk-form4_1796852890.xml) | 内部人交易 |
-| 2026-12-09 16:45 | TMUS | T-Mobile US, Inc. | [3](https://www.sec.gov/Archives/edgar/data/1283699/000128369926000138/xslF345X06/wk-form3_1796852753.xml) | 新任内部人持股 |
+| 2026-12-10 18:30 | AAPL | Apple Inc. | [4](https://www.sec.gov/Archives/edgar/data/320193/000114036126047716/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-10 17:40 | NVDA | NVIDIA CORP | [144](https://www.sec.gov/Archives/edgar/data/1045810/000195824426000786/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
+| 2026-12-10 17:20 | ABT | ABBOTT LABORATORIES | [4](https://www.sec.gov/Archives/edgar/data/1800/000162056426000012/xslF345X06/form4-12102026_101208.xml) | 内部人交易 |
+| 2026-12-10 17:12 | NVDA | NVIDIA CORP | [4](https://www.sec.gov/Archives/edgar/data/1045810/000124382126000009/xslF345X06/wk-form4_1796940724.xml) | 内部人交易 |
+| 2026-12-10 17:11 | NVDA | NVIDIA CORP | [4](https://www.sec.gov/Archives/edgar/data/1045810/000169684126000018/xslF345X06/wk-form4_1796940679.xml) | 内部人交易 |
+| 2026-12-10 17:10 | NVDA | NVIDIA CORP | [4](https://www.sec.gov/Archives/edgar/data/1045810/000128385426000012/xslF345X06/wk-form4_1796940636.xml) | 内部人交易 |
+| 2026-12-10 17:09 | NVDA | NVIDIA CORP | [4](https://www.sec.gov/Archives/edgar/data/1045810/000215218826000009/xslF345X06/wk-form4_1796940574.xml) | 内部人交易 |
+| 2026-12-10 17:08 | NVDA | NVIDIA CORP | [4](https://www.sec.gov/Archives/edgar/data/1045810/000158867026000016/xslF345X06/wk-form4_1796940517.xml) | 内部人交易 |
+| 2026-12-10 17:02 | CRCL | Circle Internet Group, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000328/xslF345X06/wk-form4_1796940120.xml) | 内部人交易 |
+| 2026-12-10 17:01 | CRCL | Circle Internet Group, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1876042/000206052926000002/xslF345X06/wk-form4_1796940080.xml) | 内部人交易 |
+| 2026-12-10 16:12 | JNJ | JOHNSON & JOHNSON | [4](https://www.sec.gov/Archives/edgar/data/200406/000020040626000211/xslF345X06/wk-form4_1796937151.xml) | 内部人交易 |
+| 2026-12-10 16:11 | JNJ | JOHNSON & JOHNSON | [4](https://www.sec.gov/Archives/edgar/data/200406/000121749626000005/xslF345X06/wk-form4_1796937084.xml) | 内部人交易 |
+| 2026-12-10 16:08 | JNJ | JOHNSON & JOHNSON | [4](https://www.sec.gov/Archives/edgar/data/200406/000020040626000209/xslF345X06/wk-form4_1796936906.xml) | 内部人交易 |
+| 2026-12-10 11:23 | KO | COCA COLA CO | [4](https://www.sec.gov/Archives/edgar/data/21344/000002134426000185/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-10 09:21 | PG | PROCTER & GAMBLE Co | [4](https://www.sec.gov/Archives/edgar/data/80424/000008042426000290/xslF345X06/form4.xml) | 内部人交易 |
