@@ -1,22 +1,22 @@
 {
- "date": "2026-12-09",
- "updated": "2026-12-10T01:28:05+00:00",
- "summary": "美联储如期加息 25 个基点并释放鹰派信号，美股市场呈现分化震荡行情。尽管利率上升压力对软件板块与企业借贷形成挤压，但英伟达如期提交 10-Q 财报缓解监管阴霾，叠加博通与美光科技的大幅上涨，芯片及 AI 硬件板块强力支撑盘面支撑大盘收复失地。",
+ "date": "2026-12-10",
+ "updated": "2026-12-11T11:07:18+00:00",
+ "summary": "",
  "items": [
   {
-   "title": "美联储宣布加息 25 个基点，鲍威尔及美联储官员释放鹰派信号",
-   "impact": "利空",
-   "url": "news/2026/2026-12-09.html#news-1"
-  },
-  {
-   "title": "英伟达按时提交延期的 10-Q 财报，披露美监管部门相关调查",
+   "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
    "impact": "不确定",
-   "url": "news/2026/2026-12-09.html#news-2"
+   "url": "news/2026/2026-12-10.html#news-1"
   },
   {
-   "title": "博通第四财季业绩大超预期，上调 2027 财年 AI 收入指引并宣布 200 亿美元回购",
-   "impact": "利好",
-   "url": "news/2026/2026-12-09.html#news-3"
+   "title": "President Donald Trump Just Threw the Federal Reserve Under the Bus Again, but He's Missing the Big Picture on Inflation",
+   "impact": "不确定",
+   "url": "news/2026/2026-12-10.html#news-2"
+  },
+  {
+   "title": "US Stock Futures Fall as AI Financing Concerns Deepen, Treasury Yields Decline and Oil Prices Slide: Dow Jones, S&P, Nasdaq, Wall Street",
+   "impact": "不确定",
+   "url": "news/2026/2026-12-10.html#news-3"
   }
  ],
  "macro": [

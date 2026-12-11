@@ -4,15 +4,15 @@
 
 ## 每日要闻
 
-2026-12-09，完整列表见 [news/news_digest.md](news/news_digest.md)。
+2026-12-10，完整列表见 [news/news_digest.md](news/news_digest.md)。
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
-| 1 | [美联储宣布加息 25 个基点，鲍威尔及美联储官员释放鹰派信号](news/2026/2026-12-09.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/09/fed-rate-decision-warshs-press-conference-takeaways.html) | 2026-12-09 17:10 | 利空 | DIA IVV QQQ SPY VOO |
-| 2 | [英伟达按时提交延期的 10-Q 财报，披露美监管部门相关调查](news/2026/2026-12-09.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html) | 2026-12-09 18:53 | 不确定 | MAGS NVDA QQQ |
-| 3 | [博通第四财季业绩大超预期，上调 2027 财年 AI 收入指引并宣布 200 亿美元回购](news/2026/2026-12-09.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/broadcom-inc-avgo-q4-2026-002025492.html?.tsrc=rss) | 2026-12-09 19:20 | 利好 | AMD AVGO NVDA QQQ |
-| 4 | [美光科技大涨 11%，《芯片法案》回购限制到期激活百亿回购计划](news/2026/2026-12-09.md#news-4) | [Yahoo Finance](https://www.fool.com/coverage/stock-market-today/2026/12/09/stock-market-today-dec-9-micron-jumps-as-chips-act-buyback-restriction-expires/?.tsrc=rss) | 2026-12-09 17:09 | 利好 | AVGO MU NVDA VGT |
-| 5 | [微软录得 6 月以来最大单日跌幅，网络安全隐忧与欧洲监管施压](news/2026/2026-12-09.md#news-5) | [MarketWatch](https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16?mod=mw_rss_topstories) | 2026-12-09 17:38 | 利空 | MAGS MSFT QQQ SPY |
+| 1 | [Affirm wins FDIC approval to establish its own bank as Fed raises interest rates](news/2026/2026-12-10.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html) | 2026-12-10 13:22 | 不确定 |  |
+| 2 | [President Donald Trump Just Threw the Federal Reserve Under the Bus Again, but He's Missing the Big Picture on Inflation](news/2026/2026-12-10.md#news-2) | [Yahoo Finance](https://www.fool.com/investing/2026/12/11/donald-trump-just-threw-federal-reserve-under-bus-again-but-hes-missing-big-picture-on-inflation/?.tsrc=rss) | 2026-12-11 04:25 | 不确定 |  |
+| 3 | [US Stock Futures Fall as AI Financing Concerns Deepen, Treasury Yields Decline and Oil Prices Slide: Dow Jones, S&P, Nasdaq, Wall Street](news/2026/2026-12-10.md#news-3) | [Yahoo Finance](https://investorshub.advfn.com/market-news/article/41656/us-stock-futures-fall-as-ai-financing-concerns-deepen-treasury-yields-decline-and-oil-prices-slide-dow-jones-sp-nasdaq-wall-street?.tsrc=rss) | 2026-12-11 04:58 | 不确定 |  |
+| 4 | [Wall Street Wrap: Roblox And Ulta Win Analysts While Birkenstock, Adobe And Uber Face Doubts](news/2026/2026-12-10.md#news-4) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-roblox-and-ulta-win-analysts-while-birkenstock-adobe-and-uber-face-doubts/cN582AvR9yG?.tsrc=rss) | 2026-12-11 03:50 | 不确定 | UBER |
+| 5 | [S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes — NVDA, AFRM, HIMS, CAT In Focus](news/2026/2026-12-10.md#news-5) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-dip-as-risks-around-ai-funding-emerge-amid-bets-for-more-rate-hikes-nvda-afrm-hims-cat-in-focus/cN5FqyUR9Ua?.tsrc=rss) | 2026-12-10 19:12 | 不确定 | CAT NVDA |
 
 ## 宏观数据
 
