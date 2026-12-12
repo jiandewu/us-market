@@ -24,17 +24,17 @@
    "id": "VIXCLS",
    "name": "VIX 波动率指数",
    "unit": "",
-   "date": "2026-12-09",
-   "value": 20.73,
-   "previous": 21.83
+   "date": "2026-12-10",
+   "value": 26.23,
+   "previous": 20.73
   },
   {
    "id": "DGS10",
    "name": "10 年期美债收益率",
    "unit": "%",
-   "date": "2026-12-09",
-   "value": 4.92,
-   "previous": 5.01
+   "date": "2026-12-10",
+   "value": 4.93,
+   "previous": 4.92
   },
   {
    "id": "DCOILWTICO",
