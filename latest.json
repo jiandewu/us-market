@@ -1,22 +1,22 @@
 {
- "date": "2026-12-10",
- "updated": "2026-12-11T11:07:18+00:00",
- "summary": "",
+ "date": "2026-12-11",
+ "updated": "2026-12-12T11:28:36+00:00",
+ "summary": "美股周五收盘走势分化，科技股在博通大涨及AI概念反弹带动下支撑纳指走高，但原油价格大幅暴跌重创能源板块并拖累道指。此外，美联储官员对通胀和加息的鹰派表态以及美股三大股指呈现的分化格局引发了市场对年末反弹行情可持续性的担忧。",
  "items": [
   {
-   "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-   "impact": "不确定",
-   "url": "news/2026/2026-12-10.html#news-1"
+   "title": "美联储官员警告通胀加剧 沃勒呼吁进一步加息",
+   "impact": "利空",
+   "url": "news/2026/2026-12-11.html#news-1"
   },
   {
-   "title": "President Donald Trump Just Threw the Federal Reserve Under the Bus Again, but He's Missing the Big Picture on Inflation",
-   "impact": "不确定",
-   "url": "news/2026/2026-12-10.html#news-2"
+   "title": "中东局势缓和预期推低油价 原油期货重挫6%",
+   "impact": "利空",
+   "url": "news/2026/2026-12-11.html#news-2"
   },
   {
-   "title": "US Stock Futures Fall as AI Financing Concerns Deepen, Treasury Yields Decline and Oil Prices Slide: Dow Jones, S&P, Nasdaq, Wall Street",
-   "impact": "不确定",
-   "url": "news/2026/2026-12-10.html#news-3"
+   "title": "博通第四季度营收大增97% 定制AI芯片业务强劲",
+   "impact": "利好",
+   "url": "news/2026/2026-12-11.html#news-3"
   }
  ],
  "macro": [

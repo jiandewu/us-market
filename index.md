@@ -4,19 +4,19 @@
 
 ## 每日要闻
 
-2026-12-10，完整列表见 [news/news_digest.md](news/news_digest.md)。
+2026-12-11，完整列表见 [news/news_digest.md](news/news_digest.md)。
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
-| 1 | [Affirm wins FDIC approval to establish its own bank as Fed raises interest rates](news/2026/2026-12-10.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/10/affirm-fdic-bank-approval.html) | 2026-12-10 13:22 | 不确定 |  |
-| 2 | [President Donald Trump Just Threw the Federal Reserve Under the Bus Again, but He's Missing the Big Picture on Inflation](news/2026/2026-12-10.md#news-2) | [Yahoo Finance](https://www.fool.com/investing/2026/12/11/donald-trump-just-threw-federal-reserve-under-bus-again-but-hes-missing-big-picture-on-inflation/?.tsrc=rss) | 2026-12-11 04:25 | 不确定 |  |
-| 3 | [US Stock Futures Fall as AI Financing Concerns Deepen, Treasury Yields Decline and Oil Prices Slide: Dow Jones, S&P, Nasdaq, Wall Street](news/2026/2026-12-10.md#news-3) | [Yahoo Finance](https://investorshub.advfn.com/market-news/article/41656/us-stock-futures-fall-as-ai-financing-concerns-deepen-treasury-yields-decline-and-oil-prices-slide-dow-jones-sp-nasdaq-wall-street?.tsrc=rss) | 2026-12-11 04:58 | 不确定 |  |
-| 4 | [Wall Street Wrap: Roblox And Ulta Win Analysts While Birkenstock, Adobe And Uber Face Doubts](news/2026/2026-12-10.md#news-4) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-roblox-and-ulta-win-analysts-while-birkenstock-adobe-and-uber-face-doubts/cN582AvR9yG?.tsrc=rss) | 2026-12-11 03:50 | 不确定 | UBER |
-| 5 | [S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes — NVDA, AFRM, HIMS, CAT In Focus](news/2026/2026-12-10.md#news-5) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-dip-as-risks-around-ai-funding-emerge-amid-bets-for-more-rate-hikes-nvda-afrm-hims-cat-in-focus/cN5FqyUR9Ua?.tsrc=rss) | 2026-12-10 19:12 | 不确定 | CAT NVDA |
+| 1 | [美联储官员警告通胀加剧 沃勒呼吁进一步加息](news/2026/2026-12-11.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html) | 2026-12-11 14:52 | 利空 | DIA QQQ SPY |
+| 2 | [中东局势缓和预期推低油价 原油期货重挫6%](news/2026/2026-12-11.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html) | 2026-12-11 14:58 | 利空 | CVX DIA SPY XOM |
+| 3 | [博通第四季度营收大增97% 定制AI芯片业务强劲](news/2026/2026-12-11.md#news-3) | [Yahoo Finance](https://www.tikr.com/blog/look-whos-laughing-now-says-broadcoms-chip-chief-custom-chips-now-give-broadcom-pricing-power?ref=yahoofinance&tlnk=yf-261212-23qvcmhj&.tsrc=rss) | 2026-12-12 05:05 | 利好 | AMD AVGO NVDA QQQ |
+| 4 | [Netflix击败竞争对手 斩获世界杯在美国的独家转播权](news/2026/2026-12-11.md#news-4) | [CNBC Top News](https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html) | 2026-12-11 18:39 | 利好 | AMZN NFLX |
+| 5 | [礼来口服糖尿病药物Foundayo获得FDA批准拓展新适应症](news/2026/2026-12-11.md#news-5) | [CNBC Top News](https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html) | 2026-12-11 16:43 | 利好 | LLY |
 
 ## 宏观数据
 
-**AI 解读（2026-12-09）**：12月8日美债收益率曲线呈现前端上行态势，2年期美债收益率上升4个基点至4.83%，而10年期美债收益率保持在5.01%，使得10年与2年期美债利差收窄4个基点至0.14%。联邦基金有效利率维持在3.89%。与此同时，市场恐慌情绪显著回落，VIX波动率指数单日下跌6.15%至21.83，WTI原油价格微涨0.75%至84.21美元/桶。
+**AI 解读（2026-12-11）**：最新公布的2026年11月CPI同比上涨3.73%，环比下降0.08%，而核心CPI环比上涨0.24%，同比增幅达2.93%，显示核心通胀仍具韧性；就业方面，截至12月5日当周首次申请失业救济人数升至19.3万人，较前值增加1.2万人。基准利率方面，12月9日联邦基金有效利率维持在3.89%，10年期美债收益率下滑9个基点至4.92%，2年期美债收益率下降5个基点至4.78%，收益率曲线倒挂有所缓解，同日VIX波动率指数下降5.04%至20.73。
 
 | 指标 | FRED | 频率 | 最新日期 | 最新值 | 前值 |
 |---|---|---|---|---|---|
