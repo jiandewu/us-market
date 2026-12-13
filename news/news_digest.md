@@ -2,6 +2,11 @@
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
+| 1 | [美联储全票加息25基点 鹰派立场超出市场预期](2026/2026-12-12.md#news-1) | [Yahoo Finance](https://finance.yahoo.com/economy/policy/articles/audit-fed-says-rand-paul-114506040.html?.tsrc=rss) | 2026-12-12 06:45 | 利空 | DIA IVV QQQ SPY VOO |
+| 2 | [美收紧对华AI芯片出口漏洞 英伟达与AMD面临合规风险](2026/2026-12-12.md#news-2) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/nvda-amd-avgo-stocks-in-focus-us-closes-3-china-ai-chip-loopholes/cN5tKjAR9zM?.tsrc=rss) | 2026-12-13 03:30 | 利空 | AMD AVGO NVDA QQQ |
+| 3 | [AI信贷担忧冲击银行业 摩根大通主动回避高风险数据中心融资](2026/2026-12-12.md#news-3) | [Yahoo Finance](https://www.tikr.com/blog/jamie-dimon-jpmorgan-has-walked-away-from-a-lot-of-data-center-deals-its-bank-stock-slump-looks-misplaced?ref=yahoofinance&tlnk=yf-261213-pf2r5gx8&.tsrc=rss) | 2026-12-13 02:13 | 利空 | BAC JPM MS WFC |
+| 4 | [特朗普签署临时拨款法案 避免美国政府停摆危机](2026/2026-12-12.md#news-4) | [CNBC Top News](https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html) | 2026-12-12 17:01 | 利好 | DIA SPY VOO |
+| 5 | [美联储加息冲击加密资产 现货比特币ETF录得大幅净流出](2026/2026-12-12.md#news-5) | [Yahoo Finance](https://beincrypto.com/fidelity-bitcoin-etf-outflows-fed-hike/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss) | 2026-12-12 06:50 | 利空 | IBIT QQQ |
 | 1 | [美联储官员警告通胀加剧 沃勒呼吁进一步加息](2026/2026-12-11.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html) | 2026-12-11 14:52 | 利空 | DIA QQQ SPY |
 | 2 | [中东局势缓和预期推低油价 原油期货重挫6%](2026/2026-12-11.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html) | 2026-12-11 14:58 | 利空 | CVX DIA SPY XOM |
 | 3 | [博通第四季度营收大增97% 定制AI芯片业务强劲](2026/2026-12-11.md#news-3) | [Yahoo Finance](https://www.tikr.com/blog/look-whos-laughing-now-says-broadcoms-chip-chief-custom-chips-now-give-broadcom-pricing-power?ref=yahoofinance&tlnk=yf-261212-23qvcmhj&.tsrc=rss) | 2026-12-12 05:05 | 利好 | AMD AVGO NVDA QQQ |

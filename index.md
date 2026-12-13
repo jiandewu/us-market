@@ -4,19 +4,19 @@
 
 ## 每日要闻
 
-2026-12-11，完整列表见 [news/news_digest.md](news/news_digest.md)。
+2026-12-12，完整列表见 [news/news_digest.md](news/news_digest.md)。
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
-| 1 | [美联储官员警告通胀加剧 沃勒呼吁进一步加息](news/2026/2026-12-11.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html) | 2026-12-11 14:52 | 利空 | DIA QQQ SPY |
-| 2 | [中东局势缓和预期推低油价 原油期货重挫6%](news/2026/2026-12-11.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html) | 2026-12-11 14:58 | 利空 | CVX DIA SPY XOM |
-| 3 | [博通第四季度营收大增97% 定制AI芯片业务强劲](news/2026/2026-12-11.md#news-3) | [Yahoo Finance](https://www.tikr.com/blog/look-whos-laughing-now-says-broadcoms-chip-chief-custom-chips-now-give-broadcom-pricing-power?ref=yahoofinance&tlnk=yf-261212-23qvcmhj&.tsrc=rss) | 2026-12-12 05:05 | 利好 | AMD AVGO NVDA QQQ |
-| 4 | [Netflix击败竞争对手 斩获世界杯在美国的独家转播权](news/2026/2026-12-11.md#news-4) | [CNBC Top News](https://www.cnbc.com/2026/12/11/netflix-outbids-amazon-fox-univision-for-us-rights-to-2030-2034-world-cups.html) | 2026-12-11 18:39 | 利好 | AMZN NFLX |
-| 5 | [礼来口服糖尿病药物Foundayo获得FDA批准拓展新适应症](news/2026/2026-12-11.md#news-5) | [CNBC Top News](https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html) | 2026-12-11 16:43 | 利好 | LLY |
+| 1 | [美联储全票加息25基点 鹰派立场超出市场预期](news/2026/2026-12-12.md#news-1) | [Yahoo Finance](https://finance.yahoo.com/economy/policy/articles/audit-fed-says-rand-paul-114506040.html?.tsrc=rss) | 2026-12-12 06:45 | 利空 | DIA IVV QQQ SPY VOO |
+| 2 | [美收紧对华AI芯片出口漏洞 英伟达与AMD面临合规风险](news/2026/2026-12-12.md#news-2) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/nvda-amd-avgo-stocks-in-focus-us-closes-3-china-ai-chip-loopholes/cN5tKjAR9zM?.tsrc=rss) | 2026-12-13 03:30 | 利空 | AMD AVGO NVDA QQQ |
+| 3 | [AI信贷担忧冲击银行业 摩根大通主动回避高风险数据中心融资](news/2026/2026-12-12.md#news-3) | [Yahoo Finance](https://www.tikr.com/blog/jamie-dimon-jpmorgan-has-walked-away-from-a-lot-of-data-center-deals-its-bank-stock-slump-looks-misplaced?ref=yahoofinance&tlnk=yf-261213-pf2r5gx8&.tsrc=rss) | 2026-12-13 02:13 | 利空 | BAC JPM MS WFC |
+| 4 | [特朗普签署临时拨款法案 避免美国政府停摆危机](news/2026/2026-12-12.md#news-4) | [CNBC Top News](https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html) | 2026-12-12 17:01 | 利好 | DIA SPY VOO |
+| 5 | [美联储加息冲击加密资产 现货比特币ETF录得大幅净流出](news/2026/2026-12-12.md#news-5) | [Yahoo Finance](https://beincrypto.com/fidelity-bitcoin-etf-outflows-fed-hike/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss) | 2026-12-12 06:50 | 利空 | IBIT QQQ |
 
 ## 宏观数据
 
-**AI 解读（2026-12-11）**：最新公布的2026年11月CPI同比上涨3.73%，环比下降0.08%，而核心CPI环比上涨0.24%，同比增幅达2.93%，显示核心通胀仍具韧性；就业方面，截至12月5日当周首次申请失业救济人数升至19.3万人，较前值增加1.2万人。基准利率方面，12月9日联邦基金有效利率维持在3.89%，10年期美债收益率下滑9个基点至4.92%，2年期美债收益率下降5个基点至4.78%，收益率曲线倒挂有所缓解，同日VIX波动率指数下降5.04%至20.73。
+**AI 解读（2026-12-12）**：12月10日美联储加息后，联邦基金有效利率跳升25个基点至4.14%，10年期美债收益率微升至4.93%，2年期收益率保持在4.78%。12月11日10年与2年期利差微降1个基点至0.14%。受加息政策与地缘冲突外溢冲击，VIX波动率指数在12月10日暴涨26.53%至26.23，反映出紧缩政策下市场避险与恐慌情绪显著放大。
 
 | 指标 | FRED | 频率 | 最新日期 | 最新值 | 前值 |
 |---|---|---|---|---|---|
