@@ -4,15 +4,15 @@
 
 ## 每日要闻
 
-2026-12-12，完整列表见 [news/news_digest.md](news/news_digest.md)。
+2026-12-13，完整列表见 [news/news_digest.md](news/news_digest.md)。
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
-| 1 | [美联储全票加息25基点 鹰派立场超出市场预期](news/2026/2026-12-12.md#news-1) | [Yahoo Finance](https://finance.yahoo.com/economy/policy/articles/audit-fed-says-rand-paul-114506040.html?.tsrc=rss) | 2026-12-12 06:45 | 利空 | DIA IVV QQQ SPY VOO |
-| 2 | [美收紧对华AI芯片出口漏洞 英伟达与AMD面临合规风险](news/2026/2026-12-12.md#news-2) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/nvda-amd-avgo-stocks-in-focus-us-closes-3-china-ai-chip-loopholes/cN5tKjAR9zM?.tsrc=rss) | 2026-12-13 03:30 | 利空 | AMD AVGO NVDA QQQ |
-| 3 | [AI信贷担忧冲击银行业 摩根大通主动回避高风险数据中心融资](news/2026/2026-12-12.md#news-3) | [Yahoo Finance](https://www.tikr.com/blog/jamie-dimon-jpmorgan-has-walked-away-from-a-lot-of-data-center-deals-its-bank-stock-slump-looks-misplaced?ref=yahoofinance&tlnk=yf-261213-pf2r5gx8&.tsrc=rss) | 2026-12-13 02:13 | 利空 | BAC JPM MS WFC |
-| 4 | [特朗普签署临时拨款法案 避免美国政府停摆危机](news/2026/2026-12-12.md#news-4) | [CNBC Top News](https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html) | 2026-12-12 17:01 | 利好 | DIA SPY VOO |
-| 5 | [美联储加息冲击加密资产 现货比特币ETF录得大幅净流出](news/2026/2026-12-12.md#news-5) | [Yahoo Finance](https://beincrypto.com/fidelity-bitcoin-etf-outflows-fed-hike/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss) | 2026-12-12 06:50 | 利空 | IBIT QQQ |
+| 1 | [美联储鹰派加息立场持续施压市场前景](news/2026/2026-12-13.md#news-1) | [MarketWatch](https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories) | 2026-12-13 10:56 | 利空 | DIA QQQ SPY VOO |
+| 2 | [美股期指在上周下跌后小幅反弹，静待关键通胀数据](news/2026/2026-12-13.md#news-2) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-overnight-after-weekly-loss-markets-await-key-inflation-data-vktx-pfg-ccmp-arm-flut-stocks-in-focus/cN5v0SAR9C4?.tsrc=rss) | 2026-12-13 22:24 | 不确定 | DIA IVV QQQ SPY |
+| 3 | [甲骨文与美光财报来袭，检验AI资本开支与存储需求](news/2026/2026-12-13.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/markets/article/oracle-micron-earnings-put-ai-spending-and-chip-demand-in-focus-025739272.html?.tsrc=rss) | 2026-12-13 21:57 | 中性 | MU NVDA ORCL QQQ |
+| 4 | [美伊霍尔木兹海峡局势加剧地缘与能源风险](news/2026/2026-12-13.md#news-4) | [CNBC Top News](https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html) | 2026-12-13 16:13 | 不确定 | CVX SPY XOM |
+| 5 | [微软全球服务中断波及多国航班与企业运营](news/2026/2026-12-13.md#news-5) | [CNBC Top News](https://www.cnbc.com/2026/12/14/india-indigo-flights-cancelled-microsoft-outage.html) | 2026-12-13 22:17 | 利空 | MSFT QQQ |
 
 ## 宏观数据
 
