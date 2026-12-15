@@ -2,6 +2,11 @@
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
+| 1 | [St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation](2026/2026-12-14.md#news-1) | [CNBC Markets](https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html) | 2026-12-14 09:31 | 不确定 |  |
+| 2 | [India’s retail inflation jumps to 6.17% in November, undershooting forecasts](2026/2026-12-14.md#news-2) | [CNBC Economy](https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html) | 2026-12-14 06:07 | 不确定 |  |
+| 3 | [Fed's Warsh may not be able to avoid the Cook case much longer](2026/2026-12-14.md#news-3) | [CNBC Economy](https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html) | 2026-12-14 08:08 | 不确定 |  |
+| 4 | [Oracle beats on earnings and guidance as cloud revenue jumps 80%](2026/2026-12-14.md#news-4) | [CNBC Top News](https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html) | 2026-12-14 18:51 | 不确定 |  |
+| 5 | [Read the email threatening to end the Lakers' TV deal](2026/2026-12-14.md#news-5) | [CNBC Top News](https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html) | 2026-12-15 05:29 | 不确定 |  |
 | 1 | [美联储鹰派加息立场持续施压市场前景](2026/2026-12-13.md#news-1) | [MarketWatch](https://www.marketwatch.com/story/what-made-the-fed-change-its-tune-on-inflation-and-start-talking-tough-about-raising-rates-7e07870b?mod=mw_rss_topstories) | 2026-12-13 10:56 | 利空 | DIA QQQ SPY VOO |
 | 2 | [美股期指在上周下跌后小幅反弹，静待关键通胀数据](2026/2026-12-13.md#news-2) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-overnight-after-weekly-loss-markets-await-key-inflation-data-vktx-pfg-ccmp-arm-flut-stocks-in-focus/cN5v0SAR9C4?.tsrc=rss) | 2026-12-13 22:24 | 不确定 | DIA IVV QQQ SPY |
 | 3 | [甲骨文与美光财报来袭，检验AI资本开支与存储需求](2026/2026-12-13.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/markets/article/oracle-micron-earnings-put-ai-spending-and-chip-demand-in-focus-025739272.html?.tsrc=rss) | 2026-12-13 21:57 | 中性 | MU NVDA ORCL QQQ |

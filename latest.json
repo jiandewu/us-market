@@ -1,22 +1,22 @@
 {
- "date": "2026-12-13",
- "updated": "2026-12-14T04:59:11+00:00",
- "summary": "美股期指在经历上周抛售与加息压力后小幅反弹，市场焦点转向即将公布的关键通胀数据及甲骨文、美光科技等重要财报。与此同时，美联储鹰派表态与地缘局势对经济增长的压制隐忧仍存，限制了整体风险偏好的修复力度。",
+ "date": "2026-12-14",
+ "updated": "2026-12-15T15:42:30+00:00",
+ "summary": "",
  "items": [
   {
-   "title": "美联储鹰派加息立场持续施压市场前景",
-   "impact": "利空",
-   "url": "news/2026/2026-12-13.html#news-1"
-  },
-  {
-   "title": "美股期指在上周下跌后小幅反弹，静待关键通胀数据",
+   "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
    "impact": "不确定",
-   "url": "news/2026/2026-12-13.html#news-2"
+   "url": "news/2026/2026-12-14.html#news-1"
   },
   {
-   "title": "甲骨文与美光财报来袭，检验AI资本开支与存储需求",
-   "impact": "中性",
-   "url": "news/2026/2026-12-13.html#news-3"
+   "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
+   "impact": "不确定",
+   "url": "news/2026/2026-12-14.html#news-2"
+  },
+  {
+   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+   "impact": "不确定",
+   "url": "news/2026/2026-12-14.html#news-3"
   }
  ],
  "macro": [
