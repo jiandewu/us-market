@@ -2,6 +2,11 @@
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
+| 1 | [纽约联储主席威廉姆斯暗示或需继续加息](2026/2026-12-15.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html) | 2026-12-15 15:34 | 利空 | DIA QQQ SPY |
+| 2 | [特朗普与习近平会晤，称美方愿向中国出口更多芯片](2026/2026-12-15.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html) | 2026-12-16 02:58 | 利好 | AMD AVGO NVDA QQQ |
+| 3 | [甲骨文云基础设施收入翻倍，CEO看好强劲需求环境](2026/2026-12-15.md#news-3) | [Yahoo Finance](https://www.tikr.com/blog/oracles-ceo-sees-a-higher-demand-environment-than-ever-as-cloud-infrastructure-revenue-more-than-doubles?ref=yahoofinance&tlnk=yf-261216-gff33328&.tsrc=rss) | 2026-12-15 21:25 | 利好 | AMZN GOOGL MSFT ORCL |
+| 4 | [联合健康发布 2027 年业绩指引，利润底线超预期](2026/2026-12-15.md#news-4) | [Yahoo Finance](https://finance.yahoo.com/healthcare/articles/unitedhealth-sets-2027-earnings-floor-232618414.html?.tsrc=rss) | 2026-12-15 18:26 | 中性 | DIA UNH |
+| 5 | [英伟达股价较高点回调 50%，分析师呼吁保持耐心](2026/2026-12-15.md#news-5) | [MarketWatch](https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories) | 2026-12-15 20:35 | 利空 | NVDA QQQ VGT |
 | 1 | [St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation](2026/2026-12-14.md#news-1) | [CNBC Markets](https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html) | 2026-12-14 09:31 | 不确定 |  |
 | 2 | [India’s retail inflation jumps to 6.17% in November, undershooting forecasts](2026/2026-12-14.md#news-2) | [CNBC Economy](https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html) | 2026-12-14 06:07 | 不确定 |  |
 | 3 | [Fed's Warsh may not be able to avoid the Cook case much longer](2026/2026-12-14.md#news-3) | [CNBC Economy](https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html) | 2026-12-14 08:08 | 不确定 |  |

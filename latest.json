@@ -1,22 +1,22 @@
 {
- "date": "2026-12-14",
- "updated": "2026-12-15T15:42:30+00:00",
- "summary": "",
+ "date": "2026-12-15",
+ "updated": "2026-12-16T11:42:59+00:00",
+ "summary": "美股市场近期受鹰派央行预期、通胀忧虑以及 AI 概念股回撤影响持续承压，道指与纳指相继抹去年度涨幅。不过，中美芯片出口监管出现放宽曙光，加上部分大型科技股的强劲基本面，为市场在年尾寻找反弹契机提供了支撑。",
  "items": [
   {
-   "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-   "impact": "不确定",
-   "url": "news/2026/2026-12-14.html#news-1"
+   "title": "纽约联储主席威廉姆斯暗示或需继续加息",
+   "impact": "利空",
+   "url": "news/2026/2026-12-15.html#news-1"
   },
   {
-   "title": "India’s retail inflation jumps to 6.17% in November, undershooting forecasts",
-   "impact": "不确定",
-   "url": "news/2026/2026-12-14.html#news-2"
+   "title": "特朗普与习近平会晤，称美方愿向中国出口更多芯片",
+   "impact": "利好",
+   "url": "news/2026/2026-12-15.html#news-2"
   },
   {
-   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-   "impact": "不确定",
-   "url": "news/2026/2026-12-14.html#news-3"
+   "title": "甲骨文云基础设施收入翻倍，CEO看好强劲需求环境",
+   "impact": "利好",
+   "url": "news/2026/2026-12-15.html#news-3"
   }
  ],
  "macro": [

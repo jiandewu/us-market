@@ -4,19 +4,19 @@
 
 ## 每日要闻
 
-2026-12-14，完整列表见 [news/news_digest.md](news/news_digest.md)。
+2026-12-15，完整列表见 [news/news_digest.md](news/news_digest.md)。
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
-| 1 | [St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation](news/2026/2026-12-14.md#news-1) | [CNBC Markets](https://www.cnbc.com/2026/12/14/fed-alberto-musalem-interest-rate-hikes-inflation.html) | 2026-12-14 09:31 | 不确定 |  |
-| 2 | [India’s retail inflation jumps to 6.17% in November, undershooting forecasts](news/2026/2026-12-14.md#news-2) | [CNBC Economy](https://www.cnbc.com/2026/12/14/india-inflation-november-food-oil.html) | 2026-12-14 06:07 | 不确定 |  |
-| 3 | [Fed's Warsh may not be able to avoid the Cook case much longer](news/2026/2026-12-14.md#news-3) | [CNBC Economy](https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html) | 2026-12-14 08:08 | 不确定 |  |
-| 4 | [Oracle beats on earnings and guidance as cloud revenue jumps 80%](news/2026/2026-12-14.md#news-4) | [CNBC Top News](https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html) | 2026-12-14 18:51 | 不确定 |  |
-| 5 | [Read the email threatening to end the Lakers' TV deal](news/2026/2026-12-14.md#news-5) | [CNBC Top News](https://www.cnbc.com/2026/12/14/read-the-email-threatening-to-end-the-lakers-tv-deal.html) | 2026-12-15 05:29 | 不确定 |  |
+| 1 | [纽约联储主席威廉姆斯暗示或需继续加息](news/2026/2026-12-15.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html) | 2026-12-15 15:34 | 利空 | DIA QQQ SPY |
+| 2 | [特朗普与习近平会晤，称美方愿向中国出口更多芯片](news/2026/2026-12-15.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html) | 2026-12-16 02:58 | 利好 | AMD AVGO NVDA QQQ |
+| 3 | [甲骨文云基础设施收入翻倍，CEO看好强劲需求环境](news/2026/2026-12-15.md#news-3) | [Yahoo Finance](https://www.tikr.com/blog/oracles-ceo-sees-a-higher-demand-environment-than-ever-as-cloud-infrastructure-revenue-more-than-doubles?ref=yahoofinance&tlnk=yf-261216-gff33328&.tsrc=rss) | 2026-12-15 21:25 | 利好 | AMZN GOOGL MSFT ORCL |
+| 4 | [联合健康发布 2027 年业绩指引，利润底线超预期](news/2026/2026-12-15.md#news-4) | [Yahoo Finance](https://finance.yahoo.com/healthcare/articles/unitedhealth-sets-2027-earnings-floor-232618414.html?.tsrc=rss) | 2026-12-15 18:26 | 中性 | DIA UNH |
+| 5 | [英伟达股价较高点回调 50%，分析师呼吁保持耐心](news/2026/2026-12-15.md#news-5) | [MarketWatch](https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories) | 2026-12-15 20:35 | 利空 | NVDA QQQ VGT |
 
 ## 宏观数据
 
-**AI 解读（2026-12-12）**：12月10日美联储加息后，联邦基金有效利率跳升25个基点至4.14%，10年期美债收益率微升至4.93%，2年期收益率保持在4.78%。12月11日10年与2年期利差微降1个基点至0.14%。受加息政策与地缘冲突外溢冲击，VIX波动率指数在12月10日暴涨26.53%至26.23，反映出紧缩政策下市场避险与恐慌情绪显著放大。
+**AI 解读（2026-12-15）**：在宏观利率方面，截至 2026 年 12 月 11 日，联邦基金有效利率维持在 4.14% 不变；同时 10 年期美债收益率下行 5 个基点至 4.88%，2 年期收益率下行 4 个基点至 4.74%，显示出长短端利率小幅回落。VIX 波动率指数大幅下降 11.36% 至 23.25，显示出市场恐慌情绪显著缓解，10 年与 2 年期美债利差保持在 0.14% 稳定平坦的状态。
 
 | 指标 | FRED | 频率 | 最新日期 | 最新值 | 前值 |
 |---|---|---|---|---|---|
