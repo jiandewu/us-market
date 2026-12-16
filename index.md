@@ -20,11 +20,11 @@
 
 | 指标 | FRED | 频率 | 最新日期 | 最新值 | 前值 |
 |---|---|---|---|---|---|
-| 联邦基金有效利率 | [DFF](https://fred.stlouisfed.org/series/DFF) | 日 | 2026-12-11 | 4.14 | 4.14 |
-| 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-12-11 | 4.74 | 4.78 |
-| 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-12-11 | 4.88 | 4.93 |
-| 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-12-14 | 0.14 | 0.14 |
-| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-11 | 23.25 | 26.23 |
+| 联邦基金有效利率 | [DFF](https://fred.stlouisfed.org/series/DFF) | 日 | 2026-12-14 | 4.14 | 4.14 |
+| 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-12-14 | 4.72 | 4.74 |
+| 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-12-14 | 4.86 | 4.88 |
+| 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-12-15 | 0.17 | 0.14 |
+| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-14 | 24.61 | 23.25 |
 | WTI 原油价格 | [DCOILWTICO](https://fred.stlouisfed.org/series/DCOILWTICO) | 日 | 2026-12-08 | 84.21 | 83.58 |
 | 广义美元指数 | [DTWEXBGS](https://fred.stlouisfed.org/series/DTWEXBGS) | 日 | 2026-12-11 | 125.1602 | 125.2032 |
 | 首次申请失业救济人数 | [ICSA](https://fred.stlouisfed.org/series/ICSA) | 周 | 2026-12-05 | 193000 | 181000 |
@@ -42,6 +42,10 @@
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-15 16:15 | JPM | JPMORGAN CHASE & CO | [8-K](https://www.sec.gov/Archives/edgar/data/19617/000119312526497514/d167159d8k.htm) | 其他事件；财务报表和附件 |
+| 2026-12-15 16:15 | UNH | UNITEDHEALTH GROUP INC | [8-K](https://www.sec.gov/Archives/edgar/data/731766/000073176626000288/unh-20261215.htm) | Reg FD 披露 |
+| 2026-12-15 16:10 | ORCL | ORACLE CORP | [10-Q](https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm) | 季报 |
+| 2026-12-15 12:11 | AXP | AMERICAN EXPRESS CO | [8-K](https://www.sec.gov/Archives/edgar/data/4962/000000496226000454/axp-20261215.htm) | Reg FD 披露 |
 | 2026-12-14 16:38 | KO | COCA COLA CO | [8-K](https://www.sec.gov/Archives/edgar/data/21344/000155278126000573/e26465_ko-8k.htm) | 董事或高管变动；财务报表和附件 |
 | 2026-12-14 16:15 | ORCL | ORACLE CORP | [8-K](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm) | 经营业绩；其他事件；财务报表和附件 |
 | 2026-12-14 16:06 | PM | Philip Morris International Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/1413329/000162828026078899/pm-20261210.htm) | 董事或高管变动 |
@@ -58,27 +62,23 @@
 | 2026-12-09 16:23 | COST | COSTCO WHOLESALE CORP /NEW | [DEF 14A](https://www.sec.gov/Archives/edgar/data/909832/000090983226000176/cost-20261209.htm) | 股东大会委托书 |
 | 2026-12-09 16:17 | AVGO | Broadcom Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm) | 经营业绩；其他事件；财务报表和附件 |
 | 2026-12-09 16:11 | MSFT | MICROSOFT CORP | [8-K](https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm) | 股东投票结果 |
-| 2026-12-08 16:38 | META | Meta Platforms, Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm) | 董事或高管变动 |
-| 2026-12-08 16:09 | AMD | ADVANCED MICRO DEVICES INC | [8-K](https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm) | 董事或高管变动 |
-| 2026-12-08 16:05 | TMUS | T-Mobile US, Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/1283699/000119312526491005/d199747d8k.htm) | 董事或高管变动 |
-| 2026-12-08 07:04 | JNJ | JOHNSON & JOHNSON | [8-K](https://www.sec.gov/Archives/edgar/data/200406/000020040626000207/jnj-20261208.htm) | Reg FD 披露；财务报表和附件 |
 
 ## 最新内部人交易（Form 3/4/144）
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-15 19:16 | WELL | WELLTOWER INC. | [144](https://www.sec.gov/Archives/edgar/data/766704/000195824426000804/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
+| 2026-12-15 19:00 | TSLA | Tesla, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1318605/000110465926137459/xslF345X06/tm2631875-1_4seq1.xml) | 内部人交易 |
+| 2026-12-15 18:03 | MSFT | MICROSOFT CORP | [4](https://www.sec.gov/Archives/edgar/data/789019/000078901926000292/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-15 18:03 | MSFT | MICROSOFT CORP | [4](https://www.sec.gov/Archives/edgar/data/789019/000078901926000291/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-15 18:02 | MSFT | MICROSOFT CORP | [3](https://www.sec.gov/Archives/edgar/data/789019/000078901926000290/xslF345X06/form3.xml) | 新任内部人持股 |
+| 2026-12-15 16:44 | CRM | Salesforce, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000266/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-15 16:38 | AMD | ADVANCED MICRO DEVICES INC | [144](https://www.sec.gov/Archives/edgar/data/2488/000195004726012292/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
+| 2026-12-15 16:18 | AMD | ADVANCED MICRO DEVICES INC | [144](https://www.sec.gov/Archives/edgar/data/2488/000195004726012274/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
+| 2026-12-15 16:17 | AMD | ADVANCED MICRO DEVICES INC | [4](https://www.sec.gov/Archives/edgar/data/2488/000000248826000227/xslF345X06/wk-form4_1797369424.xml) | 内部人交易 |
+| 2026-12-15 16:11 | AMD | ADVANCED MICRO DEVICES INC | [4](https://www.sec.gov/Archives/edgar/data/2488/000000248826000225/xslF345X06/wk-form4_1797369095.xml) | 内部人交易 |
+| 2026-12-15 12:53 | COST | COSTCO WHOLESALE CORP /NEW | [144](https://www.sec.gov/Archives/edgar/data/909832/000195917326008824/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
 | 2026-12-14 21:49 | AVGO | Broadcom Inc. | [144](https://www.sec.gov/Archives/edgar/data/1730168/000197372726000070/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
 | 2026-12-14 20:21 | ABT | ABBOTT LABORATORIES | [144](https://www.sec.gov/Archives/edgar/data/1800/000110465926137069/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
 | 2026-12-14 18:58 | TMUS | T-Mobile US, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1283699/000128369926000140/xslF345X06/wk-form4_1797292713.xml) | 内部人交易 |
 | 2026-12-14 18:53 | AVGO | Broadcom Inc. | [144](https://www.sec.gov/Archives/edgar/data/1730168/000197372726000068/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
-| 2026-12-14 18:47 | AVGO | Broadcom Inc. | [144](https://www.sec.gov/Archives/edgar/data/1730168/000197372726000067/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
-| 2026-12-14 18:28 | CSCO | CISCO SYSTEMS, INC. | [4](https://www.sec.gov/Archives/edgar/data/858877/000201528726000027/xslF345X06/wk-form4_1797290883.xml) | 内部人交易 |
-| 2026-12-14 18:28 | CSCO | CISCO SYSTEMS, INC. | [4](https://www.sec.gov/Archives/edgar/data/858877/000085887726000209/xslF345X06/wk-form4_1797290927.xml) | 内部人交易 |
-| 2026-12-14 18:26 | CSCO | CISCO SYSTEMS, INC. | [4](https://www.sec.gov/Archives/edgar/data/858877/000085887726000208/xslF345X06/wk-form4_1797290804.xml) | 内部人交易 |
-| 2026-12-14 18:25 | CSCO | CISCO SYSTEMS, INC. | [4](https://www.sec.gov/Archives/edgar/data/858877/000085887726000207/xslF345X06/wk-form4_1797290745.xml) | 内部人交易 |
-| 2026-12-14 17:14 | TSLA | Tesla, Inc. | [144](https://www.sec.gov/Archives/edgar/data/1318605/000195004726012246/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
-| 2026-12-14 16:58 | INTU | INTUIT INC. | [4](https://www.sec.gov/Archives/edgar/data/896878/000162828026078942/xslF345X06/wk-form4_1797285521.xml) | 内部人交易 |
-| 2026-12-14 16:54 | INTU | INTUIT INC. | [4](https://www.sec.gov/Archives/edgar/data/896878/000162828026078936/xslF345X06/wk-form4_1797285242.xml) | 内部人交易 |
-| 2026-12-14 16:51 | INTU | INTUIT INC. | [4](https://www.sec.gov/Archives/edgar/data/896878/000162828026078930/xslF345X06/wk-form4_1797285116.xml) | 内部人交易 |
-| 2026-12-14 16:42 | CSCO | CISCO SYSTEMS, INC. | [144](https://www.sec.gov/Archives/edgar/data/858877/000195004726012227/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
-| 2026-12-14 16:42 | CSCO | CISCO SYSTEMS, INC. | [144](https://www.sec.gov/Archives/edgar/data/858877/000195004726012226/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
