@@ -24,11 +24,11 @@
 | 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-12-15 | 4.67 | 4.72 |
 | 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-12-15 | 4.84 | 4.86 |
 | 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-12-16 | 0.19 | 0.17 |
-| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-15 | 25.40 | 24.61 |
+| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-16 | 23.77 | 25.40 |
 | WTI 原油价格 | [DCOILWTICO](https://fred.stlouisfed.org/series/DCOILWTICO) | 日 | 2026-12-15 | 77.73 | 79.19 |
 | 广义美元指数 | [DTWEXBGS](https://fred.stlouisfed.org/series/DTWEXBGS) | 日 | 2026-12-11 | 125.1602 | 125.2032 |
 | 首次申请失业救济人数 | [ICSA](https://fred.stlouisfed.org/series/ICSA) | 周 | 2026-12-12 | 181000 | 195000 |
-| 30 年期房贷利率 | [MORTGAGE30US](https://fred.stlouisfed.org/series/MORTGAGE30US) | 周 | 2026-12-10 | 7.23 | 7.21 |
+| 30 年期房贷利率 | [MORTGAGE30US](https://fred.stlouisfed.org/series/MORTGAGE30US) | 周 | 2026-12-17 | 7.15 | 7.23 |
 | CPI | [CPIAUCSL](https://fred.stlouisfed.org/series/CPIAUCSL) | 月 | 2026-11-01 | 337.196 | 337.476 |
 | 核心 CPI | [CPILFESL](https://fred.stlouisfed.org/series/CPILFESL) | 月 | 2026-11-01 | 340.732 | 339.900 |
 | 核心 PCE 物价指数 | [PCEPILFE](https://fred.stlouisfed.org/series/PCEPILFE) | 月 | 2026-10-01 | 131.312 | 130.929 |
@@ -67,6 +67,8 @@
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-17 14:17 | XOM | ExxonMobil Holdings Corp | [4](https://www.sec.gov/Archives/edgar/data/2115436/000211543626000056/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-17 10:39 | WMT | Walmart Inc. | [144](https://www.sec.gov/Archives/edgar/data/104169/000194984626000737/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
 | 2026-12-16 21:57 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526500203/xslF345X06/ownership.xml) | 内部人交易 |
 | 2026-12-16 21:46 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526500189/xslF345X06/ownership.xml) | 内部人交易 |
 | 2026-12-16 21:37 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526500186/xslF345X06/ownership.xml) | 内部人交易 |
@@ -80,5 +82,3 @@
 | 2026-12-16 19:51 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526499945/xslF345X06/ownership.xml) | 内部人交易 |
 | 2026-12-16 19:00 | TSLA | Tesla, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1318605/000110465926137966/xslF345X06/tm2632077-1_4seq1.xml) | 内部人交易 |
 | 2026-12-16 18:16 | COST | COSTCO WHOLESALE CORP /NEW | [4](https://www.sec.gov/Archives/edgar/data/909832/000090983226000193/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-16 18:14 | COST | COSTCO WHOLESALE CORP /NEW | [4](https://www.sec.gov/Archives/edgar/data/909832/000090983226000191/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-16 18:11 | COST | COSTCO WHOLESALE CORP /NEW | [4](https://www.sec.gov/Archives/edgar/data/909832/000090983226000189/xslF345X06/form4.xml) | 内部人交易 |
