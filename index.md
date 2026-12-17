@@ -67,18 +67,18 @@
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
-| 2026-12-16 17:09 | WELL | WELLTOWER INC. | [4](https://www.sec.gov/Archives/edgar/data/766704/000119312526499558/xslF345X06/ownership.xml) | 内部人交易 |
-| 2026-12-16 17:07 | ABT | ABBOTT LABORATORIES | [4](https://www.sec.gov/Archives/edgar/data/1800/000162056426000014/xslF345X06/form4-12162026_101232.xml) | 内部人交易 |
-| 2026-12-16 17:04 | NVDA | NVIDIA CORP | [4](https://www.sec.gov/Archives/edgar/data/1045810/000169684126000022/xslF345X06/wk-form4_1797458686.xml) | 内部人交易 |
-| 2026-12-16 16:19 | INTU | INTUIT INC. | [144](https://www.sec.gov/Archives/edgar/data/896878/000195004726012348/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
-| 2026-12-16 16:16 | AVGO | Broadcom Inc. | [4](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137886/xslF345X06/tm2632044-2_4seq1.xml) | 内部人交易 |
-| 2026-12-16 16:15 | AVGO | Broadcom Inc. | [4](https://www.sec.gov/Archives/edgar/data/1730168/000110465926137882/xslF345X06/tm2632044-1_4seq1.xml) | 内部人交易 |
-| 2026-12-16 16:05 | QCOM | QUALCOMM INC/DE | [144](https://www.sec.gov/Archives/edgar/data/804328/000195004726012340/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
-| 2026-12-16 16:04 | QCOM | QUALCOMM INC/DE | [144](https://www.sec.gov/Archives/edgar/data/804328/000195004726012337/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
-| 2026-12-15 19:16 | WELL | WELLTOWER INC. | [144](https://www.sec.gov/Archives/edgar/data/766704/000195824426000804/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
-| 2026-12-15 19:00 | TSLA | Tesla, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1318605/000110465926137459/xslF345X06/tm2631875-1_4seq1.xml) | 内部人交易 |
-| 2026-12-15 18:03 | MSFT | MICROSOFT CORP | [4](https://www.sec.gov/Archives/edgar/data/789019/000078901926000292/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-15 18:03 | MSFT | MICROSOFT CORP | [4](https://www.sec.gov/Archives/edgar/data/789019/000078901926000291/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-15 18:02 | MSFT | MICROSOFT CORP | [3](https://www.sec.gov/Archives/edgar/data/789019/000078901926000290/xslF345X06/form3.xml) | 新任内部人持股 |
-| 2026-12-15 16:44 | CRM | Salesforce, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000266/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-15 16:38 | AMD | ADVANCED MICRO DEVICES INC | [144](https://www.sec.gov/Archives/edgar/data/2488/000195004726012292/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
+| 2026-12-16 21:57 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526500203/xslF345X06/ownership.xml) | 内部人交易 |
+| 2026-12-16 21:46 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526500189/xslF345X06/ownership.xml) | 内部人交易 |
+| 2026-12-16 21:37 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526500186/xslF345X06/ownership.xml) | 内部人交易 |
+| 2026-12-16 21:22 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526500169/xslF345X06/ownership.xml) | 内部人交易 |
+| 2026-12-16 21:03 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526500129/xslF345X06/ownership.xml) | 内部人交易 |
+| 2026-12-16 20:41 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526500080/xslF345X06/ownership.xml) | 内部人交易 |
+| 2026-12-16 20:08 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526499990/xslF345X06/ownership.xml) | 内部人交易 |
+| 2026-12-16 19:52 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526499949/xslF345X06/ownership.xml) | 内部人交易 |
+| 2026-12-16 19:52 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526499948/xslF345X06/ownership.xml) | 内部人交易 |
+| 2026-12-16 19:52 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526499947/xslF345X06/ownership.xml) | 内部人交易 |
+| 2026-12-16 19:51 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526499945/xslF345X06/ownership.xml) | 内部人交易 |
+| 2026-12-16 19:00 | TSLA | Tesla, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1318605/000110465926137966/xslF345X06/tm2632077-1_4seq1.xml) | 内部人交易 |
+| 2026-12-16 18:16 | COST | COSTCO WHOLESALE CORP /NEW | [4](https://www.sec.gov/Archives/edgar/data/909832/000090983226000193/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-16 18:14 | COST | COSTCO WHOLESALE CORP /NEW | [4](https://www.sec.gov/Archives/edgar/data/909832/000090983226000191/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-16 18:11 | COST | COSTCO WHOLESALE CORP /NEW | [4](https://www.sec.gov/Archives/edgar/data/909832/000090983226000189/xslF345X06/form4.xml) | 内部人交易 |
