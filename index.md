@@ -27,7 +27,7 @@
 | VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-15 | 25.40 | 24.61 |
 | WTI 原油价格 | [DCOILWTICO](https://fred.stlouisfed.org/series/DCOILWTICO) | 日 | 2026-12-15 | 77.73 | 79.19 |
 | 广义美元指数 | [DTWEXBGS](https://fred.stlouisfed.org/series/DTWEXBGS) | 日 | 2026-12-11 | 125.1602 | 125.2032 |
-| 首次申请失业救济人数 | [ICSA](https://fred.stlouisfed.org/series/ICSA) | 周 | 2026-12-05 | 193000 | 181000 |
+| 首次申请失业救济人数 | [ICSA](https://fred.stlouisfed.org/series/ICSA) | 周 | 2026-12-12 | 181000 | 195000 |
 | 30 年期房贷利率 | [MORTGAGE30US](https://fred.stlouisfed.org/series/MORTGAGE30US) | 周 | 2026-12-10 | 7.23 | 7.21 |
 | CPI | [CPIAUCSL](https://fred.stlouisfed.org/series/CPIAUCSL) | 月 | 2026-11-01 | 337.196 | 337.476 |
 | 核心 CPI | [CPILFESL](https://fred.stlouisfed.org/series/CPILFESL) | 月 | 2026-11-01 | 340.732 | 339.900 |
@@ -42,6 +42,7 @@
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-16 18:17 | TSM | TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD | [6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm) | 外国公司临时报告 |
 | 2026-12-16 16:55 | AVGO | Broadcom Inc. | [10-K](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm) | 年报 |
 | 2026-12-16 16:38 | COST | COSTCO WHOLESALE CORP /NEW | [10-Q](https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm) | 季报 |
 | 2026-12-16 06:08 | TSM | TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD | [6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000876/tsmcazagm20261216.htm) | 外国公司临时报告 |
@@ -61,7 +62,6 @@
 | 2026-12-09 16:45 | V | VISA INC. | [DEF 14A](https://www.sec.gov/Archives/edgar/data/1403161/000130817926000453/v-20261209.htm) | 股东大会委托书 |
 | 2026-12-09 16:41 | NVDA | NVIDIA CORP | [10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm) | 季报 |
 | 2026-12-09 16:39 | NVDA | NVIDIA CORP | [8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm) | 董事或高管变动 |
-| 2026-12-09 16:32 | T | AT&T INC. | [8-K](https://www.sec.gov/Archives/edgar/data/732717/000119312526492125/d94739d8k.htm) | 董事或高管变动；财务报表和附件 |
 
 ## 最新内部人交易（Form 3/4/144）
 
