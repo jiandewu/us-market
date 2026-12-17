@@ -4,19 +4,19 @@
 
 ## 每日要闻
 
-2026-12-15，完整列表见 [news/news_digest.md](news/news_digest.md)。
+2026-12-16，完整列表见 [news/news_digest.md](news/news_digest.md)。
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
-| 1 | [纽约联储主席威廉姆斯暗示或需继续加息](news/2026/2026-12-15.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html) | 2026-12-15 15:34 | 利空 | DIA QQQ SPY |
-| 2 | [特朗普与习近平会晤，称美方愿向中国出口更多芯片](news/2026/2026-12-15.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html) | 2026-12-16 02:58 | 利好 | AMD AVGO NVDA QQQ |
-| 3 | [甲骨文云基础设施收入翻倍，CEO看好强劲需求环境](news/2026/2026-12-15.md#news-3) | [Yahoo Finance](https://www.tikr.com/blog/oracles-ceo-sees-a-higher-demand-environment-than-ever-as-cloud-infrastructure-revenue-more-than-doubles?ref=yahoofinance&tlnk=yf-261216-gff33328&.tsrc=rss) | 2026-12-15 21:25 | 利好 | AMZN GOOGL MSFT ORCL |
-| 4 | [联合健康发布 2027 年业绩指引，利润底线超预期](news/2026/2026-12-15.md#news-4) | [Yahoo Finance](https://finance.yahoo.com/healthcare/articles/unitedhealth-sets-2027-earnings-floor-232618414.html?.tsrc=rss) | 2026-12-15 18:26 | 中性 | DIA UNH |
-| 5 | [英伟达股价较高点回调 50%，分析师呼吁保持耐心](news/2026/2026-12-15.md#news-5) | [MarketWatch](https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories) | 2026-12-15 20:35 | 利空 | NVDA QQQ VGT |
+| 1 | [苹果与美光科技签署85亿美元高端存储芯片合作协议](news/2026/2026-12-16.md#news-1) | [Yahoo Finance](https://finance.yahoo.com/technology/articles/micron-technology-mu-lands-8-232236138.html?.tsrc=rss) | 2026-12-16 18:22 | 利好 | AAPL AVGO MU NVDA QQQ |
+| 2 | [芯片板块强劲反弹带动美股大盘止跌回升](news/2026/2026-12-16.md#news-2) | [Yahoo Finance](https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/?.tsrc=rss) | 2026-12-16 17:15 | 利好 | AVGO MSFT NVDA QQQ SPY |
+| 3 | [消息称SpaceX与博通合作开发自研AI芯片](news/2026/2026-12-16.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/elon-musk-went-nvidia-now-014900571.html?.tsrc=rss) | 2026-12-16 20:49 | 中性 | AVGO MSFT NVDA |
+| 4 | [收益率曲线趋平与网络安全担忧拖累银行股陷熊市](news/2026/2026-12-16.md#news-4) | [CNBC Top News](https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html) | 2026-12-16 17:44 | 利空 | BAC GS JPM MS WFC |
+| 5 | [微软与亚马逊加入白宫AI安全协议](news/2026/2026-12-16.md#news-5) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/amazon-microsoft-join-google-meta-in-trump-s-ai-safety-pact-what-it-means-for-big-tech/cNdcG9KRacB?.tsrc=rss) | 2026-12-16 21:22 | 利好 | AMZN GOOGL META MSFT |
 
 ## 宏观数据
 
-**AI 解读（2026-12-15）**：在宏观利率方面，截至 2026 年 12 月 11 日，联邦基金有效利率维持在 4.14% 不变；同时 10 年期美债收益率下行 5 个基点至 4.88%，2 年期收益率下行 4 个基点至 4.74%，显示出长短端利率小幅回落。VIX 波动率指数大幅下降 11.36% 至 23.25，显示出市场恐慌情绪显著缓解，10 年与 2 年期美债利差保持在 0.14% 稳定平坦的状态。
+**AI 解读（2026-12-16）**：12月15日美债收益率小幅下行，10年期与2年期收益率分别降至4.84%和4.67%，带动10年与2年期利差走扩至0.19%；WTI原油价格同日回调至每桶77.73美元。虽然近期利率曲线利差有所恢复，但受收益率曲线走平及网络安全隐忧拖累，银行股此前经历多日连续下跌；宏观与行业压力的交织构成了大盘反弹背景下的结构性分化。
 
 | 指标 | FRED | 频率 | 最新日期 | 最新值 | 前值 |
 |---|---|---|---|---|---|

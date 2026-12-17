@@ -2,6 +2,11 @@
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
+| 1 | [苹果与美光科技签署85亿美元高端存储芯片合作协议](2026/2026-12-16.md#news-1) | [Yahoo Finance](https://finance.yahoo.com/technology/articles/micron-technology-mu-lands-8-232236138.html?.tsrc=rss) | 2026-12-16 18:22 | 利好 | AAPL AVGO MU NVDA QQQ |
+| 2 | [芯片板块强劲反弹带动美股大盘止跌回升](2026/2026-12-16.md#news-2) | [Yahoo Finance](https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/?.tsrc=rss) | 2026-12-16 17:15 | 利好 | AVGO MSFT NVDA QQQ SPY |
+| 3 | [消息称SpaceX与博通合作开发自研AI芯片](2026/2026-12-16.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/elon-musk-went-nvidia-now-014900571.html?.tsrc=rss) | 2026-12-16 20:49 | 中性 | AVGO MSFT NVDA |
+| 4 | [收益率曲线趋平与网络安全担忧拖累银行股陷熊市](2026/2026-12-16.md#news-4) | [CNBC Top News](https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html) | 2026-12-16 17:44 | 利空 | BAC GS JPM MS WFC |
+| 5 | [微软与亚马逊加入白宫AI安全协议](2026/2026-12-16.md#news-5) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/amazon-microsoft-join-google-meta-in-trump-s-ai-safety-pact-what-it-means-for-big-tech/cNdcG9KRacB?.tsrc=rss) | 2026-12-16 21:22 | 利好 | AMZN GOOGL META MSFT |
 | 1 | [纽约联储主席威廉姆斯暗示或需继续加息](2026/2026-12-15.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html) | 2026-12-15 15:34 | 利空 | DIA QQQ SPY |
 | 2 | [特朗普与习近平会晤，称美方愿向中国出口更多芯片](2026/2026-12-15.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html) | 2026-12-16 02:58 | 利好 | AMD AVGO NVDA QQQ |
 | 3 | [甲骨文云基础设施收入翻倍，CEO看好强劲需求环境](2026/2026-12-15.md#news-3) | [Yahoo Finance](https://www.tikr.com/blog/oracles-ceo-sees-a-higher-demand-environment-than-ever-as-cloud-infrastructure-revenue-more-than-doubles?ref=yahoofinance&tlnk=yf-261216-gff33328&.tsrc=rss) | 2026-12-15 21:25 | 利好 | AMZN GOOGL MSFT ORCL |
