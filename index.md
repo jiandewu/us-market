@@ -42,6 +42,7 @@
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-17 19:07 | MU | MICRON TECHNOLOGY INC | [10-Q](https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm) | 季报 |
 | 2026-12-17 16:14 | CSCO | CISCO SYSTEMS, INC. | [8-K](https://www.sec.gov/Archives/edgar/data/858877/000085887726000212/csco-20261215.htm) | 股东投票结果 |
 | 2026-12-17 16:02 | MU | MICRON TECHNOLOGY INC | [8-K](https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm) | 经营业绩；财务报表和附件 |
 | 2026-12-16 18:17 | TSM | TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD | [6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm) | 外国公司临时报告 |
@@ -61,7 +62,6 @@
 | 2026-12-10 16:20 | COST | COSTCO WHOLESALE CORP /NEW | [8-K](https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/cost-20261210.htm) | 经营业绩；财务报表和附件 |
 | 2026-12-10 11:38 | PM | Philip Morris International Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/1413329/000162828026078322/pm-20261210.htm) | Reg FD 披露；财务报表和附件 |
 | 2026-12-10 06:25 | TSM | TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD | [6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm) | 外国公司临时报告 |
-| 2026-12-09 16:45 | V | VISA INC. | [DEF 14A](https://www.sec.gov/Archives/edgar/data/1403161/000130817926000453/v-20261209.htm) | 股东大会委托书 |
 
 ## 最新内部人交易（Form 3/4/144）
 
