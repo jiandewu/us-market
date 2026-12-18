@@ -20,10 +20,10 @@
 
 | 指标 | FRED | 频率 | 最新日期 | 最新值 | 前值 |
 |---|---|---|---|---|---|
-| 联邦基金有效利率 | [DFF](https://fred.stlouisfed.org/series/DFF) | 日 | 2026-12-15 | 4.14 | 4.14 |
-| 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-12-15 | 4.67 | 4.72 |
-| 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-12-15 | 4.84 | 4.86 |
-| 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-12-16 | 0.19 | 0.17 |
+| 联邦基金有效利率 | [DFF](https://fred.stlouisfed.org/series/DFF) | 日 | 2026-12-16 | 4.14 | 4.14 |
+| 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-12-16 | 4.71 | 4.67 |
+| 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-12-16 | 4.90 | 4.84 |
+| 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-12-17 | 0.18 | 0.19 |
 | VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-16 | 23.77 | 25.40 |
 | WTI 原油价格 | [DCOILWTICO](https://fred.stlouisfed.org/series/DCOILWTICO) | 日 | 2026-12-15 | 77.73 | 79.19 |
 | 广义美元指数 | [DTWEXBGS](https://fred.stlouisfed.org/series/DTWEXBGS) | 日 | 2026-12-11 | 125.1602 | 125.2032 |
@@ -42,6 +42,8 @@
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-17 16:14 | CSCO | CISCO SYSTEMS, INC. | [8-K](https://www.sec.gov/Archives/edgar/data/858877/000085887726000212/csco-20261215.htm) | 股东投票结果 |
+| 2026-12-17 16:02 | MU | MICRON TECHNOLOGY INC | [8-K](https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm) | 经营业绩；财务报表和附件 |
 | 2026-12-16 18:17 | TSM | TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD | [6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm) | 外国公司临时报告 |
 | 2026-12-16 16:55 | AVGO | Broadcom Inc. | [10-K](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm) | 年报 |
 | 2026-12-16 16:38 | COST | COSTCO WHOLESALE CORP /NEW | [10-Q](https://www.sec.gov/Archives/edgar/data/909832/000090983226000185/cost-20261122.htm) | 季报 |
@@ -60,25 +62,23 @@
 | 2026-12-10 11:38 | PM | Philip Morris International Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/1413329/000162828026078322/pm-20261210.htm) | Reg FD 披露；财务报表和附件 |
 | 2026-12-10 06:25 | TSM | TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD | [6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm) | 外国公司临时报告 |
 | 2026-12-09 16:45 | V | VISA INC. | [DEF 14A](https://www.sec.gov/Archives/edgar/data/1403161/000130817926000453/v-20261209.htm) | 股东大会委托书 |
-| 2026-12-09 16:41 | NVDA | NVIDIA CORP | [10-Q](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm) | 季报 |
-| 2026-12-09 16:39 | NVDA | NVIDIA CORP | [8-K](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm) | 董事或高管变动 |
 
 ## 最新内部人交易（Form 3/4/144）
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
-| 2026-12-17 14:17 | XOM | ExxonMobil Holdings Corp | [4](https://www.sec.gov/Archives/edgar/data/2115436/000211543626000056/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-17 10:39 | WMT | Walmart Inc. | [144](https://www.sec.gov/Archives/edgar/data/104169/000194984626000737/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
-| 2026-12-16 21:57 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526500203/xslF345X06/ownership.xml) | 内部人交易 |
-| 2026-12-16 21:46 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526500189/xslF345X06/ownership.xml) | 内部人交易 |
-| 2026-12-16 21:37 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526500186/xslF345X06/ownership.xml) | 内部人交易 |
-| 2026-12-16 21:22 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526500169/xslF345X06/ownership.xml) | 内部人交易 |
-| 2026-12-16 21:03 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526500129/xslF345X06/ownership.xml) | 内部人交易 |
-| 2026-12-16 20:41 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526500080/xslF345X06/ownership.xml) | 内部人交易 |
-| 2026-12-16 20:08 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526499990/xslF345X06/ownership.xml) | 内部人交易 |
-| 2026-12-16 19:52 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526499949/xslF345X06/ownership.xml) | 内部人交易 |
-| 2026-12-16 19:52 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526499948/xslF345X06/ownership.xml) | 内部人交易 |
-| 2026-12-16 19:52 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526499947/xslF345X06/ownership.xml) | 内部人交易 |
-| 2026-12-16 19:51 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526499945/xslF345X06/ownership.xml) | 内部人交易 |
-| 2026-12-16 19:00 | TSLA | Tesla, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1318605/000110465926137966/xslF345X06/tm2632077-1_4seq1.xml) | 内部人交易 |
-| 2026-12-16 18:16 | COST | COSTCO WHOLESALE CORP /NEW | [4](https://www.sec.gov/Archives/edgar/data/909832/000090983226000193/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-17 20:01 | PLTR | Palantir Technologies Inc. | [4](https://www.sec.gov/Archives/edgar/data/1321655/000182395226000028/xslF345X06/wk-form4_1797555703.xml) | 内部人交易 |
+| 2026-12-17 19:53 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526501737/xslF345X06/ownership.xml) | 内部人交易 |
+| 2026-12-17 19:49 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526501733/xslF345X06/ownership.xml) | 内部人交易 |
+| 2026-12-17 18:33 | AAPL | Apple Inc. | [4](https://www.sec.gov/Archives/edgar/data/320193/000114036126048649/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-17 18:30 | AVGO | Broadcom Inc. | [4](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000098/xslF345X06/wk-form4_1797550225.xml) | 内部人交易 |
+| 2026-12-17 18:30 | AAPL | Apple Inc. | [4](https://www.sec.gov/Archives/edgar/data/320193/000114036126048647/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-17 18:13 | AVGO | Broadcom Inc. | [4](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000096/xslF345X06/wk-form4_1797549192.xml) | 内部人交易 |
+| 2026-12-17 17:45 | INTU | INTUIT INC. | [4](https://www.sec.gov/Archives/edgar/data/896878/000162828026080136/xslF345X06/wk-form4_1797547546.xml) | 内部人交易 |
+| 2026-12-17 17:04 | COST | COSTCO WHOLESALE CORP /NEW | [4](https://www.sec.gov/Archives/edgar/data/909832/000090983226000195/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-17 17:02 | PLTR | Palantir Technologies Inc. | [144](https://www.sec.gov/Archives/edgar/data/1321655/000195004726012449/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
+| 2026-12-17 16:45 | CSCO | CISCO SYSTEMS, INC. | [4](https://www.sec.gov/Archives/edgar/data/858877/000111626826000017/xslF345X06/wk-form4_1797543898.xml) | 内部人交易 |
+| 2026-12-17 16:45 | CSCO | CISCO SYSTEMS, INC. | [4](https://www.sec.gov/Archives/edgar/data/858877/000106804526000002/xslF345X06/wk-form4_1797543908.xml) | 内部人交易 |
+| 2026-12-17 16:44 | CSCO | CISCO SYSTEMS, INC. | [4](https://www.sec.gov/Archives/edgar/data/858877/000206767726000011/xslF345X06/wk-form4_1797543879.xml) | 内部人交易 |
+| 2026-12-17 16:44 | CSCO | CISCO SYSTEMS, INC. | [4](https://www.sec.gov/Archives/edgar/data/858877/000124621526000006/xslF345X06/wk-form4_1797543845.xml) | 内部人交易 |
+| 2026-12-17 16:44 | CSCO | CISCO SYSTEMS, INC. | [4](https://www.sec.gov/Archives/edgar/data/858877/000124316026000008/xslF345X06/wk-form4_1797543837.xml) | 内部人交易 |
