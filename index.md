@@ -4,19 +4,19 @@
 
 ## 每日要闻
 
-2026-12-16，完整列表见 [news/news_digest.md](news/news_digest.md)。
+2026-12-17，完整列表见 [news/news_digest.md](news/news_digest.md)。
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
-| 1 | [苹果与美光科技签署85亿美元高端存储芯片合作协议](news/2026/2026-12-16.md#news-1) | [Yahoo Finance](https://finance.yahoo.com/technology/articles/micron-technology-mu-lands-8-232236138.html?.tsrc=rss) | 2026-12-16 18:22 | 利好 | AAPL AVGO MU NVDA QQQ |
-| 2 | [芯片板块强劲反弹带动美股大盘止跌回升](news/2026/2026-12-16.md#news-2) | [Yahoo Finance](https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/?.tsrc=rss) | 2026-12-16 17:15 | 利好 | AVGO MSFT NVDA QQQ SPY |
-| 3 | [消息称SpaceX与博通合作开发自研AI芯片](news/2026/2026-12-16.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/elon-musk-went-nvidia-now-014900571.html?.tsrc=rss) | 2026-12-16 20:49 | 中性 | AVGO MSFT NVDA |
-| 4 | [收益率曲线趋平与网络安全担忧拖累银行股陷熊市](news/2026/2026-12-16.md#news-4) | [CNBC Top News](https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html) | 2026-12-16 17:44 | 利空 | BAC GS JPM MS WFC |
-| 5 | [微软与亚马逊加入白宫AI安全协议](news/2026/2026-12-16.md#news-5) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/amazon-microsoft-join-google-meta-in-trump-s-ai-safety-pact-what-it-means-for-big-tech/cNdcG9KRacB?.tsrc=rss) | 2026-12-16 21:22 | 利好 | AMZN GOOGL META MSFT |
+| 1 | [道指狂飙1057点，科技股全面反弹推动美股强劲回升](news/2026/2026-12-17.md#news-1) | [Yahoo Finance](https://www.kiplinger.com/investing/stocks/dow-gains-1-057-points-as-nvidia-stock-soars-stock-market-today?.tsrc=rss) | 2026-12-17 16:13 | 利好 | DIA NVDA QQQ SPY |
+| 2 | [美光科技第一财季营收飙升但盘后跌5%，业绩展望未达极高预期](news/2026/2026-12-17.md#news-2) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/mu-stock-drops-5-micron-posts-another-record-quarter-but-68-b-revenue-outlook-and-near-term-demand-concerns-spook-wall-street/cNdcwpkRa2U?.tsrc=rss) | 2026-12-17 18:14 | 利空 | MU NVDA QQQ |
+| 3 | [英伟达股价强劲反弹，传与Anthropic达成芯片合作协议](news/2026/2026-12-17.md#news-3) | [MarketWatch](https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories) | 2026-12-17 16:44 | 利好 | MAGS NVDA QQQ |
+| 4 | [Netflix获得2030及2034年世界杯美国媒体独家播映权](news/2026/2026-12-17.md#news-4) | [CNBC Top News](https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html) | 2026-12-17 17:55 | 利好 | NFLX |
+| 5 | [芝加哥联储主席古尔斯比警告AI可能带来“危险的”通胀威胁](news/2026/2026-12-17.md#news-5) | [CNBC Top News](https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html) | 2026-12-17 14:40 | 利空 | QQQ SPY |
 
 ## 宏观数据
 
-**AI 解读（2026-12-16）**：12月15日美债收益率小幅下行，10年期与2年期收益率分别降至4.84%和4.67%，带动10年与2年期利差走扩至0.19%；WTI原油价格同日回调至每桶77.73美元。虽然近期利率曲线利差有所恢复，但受收益率曲线走平及网络安全隐忧拖累，银行股此前经历多日连续下跌；宏观与行业压力的交织构成了大盘反弹背景下的结构性分化。
+**AI 解读（2026-12-17）**：在2026年12月16日至17日发布的数据中，美债收益率上升，其中10年期美债收益率升至4.90%，2年期升至4.71%，10年减2年利差略微收窄至0.18%。就业市场方面，截至12月12日当周首次申请失业救济人数减少1.4万人至18.1万人。波动率指数VIX下降6.42%至23.77，显示市场恐慌情绪在美股大涨日有所缓解。
 
 | 指标 | FRED | 频率 | 最新日期 | 最新值 | 前值 |
 |---|---|---|---|---|---|

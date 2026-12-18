@@ -2,6 +2,11 @@
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
+| 1 | [道指狂飙1057点，科技股全面反弹推动美股强劲回升](2026/2026-12-17.md#news-1) | [Yahoo Finance](https://www.kiplinger.com/investing/stocks/dow-gains-1-057-points-as-nvidia-stock-soars-stock-market-today?.tsrc=rss) | 2026-12-17 16:13 | 利好 | DIA NVDA QQQ SPY |
+| 2 | [美光科技第一财季营收飙升但盘后跌5%，业绩展望未达极高预期](2026/2026-12-17.md#news-2) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/mu-stock-drops-5-micron-posts-another-record-quarter-but-68-b-revenue-outlook-and-near-term-demand-concerns-spook-wall-street/cNdcwpkRa2U?.tsrc=rss) | 2026-12-17 18:14 | 利空 | MU NVDA QQQ |
+| 3 | [英伟达股价强劲反弹，传与Anthropic达成芯片合作协议](2026/2026-12-17.md#news-3) | [MarketWatch](https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories) | 2026-12-17 16:44 | 利好 | MAGS NVDA QQQ |
+| 4 | [Netflix获得2030及2034年世界杯美国媒体独家播映权](2026/2026-12-17.md#news-4) | [CNBC Top News](https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html) | 2026-12-17 17:55 | 利好 | NFLX |
+| 5 | [芝加哥联储主席古尔斯比警告AI可能带来“危险的”通胀威胁](2026/2026-12-17.md#news-5) | [CNBC Top News](https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html) | 2026-12-17 14:40 | 利空 | QQQ SPY |
 | 1 | [苹果与美光科技签署85亿美元高端存储芯片合作协议](2026/2026-12-16.md#news-1) | [Yahoo Finance](https://finance.yahoo.com/technology/articles/micron-technology-mu-lands-8-232236138.html?.tsrc=rss) | 2026-12-16 18:22 | 利好 | AAPL AVGO MU NVDA QQQ |
 | 2 | [芯片板块强劲反弹带动美股大盘止跌回升](2026/2026-12-16.md#news-2) | [Yahoo Finance](https://www.fool.com/coverage/stock-market-today/2026/12/16/stock-market-today-dec-16-stocks-rebound-as-chipmakers-rally-on-us-china-trade-hopes/?.tsrc=rss) | 2026-12-16 17:15 | 利好 | AVGO MSFT NVDA QQQ SPY |
 | 3 | [消息称SpaceX与博通合作开发自研AI芯片](2026/2026-12-16.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/elon-musk-went-nvidia-now-014900571.html?.tsrc=rss) | 2026-12-16 20:49 | 中性 | AVGO MSFT NVDA |
