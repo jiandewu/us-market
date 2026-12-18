@@ -24,7 +24,7 @@
 | 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-12-16 | 4.71 | 4.67 |
 | 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-12-16 | 4.90 | 4.84 |
 | 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-12-17 | 0.18 | 0.19 |
-| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-16 | 23.77 | 25.40 |
+| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-17 | 20.38 | 23.77 |
 | WTI 原油价格 | [DCOILWTICO](https://fred.stlouisfed.org/series/DCOILWTICO) | 日 | 2026-12-15 | 77.73 | 79.19 |
 | 广义美元指数 | [DTWEXBGS](https://fred.stlouisfed.org/series/DTWEXBGS) | 日 | 2026-12-11 | 125.1602 | 125.2032 |
 | 首次申请失业救济人数 | [ICSA](https://fred.stlouisfed.org/series/ICSA) | 周 | 2026-12-12 | 181000 | 195000 |
@@ -35,7 +35,7 @@
 | 失业率 | [UNRATE](https://fred.stlouisfed.org/series/UNRATE) | 月 | 2026-11-01 | 4.0 | 4.1 |
 | 非农就业人数 | [PAYEMS](https://fred.stlouisfed.org/series/PAYEMS) | 月 | 2026-11-01 | 159209 | 159215 |
 | 零售销售 | [RSAFS](https://fred.stlouisfed.org/series/RSAFS) | 月 | 2026-11-01 | 748738 | 748693 |
-| 密歇根消费者信心 | [UMCSENT](https://fred.stlouisfed.org/series/UMCSENT) | 月 | 2026-10-01 | 48.0 | 48.1 |
+| 密歇根消费者信心 | [UMCSENT](https://fred.stlouisfed.org/series/UMCSENT) | 月 | 2026-11-01 | 51.5 | 48.0 |
 | 实际 GDP | [GDPC1](https://fred.stlouisfed.org/series/GDPC1) | 季 | 2026-07-01 | 24665.201 | 24408.011 |
 
 ## 最新公告
