@@ -67,18 +67,18 @@
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-18 21:00 | TSLA | Tesla, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1318605/000110465926139278/xslF345X06/tm2632077-2_4seq1.xml) | 内部人交易 |
+| 2026-12-18 20:54 | BRK-B | BERKSHIRE HATHAWAY INC | [4](https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/xslF345X06/ownership.xml) | 内部人交易 |
+| 2026-12-18 20:48 | BRK-B | BERKSHIRE HATHAWAY INC | [3](https://www.sec.gov/Archives/edgar/data/1067983/000119312526503583/xslF345X06/ownership.xml) | 新任内部人持股 |
+| 2026-12-18 18:36 | UBER | Uber Technologies, Inc | [4](https://www.sec.gov/Archives/edgar/data/1543151/000211186726000016/xslF345X06/primarydocument.xml) | 内部人交易 |
+| 2026-12-18 18:36 | UBER | Uber Technologies, Inc | [4](https://www.sec.gov/Archives/edgar/data/1543151/000207176126000015/xslF345X06/primarydocument.xml) | 内部人交易 |
+| 2026-12-18 18:35 | UBER | Uber Technologies, Inc | [4](https://www.sec.gov/Archives/edgar/data/1543151/000162620126000026/xslF345X06/primarydocument.xml) | 内部人交易 |
+| 2026-12-18 18:35 | UBER | Uber Technologies, Inc | [4](https://www.sec.gov/Archives/edgar/data/1543151/000152532126000013/xslF345X06/primarydocument.xml) | 内部人交易 |
+| 2026-12-18 17:21 | WMT | Walmart Inc. | [4](https://www.sec.gov/Archives/edgar/data/104169/000199280826000032/xslF345X06/wk-form4_1797632477.xml) | 内部人交易 |
+| 2026-12-18 17:21 | WMT | Walmart Inc. | [4](https://www.sec.gov/Archives/edgar/data/104169/000169673726000024/xslF345X06/wk-form4_1797632469.xml) | 内部人交易 |
+| 2026-12-18 16:36 | QCOM | QUALCOMM INC/DE | [144](https://www.sec.gov/Archives/edgar/data/804328/000195824426000820/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
 | 2026-12-17 20:01 | PLTR | Palantir Technologies Inc. | [4](https://www.sec.gov/Archives/edgar/data/1321655/000182395226000028/xslF345X06/wk-form4_1797555703.xml) | 内部人交易 |
 | 2026-12-17 19:53 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526501737/xslF345X06/ownership.xml) | 内部人交易 |
 | 2026-12-17 19:49 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526501733/xslF345X06/ownership.xml) | 内部人交易 |
 | 2026-12-17 18:33 | AAPL | Apple Inc. | [4](https://www.sec.gov/Archives/edgar/data/320193/000114036126048649/xslF345X06/form4.xml) | 内部人交易 |
 | 2026-12-17 18:30 | AVGO | Broadcom Inc. | [4](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000098/xslF345X06/wk-form4_1797550225.xml) | 内部人交易 |
-| 2026-12-17 18:30 | AAPL | Apple Inc. | [4](https://www.sec.gov/Archives/edgar/data/320193/000114036126048647/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-17 18:13 | AVGO | Broadcom Inc. | [4](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000096/xslF345X06/wk-form4_1797549192.xml) | 内部人交易 |
-| 2026-12-17 17:45 | INTU | INTUIT INC. | [4](https://www.sec.gov/Archives/edgar/data/896878/000162828026080136/xslF345X06/wk-form4_1797547546.xml) | 内部人交易 |
-| 2026-12-17 17:04 | COST | COSTCO WHOLESALE CORP /NEW | [4](https://www.sec.gov/Archives/edgar/data/909832/000090983226000195/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-17 17:02 | PLTR | Palantir Technologies Inc. | [144](https://www.sec.gov/Archives/edgar/data/1321655/000195004726012449/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
-| 2026-12-17 16:45 | CSCO | CISCO SYSTEMS, INC. | [4](https://www.sec.gov/Archives/edgar/data/858877/000111626826000017/xslF345X06/wk-form4_1797543898.xml) | 内部人交易 |
-| 2026-12-17 16:45 | CSCO | CISCO SYSTEMS, INC. | [4](https://www.sec.gov/Archives/edgar/data/858877/000106804526000002/xslF345X06/wk-form4_1797543908.xml) | 内部人交易 |
-| 2026-12-17 16:44 | CSCO | CISCO SYSTEMS, INC. | [4](https://www.sec.gov/Archives/edgar/data/858877/000206767726000011/xslF345X06/wk-form4_1797543879.xml) | 内部人交易 |
-| 2026-12-17 16:44 | CSCO | CISCO SYSTEMS, INC. | [4](https://www.sec.gov/Archives/edgar/data/858877/000124621526000006/xslF345X06/wk-form4_1797543845.xml) | 内部人交易 |
-| 2026-12-17 16:44 | CSCO | CISCO SYSTEMS, INC. | [4](https://www.sec.gov/Archives/edgar/data/858877/000124316026000008/xslF345X06/wk-form4_1797543837.xml) | 内部人交易 |
