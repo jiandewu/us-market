@@ -2,6 +2,11 @@
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
+| 1 | [The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?](2026/2026-12-18.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html) | 2026-12-18 12:11 | 不确定 |  |
+| 2 | [New York Fed President Williams says AI-driven inflation likely will require higher interest rates](2026/2026-12-18.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html) | 2026-12-18 14:54 | 不确定 |  |
+| 3 | [Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat](2026/2026-12-18.md#news-3) | [CNBC Markets](https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html) | 2026-12-17 14:40 | 不确定 |  |
+| 4 | [The Weekly Bond Spread: AI Rebound Hits Treasuries As Dollar Extends Win Streak To Eight Weeks](2026/2026-12-18.md#news-4) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-ai-rebound-hits-treasuries-as-dollar-extends-win-streak-to-eight-weeks/cNdIO9RRa5u?.tsrc=rss) | 2026-12-18 19:18 | 不确定 |  |
+| 5 | [Wall Street isn't buying Micron's earnings, Anthropic setting pace for AI model revenues](2026/2026-12-18.md#news-5) | [Yahoo Finance](https://finance.yahoo.com/video/wall-street-isnt-buying-microns-earnings-anthropic-setting-pace-for-ai-model-revenues-183832070.html?.tsrc=rss) | 2026-12-18 13:38 | 不确定 |  |
 | 1 | [道指狂飙1057点，科技股全面反弹推动美股强劲回升](2026/2026-12-17.md#news-1) | [Yahoo Finance](https://www.kiplinger.com/investing/stocks/dow-gains-1-057-points-as-nvidia-stock-soars-stock-market-today?.tsrc=rss) | 2026-12-17 16:13 | 利好 | DIA NVDA QQQ SPY |
 | 2 | [美光科技第一财季营收飙升但盘后跌5%，业绩展望未达极高预期](2026/2026-12-17.md#news-2) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/mu-stock-drops-5-micron-posts-another-record-quarter-but-68-b-revenue-outlook-and-near-term-demand-concerns-spook-wall-street/cNdcwpkRa2U?.tsrc=rss) | 2026-12-17 18:14 | 利空 | MU NVDA QQQ |
 | 3 | [英伟达股价强劲反弹，传与Anthropic达成芯片合作协议](2026/2026-12-17.md#news-3) | [MarketWatch](https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories) | 2026-12-17 16:44 | 利好 | MAGS NVDA QQQ |

@@ -1,22 +1,22 @@
 {
- "date": "2026-12-17",
- "updated": "2026-12-18T02:43:49+00:00",
- "summary": "美股周四迎来强劲反弹，道指大涨逾千点，科技股与AI概念股领涨。然而盘后美光科技虽公布强劲财报但业绩指引未能满足市场极高预期，致其股价下跌并拖累纳斯达克期货。宏观方面，首次申请失业救济人数回落，债市收益率有所回升。",
+ "date": "2026-12-18",
+ "updated": "2026-12-19T02:42:02+00:00",
+ "summary": "",
  "items": [
   {
-   "title": "道指狂飙1057点，科技股全面反弹推动美股强劲回升",
-   "impact": "利好",
-   "url": "news/2026/2026-12-17.html#news-1"
+   "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+   "impact": "不确定",
+   "url": "news/2026/2026-12-18.html#news-1"
   },
   {
-   "title": "美光科技第一财季营收飙升但盘后跌5%，业绩展望未达极高预期",
-   "impact": "利空",
-   "url": "news/2026/2026-12-17.html#news-2"
+   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "impact": "不确定",
+   "url": "news/2026/2026-12-18.html#news-2"
   },
   {
-   "title": "英伟达股价强劲反弹，传与Anthropic达成芯片合作协议",
-   "impact": "利好",
-   "url": "news/2026/2026-12-17.html#news-3"
+   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+   "impact": "不确定",
+   "url": "news/2026/2026-12-18.html#news-3"
   }
  ],
  "macro": [
