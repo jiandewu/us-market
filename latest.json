@@ -1,22 +1,22 @@
 {
- "date": "2026-12-18",
- "updated": "2026-12-19T02:42:02+00:00",
- "summary": "",
+ "date": "2026-12-19",
+ "updated": "2026-12-20T04:51:21+00:00",
+ "summary": "宏观层面，市场密切关注美联储官员关于AI引发通胀可能需更高利率的表态，以及高盛调降美国经济增长预期的警告；科技板块方面，美东部多项重点AI与芯片投资加速落地，但分析师对个别软件巨头的高估值及AI颠覆风险表达了担忧。",
  "items": [
   {
-   "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-   "impact": "不确定",
-   "url": "news/2026/2026-12-18.html#news-1"
+   "title": "纽约联储主席威廉姆斯：AI推动的通胀或需更高的利率响应",
+   "impact": "利空",
+   "url": "news/2026/2026-12-19.html#news-1"
   },
   {
-   "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-   "impact": "不确定",
-   "url": "news/2026/2026-12-18.html#news-2"
+   "title": "高盛因AI投资不确定性及高利率下调2027年美国经济增长预期至2%",
+   "impact": "利空",
+   "url": "news/2026/2026-12-19.html#news-2"
   },
   {
-   "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-   "impact": "不确定",
-   "url": "news/2026/2026-12-18.html#news-3"
+   "title": "美光科技计划投资250亿美元建立美国HBM高级封装厂",
+   "impact": "利好",
+   "url": "news/2026/2026-12-19.html#news-3"
   }
  ],
  "macro": [

@@ -4,15 +4,15 @@
 
 ## 每日要闻
 
-2026-12-18，完整列表见 [news/news_digest.md](news/news_digest.md)。
+2026-12-19，完整列表见 [news/news_digest.md](news/news_digest.md)。
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
-| 1 | [The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?](news/2026/2026-12-18.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/18/fed-dot-plot-interest-rate-projections-2027.html) | 2026-12-18 12:11 | 不确定 |  |
-| 2 | [New York Fed President Williams says AI-driven inflation likely will require higher interest rates](news/2026/2026-12-18.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html) | 2026-12-18 14:54 | 不确定 |  |
-| 3 | [Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat](news/2026/2026-12-18.md#news-3) | [CNBC Markets](https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html) | 2026-12-17 14:40 | 不确定 |  |
-| 4 | [The Weekly Bond Spread: AI Rebound Hits Treasuries As Dollar Extends Win Streak To Eight Weeks](news/2026/2026-12-18.md#news-4) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-ai-rebound-hits-treasuries-as-dollar-extends-win-streak-to-eight-weeks/cNdIO9RRa5u?.tsrc=rss) | 2026-12-18 19:18 | 不确定 |  |
-| 5 | [Wall Street isn't buying Micron's earnings, Anthropic setting pace for AI model revenues](news/2026/2026-12-18.md#news-5) | [Yahoo Finance](https://finance.yahoo.com/video/wall-street-isnt-buying-microns-earnings-anthropic-setting-pace-for-ai-model-revenues-183832070.html?.tsrc=rss) | 2026-12-18 13:38 | 不确定 |  |
+| 1 | [纽约联储主席威廉姆斯：AI推动的通胀或需更高的利率响应](news/2026/2026-12-19.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html) | 2026-12-18 14:54 | 利空 | DIA QQQ SPY |
+| 2 | [高盛因AI投资不确定性及高利率下调2027年美国经济增长预期至2%](news/2026/2026-12-19.md#news-2) | [Yahoo Finance](https://investorshub.advfn.com/market-news/article/42216/goldman-sachs-cuts-2027-us-growth-forecast-to-2-amid-ai-investment-concerns-and-higher-interest-rates?.tsrc=rss) | 2026-12-19 08:35 | 利空 | IVV SPY VOO |
+| 3 | [美光科技计划投资250亿美元建立美国HBM高级封装厂](news/2026/2026-12-19.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/technology/articles/why-micron-technology-mu-spending-001112451.html?.tsrc=rss) | 2026-12-19 19:11 | 利好 | AVGO MU NVDA |
+| 4 | [伊拉克批准雪佛龙与埃克森美孚大型油田开发初步协议](news/2026/2026-12-19.md#news-4) | [Yahoo Finance](https://finance.yahoo.com/energy/articles/iraq-lures-exxon-chevron-oil-145656948.html?.tsrc=rss) | 2026-12-19 09:56 | 利好 | CVX XOM |
+| 5 | [KeyBanc下调Salesforce评级至卖出 担忧AI颠覆传统软件模式](news/2026/2026-12-19.md#news-5) | [Yahoo Finance](https://www.barchart.com/story/news/9364630/1-analyst-sees-a-tough-2027-ahead-for-salesforce-downgrades-crm-stock-to-sell?.tsrc=rss) | 2026-12-19 10:17 | 利空 | CRM GOOGL MSFT |
 
 ## 宏观数据
 
