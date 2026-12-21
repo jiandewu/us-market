@@ -2,6 +2,11 @@
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
+| 1 | [美参议院通过AI芯片出口管制法案并提交众议院](2026/2026-12-20.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html) | 2026-12-20 15:06 | 利空 | AMD AVGO NVDA TSM |
+| 2 | [华尔街看好圣诞反弹行情，市场逐步消化英伟达与美光波折](2026/2026-12-20.md#news-2) | [Yahoo Finance](https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html?.tsrc=rss) | 2026-12-20 13:29 | 利好 | MU NVDA QQQ SPY |
+| 3 | [Anthropic纳入纳斯达克100指数，引发190亿美元指数基金买盘](2026/2026-12-20.md#news-3) | [Yahoo Finance](https://247wallst.com/investing/2026/12/20/jpmorgan-sees-19-billion-of-index-buying-as-anthropic-stock-joins-the-nasdaq-100-monday/?.tsrc=rss) | 2026-12-20 10:23 | 中性 | AMZN GOOGL QQQ |
+| 4 | [微软CEO纳德拉警告AI网络安全风险，呼吁防御端技术变革](2026/2026-12-20.md#news-4) | [Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/jamie-dimon-compared-ai-labs-041327214.html?.tsrc=rss) | 2026-12-20 23:13 | 中性 | JPM MSFT |
+| 5 | [伯克希尔哈撒韦增持达美航空，持股比例突破10%](2026/2026-12-20.md#news-5) | [CNBC Top News](https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html) | 2026-12-20 07:30 | 利好 | BRK-B |
 | 1 | [纽约联储主席威廉姆斯：AI推动的通胀或需更高的利率响应](2026/2026-12-19.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html) | 2026-12-18 14:54 | 利空 | DIA QQQ SPY |
 | 2 | [高盛因AI投资不确定性及高利率下调2027年美国经济增长预期至2%](2026/2026-12-19.md#news-2) | [Yahoo Finance](https://investorshub.advfn.com/market-news/article/42216/goldman-sachs-cuts-2027-us-growth-forecast-to-2-amid-ai-investment-concerns-and-higher-interest-rates?.tsrc=rss) | 2026-12-19 08:35 | 利空 | IVV SPY VOO |
 | 3 | [美光科技计划投资250亿美元建立美国HBM高级封装厂](2026/2026-12-19.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/technology/articles/why-micron-technology-mu-spending-001112451.html?.tsrc=rss) | 2026-12-19 19:11 | 利好 | AVGO MU NVDA |

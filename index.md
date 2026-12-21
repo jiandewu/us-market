@@ -4,15 +4,15 @@
 
 ## 每日要闻
 
-2026-12-19，完整列表见 [news/news_digest.md](news/news_digest.md)。
+2026-12-20，完整列表见 [news/news_digest.md](news/news_digest.md)。
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
-| 1 | [纽约联储主席威廉姆斯：AI推动的通胀或需更高的利率响应](news/2026/2026-12-19.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/18/fed-williams-ai-inflation-interest-rates.html) | 2026-12-18 14:54 | 利空 | DIA QQQ SPY |
-| 2 | [高盛因AI投资不确定性及高利率下调2027年美国经济增长预期至2%](news/2026/2026-12-19.md#news-2) | [Yahoo Finance](https://investorshub.advfn.com/market-news/article/42216/goldman-sachs-cuts-2027-us-growth-forecast-to-2-amid-ai-investment-concerns-and-higher-interest-rates?.tsrc=rss) | 2026-12-19 08:35 | 利空 | IVV SPY VOO |
-| 3 | [美光科技计划投资250亿美元建立美国HBM高级封装厂](news/2026/2026-12-19.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/technology/articles/why-micron-technology-mu-spending-001112451.html?.tsrc=rss) | 2026-12-19 19:11 | 利好 | AVGO MU NVDA |
-| 4 | [伊拉克批准雪佛龙与埃克森美孚大型油田开发初步协议](news/2026/2026-12-19.md#news-4) | [Yahoo Finance](https://finance.yahoo.com/energy/articles/iraq-lures-exxon-chevron-oil-145656948.html?.tsrc=rss) | 2026-12-19 09:56 | 利好 | CVX XOM |
-| 5 | [KeyBanc下调Salesforce评级至卖出 担忧AI颠覆传统软件模式](news/2026/2026-12-19.md#news-5) | [Yahoo Finance](https://www.barchart.com/story/news/9364630/1-analyst-sees-a-tough-2027-ahead-for-salesforce-downgrades-crm-stock-to-sell?.tsrc=rss) | 2026-12-19 10:17 | 利空 | CRM GOOGL MSFT |
+| 1 | [美参议院通过AI芯片出口管制法案并提交众议院](news/2026/2026-12-20.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html) | 2026-12-20 15:06 | 利空 | AMD AVGO NVDA TSM |
+| 2 | [华尔街看好圣诞反弹行情，市场逐步消化英伟达与美光波折](news/2026/2026-12-20.md#news-2) | [Yahoo Finance](https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html?.tsrc=rss) | 2026-12-20 13:29 | 利好 | MU NVDA QQQ SPY |
+| 3 | [Anthropic纳入纳斯达克100指数，引发190亿美元指数基金买盘](news/2026/2026-12-20.md#news-3) | [Yahoo Finance](https://247wallst.com/investing/2026/12/20/jpmorgan-sees-19-billion-of-index-buying-as-anthropic-stock-joins-the-nasdaq-100-monday/?.tsrc=rss) | 2026-12-20 10:23 | 中性 | AMZN GOOGL QQQ |
+| 4 | [微软CEO纳德拉警告AI网络安全风险，呼吁防御端技术变革](news/2026/2026-12-20.md#news-4) | [Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/jamie-dimon-compared-ai-labs-041327214.html?.tsrc=rss) | 2026-12-20 23:13 | 中性 | JPM MSFT |
+| 5 | [伯克希尔哈撒韦增持达美航空，持股比例突破10%](news/2026/2026-12-20.md#news-5) | [CNBC Top News](https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html) | 2026-12-20 07:30 | 利好 | BRK-B |
 
 ## 宏观数据
 
