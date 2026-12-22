@@ -2,6 +2,11 @@
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
+| 1 | [10年期美债收益率重返5%关口，假期前市场聚焦通胀数据](2026/2026-12-21.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html) | 2026-12-21 16:07 | 利空 | DIA IVV QQQ SPY VOO |
+| 2 | [美国国会通过对华AI芯片出口限制法案，已递交白宫签署](2026/2026-12-21.md#news-2) | [MarketWatch](https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories) | 2026-12-21 17:07 | 利空 | AMD AVGO NVDA QCOM TSM |
+| 3 | [美联储宣布冻结摩根大通与美银资本附加费至2027年](2026/2026-12-21.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/economy/policy/articles/fed-holds-jpmorgan-bofa-capital-233022373.html?.tsrc=rss) | 2026-12-21 18:30 | 利好 | BAC GS JPM MS WFC |
+| 4 | [AI概念复苏推动标普500指数四连涨](2026/2026-12-21.md#news-4) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/s-and-p-500-jumps-for-fourth-session-amid-a-resurgence-in-ai-rally-nvda-ant-dkng-amzn-uber-in-focus/cNdWDooRaEV?.tsrc=rss) | 2026-12-21 19:17 | 利好 | AMZN NVDA QQQ SPY UBER |
+| 5 | [亚马逊达成AI购物合作，终结对外部AI Agent的封锁](2026/2026-12-21.md#news-5) | [CNBC Top News](https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html) | 2026-12-21 19:32 | 利好 | AMZN GOOGL MSFT |
 | 1 | [美参议院通过AI芯片出口管制法案并提交众议院](2026/2026-12-20.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html) | 2026-12-20 15:06 | 利空 | AMD AVGO NVDA TSM |
 | 2 | [华尔街看好圣诞反弹行情，市场逐步消化英伟达与美光波折](2026/2026-12-20.md#news-2) | [Yahoo Finance](https://finance.yahoo.com/markets/article/holiday-lights-after-all-wall-street-eyes-odds-of-santa-claus-rally-amid-recent-ai-trade-shakiness-182942624.html?.tsrc=rss) | 2026-12-20 13:29 | 利好 | MU NVDA QQQ SPY |
 | 3 | [Anthropic纳入纳斯达克100指数，引发190亿美元指数基金买盘](2026/2026-12-20.md#news-3) | [Yahoo Finance](https://247wallst.com/investing/2026/12/20/jpmorgan-sees-19-billion-of-index-buying-as-anthropic-stock-joins-the-nasdaq-100-monday/?.tsrc=rss) | 2026-12-20 10:23 | 中性 | AMZN GOOGL QQQ |
