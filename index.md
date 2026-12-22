@@ -20,13 +20,13 @@
 
 | 指标 | FRED | 频率 | 最新日期 | 最新值 | 前值 |
 |---|---|---|---|---|---|
-| 联邦基金有效利率 | [DFF](https://fred.stlouisfed.org/series/DFF) | 日 | 2026-12-16 | 4.14 | 4.14 |
-| 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-12-16 | 4.71 | 4.67 |
-| 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-12-16 | 4.90 | 4.84 |
-| 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-12-17 | 0.18 | 0.19 |
-| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-17 | 20.38 | 23.77 |
+| 联邦基金有效利率 | [DFF](https://fred.stlouisfed.org/series/DFF) | 日 | 2026-12-18 | 4.14 | 4.14 |
+| 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-12-18 | 4.81 | 4.81 |
+| 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-12-18 | 4.98 | 4.99 |
+| 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-12-21 | 0.16 | 0.17 |
+| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-18 | 17.39 | 20.38 |
 | WTI 原油价格 | [DCOILWTICO](https://fred.stlouisfed.org/series/DCOILWTICO) | 日 | 2026-12-15 | 77.73 | 79.19 |
-| 广义美元指数 | [DTWEXBGS](https://fred.stlouisfed.org/series/DTWEXBGS) | 日 | 2026-12-11 | 125.1602 | 125.2032 |
+| 广义美元指数 | [DTWEXBGS](https://fred.stlouisfed.org/series/DTWEXBGS) | 日 | 2026-12-18 | 125.8799 | 125.7824 |
 | 首次申请失业救济人数 | [ICSA](https://fred.stlouisfed.org/series/ICSA) | 周 | 2026-12-12 | 181000 | 195000 |
 | 30 年期房贷利率 | [MORTGAGE30US](https://fred.stlouisfed.org/series/MORTGAGE30US) | 周 | 2026-12-17 | 7.15 | 7.23 |
 | CPI | [CPIAUCSL](https://fred.stlouisfed.org/series/CPIAUCSL) | 月 | 2026-11-01 | 337.196 | 337.476 |
@@ -42,6 +42,7 @@
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-21 17:25 | BRK-B | BERKSHIRE HATHAWAY INC | [SCHEDULE 13D/A](https://www.sec.gov/Archives/edgar/data/1067983/000119312526505717/xslSCHEDULE_13D_X02/primary_doc.xml) | 5% 以上股东（主动，修订） |
 | 2026-12-17 19:07 | MU | MICRON TECHNOLOGY INC | [10-Q](https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm) | 季报 |
 | 2026-12-17 16:14 | CSCO | CISCO SYSTEMS, INC. | [8-K](https://www.sec.gov/Archives/edgar/data/858877/000085887726000212/csco-20261215.htm) | 股东投票结果 |
 | 2026-12-17 16:02 | MU | MICRON TECHNOLOGY INC | [8-K](https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm) | 经营业绩；财务报表和附件 |
@@ -61,24 +62,23 @@
 | 2026-12-10 17:03 | AXP | AMERICAN EXPRESS CO | [8-K](https://www.sec.gov/Archives/edgar/data/4962/000000496226000450/axp-20261209.htm) | 5.04；财务报表和附件 |
 | 2026-12-10 16:20 | COST | COSTCO WHOLESALE CORP /NEW | [8-K](https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/cost-20261210.htm) | 经营业绩；财务报表和附件 |
 | 2026-12-10 11:38 | PM | Philip Morris International Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/1413329/000162828026078322/pm-20261210.htm) | Reg FD 披露；财务报表和附件 |
-| 2026-12-10 06:25 | TSM | TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD | [6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm) | 外国公司临时报告 |
 
 ## 最新内部人交易（Form 3/4/144）
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
-| 2026-12-18 21:00 | TSLA | Tesla, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1318605/000110465926139278/xslF345X06/tm2632077-2_4seq1.xml) | 内部人交易 |
-| 2026-12-18 20:54 | BRK-B | BERKSHIRE HATHAWAY INC | [4](https://www.sec.gov/Archives/edgar/data/1067983/000119312526503585/xslF345X06/ownership.xml) | 内部人交易 |
-| 2026-12-18 20:48 | BRK-B | BERKSHIRE HATHAWAY INC | [3](https://www.sec.gov/Archives/edgar/data/1067983/000119312526503583/xslF345X06/ownership.xml) | 新任内部人持股 |
-| 2026-12-18 18:36 | UBER | Uber Technologies, Inc | [4](https://www.sec.gov/Archives/edgar/data/1543151/000211186726000016/xslF345X06/primarydocument.xml) | 内部人交易 |
-| 2026-12-18 18:36 | UBER | Uber Technologies, Inc | [4](https://www.sec.gov/Archives/edgar/data/1543151/000207176126000015/xslF345X06/primarydocument.xml) | 内部人交易 |
-| 2026-12-18 18:35 | UBER | Uber Technologies, Inc | [4](https://www.sec.gov/Archives/edgar/data/1543151/000162620126000026/xslF345X06/primarydocument.xml) | 内部人交易 |
-| 2026-12-18 18:35 | UBER | Uber Technologies, Inc | [4](https://www.sec.gov/Archives/edgar/data/1543151/000152532126000013/xslF345X06/primarydocument.xml) | 内部人交易 |
-| 2026-12-18 17:21 | WMT | Walmart Inc. | [4](https://www.sec.gov/Archives/edgar/data/104169/000199280826000032/xslF345X06/wk-form4_1797632477.xml) | 内部人交易 |
-| 2026-12-18 17:21 | WMT | Walmart Inc. | [4](https://www.sec.gov/Archives/edgar/data/104169/000169673726000024/xslF345X06/wk-form4_1797632469.xml) | 内部人交易 |
-| 2026-12-18 16:36 | QCOM | QUALCOMM INC/DE | [144](https://www.sec.gov/Archives/edgar/data/804328/000195824426000820/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
-| 2026-12-17 20:01 | PLTR | Palantir Technologies Inc. | [4](https://www.sec.gov/Archives/edgar/data/1321655/000182395226000028/xslF345X06/wk-form4_1797555703.xml) | 内部人交易 |
-| 2026-12-17 19:53 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526501737/xslF345X06/ownership.xml) | 内部人交易 |
-| 2026-12-17 19:49 | GOOGL | Alphabet Inc. | [4](https://www.sec.gov/Archives/edgar/data/1652044/000119312526501733/xslF345X06/ownership.xml) | 内部人交易 |
-| 2026-12-17 18:33 | AAPL | Apple Inc. | [4](https://www.sec.gov/Archives/edgar/data/320193/000114036126048649/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-17 18:30 | AVGO | Broadcom Inc. | [4](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000098/xslF345X06/wk-form4_1797550225.xml) | 内部人交易 |
+| 2026-12-21 21:45 | SPCX | SPACE EXPLORATION TECHNOLOGIES CORP | [4](https://www.sec.gov/Archives/edgar/data/1181412/000110465926139807/xslF345X06/tm2632362-1_4seq1.xml) | 内部人交易 |
+| 2026-12-21 20:03 | PLTR | Palantir Technologies Inc. | [4](https://www.sec.gov/Archives/edgar/data/1321655/000182394026000016/xslF345X06/wk-form4_1797901421.xml) | 内部人交易 |
+| 2026-12-21 18:25 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000229/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-21 18:21 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000226/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-21 18:17 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000224/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-21 18:12 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000222/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-21 18:08 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000220/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-21 17:50 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000218/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-21 17:48 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000217/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-21 17:47 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000216/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-21 17:46 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000215/xslF345X06/form4.xml) | 内部人交易 |
+| 2026-12-21 17:27 | BRK-B | BERKSHIRE HATHAWAY INC | [3](https://www.sec.gov/Archives/edgar/data/1067983/000119312526505727/xslF345X06/ownership.xml) | 新任内部人持股 |
+| 2026-12-21 16:26 | CSCO | CISCO SYSTEMS, INC. | [4](https://www.sec.gov/Archives/edgar/data/858877/000085887726000220/xslF345X06/wk-form4_1797888382.xml) | 内部人交易 |
+| 2026-12-21 16:18 | SPCX | SPACE EXPLORATION TECHNOLOGIES CORP | [144](https://www.sec.gov/Archives/edgar/data/1181412/000195004726012541/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
+| 2026-12-21 16:13 | AVGO | Broadcom Inc. | [144](https://www.sec.gov/Archives/edgar/data/1730168/000192109426001356/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
