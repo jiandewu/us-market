@@ -24,7 +24,7 @@
 | 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-12-18 | 4.81 | 4.81 |
 | 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-12-18 | 4.98 | 4.99 |
 | 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-12-21 | 0.16 | 0.17 |
-| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-18 | 17.39 | 20.38 |
+| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-21 | 17.00 | 17.39 |
 | WTI 原油价格 | [DCOILWTICO](https://fred.stlouisfed.org/series/DCOILWTICO) | 日 | 2026-12-15 | 77.73 | 79.19 |
 | 广义美元指数 | [DTWEXBGS](https://fred.stlouisfed.org/series/DTWEXBGS) | 日 | 2026-12-18 | 125.8799 | 125.7824 |
 | 首次申请失业救济人数 | [ICSA](https://fred.stlouisfed.org/series/ICSA) | 周 | 2026-12-12 | 181000 | 195000 |
@@ -42,6 +42,7 @@
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-22 08:02 | CRCL | Circle Internet Group, Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000331/crcl-20261222.htm) | 未注册股票发行；Reg FD 披露；其他事件；财务报表和附件 |
 | 2026-12-21 17:25 | BRK-B | BERKSHIRE HATHAWAY INC | [SCHEDULE 13D/A](https://www.sec.gov/Archives/edgar/data/1067983/000119312526505717/xslSCHEDULE_13D_X02/primary_doc.xml) | 5% 以上股东（主动，修订） |
 | 2026-12-17 19:07 | MU | MICRON TECHNOLOGY INC | [10-Q](https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm) | 季报 |
 | 2026-12-17 16:14 | CSCO | CISCO SYSTEMS, INC. | [8-K](https://www.sec.gov/Archives/edgar/data/858877/000085887726000212/csco-20261215.htm) | 股东投票结果 |
@@ -61,7 +62,6 @@
 | 2026-12-11 17:23 | WELL | WELLTOWER INC. | [8-K](https://www.sec.gov/Archives/edgar/data/766704/000162828026078686/well-20261211.htm) | 其他事件；财务报表和附件 |
 | 2026-12-10 17:03 | AXP | AMERICAN EXPRESS CO | [8-K](https://www.sec.gov/Archives/edgar/data/4962/000000496226000450/axp-20261209.htm) | 5.04；财务报表和附件 |
 | 2026-12-10 16:20 | COST | COSTCO WHOLESALE CORP /NEW | [8-K](https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/cost-20261210.htm) | 经营业绩；财务报表和附件 |
-| 2026-12-10 11:38 | PM | Philip Morris International Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/1413329/000162828026078322/pm-20261210.htm) | Reg FD 披露；财务报表和附件 |
 
 ## 最新内部人交易（Form 3/4/144）
 

@@ -24,9 +24,9 @@
    "id": "VIXCLS",
    "name": "VIX 波动率指数",
    "unit": "",
-   "date": "2026-12-18",
-   "value": 17.39,
-   "previous": 20.38
+   "date": "2026-12-21",
+   "value": 17.0,
+   "previous": 17.39
   },
   {
    "id": "DGS10",
