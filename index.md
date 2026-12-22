@@ -67,6 +67,7 @@
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-22 12:56 | COST | COSTCO WHOLESALE CORP /NEW | [144](https://www.sec.gov/Archives/edgar/data/909832/000195917326008966/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
 | 2026-12-21 21:45 | SPCX | SPACE EXPLORATION TECHNOLOGIES CORP | [4](https://www.sec.gov/Archives/edgar/data/1181412/000110465926139807/xslF345X06/tm2632362-1_4seq1.xml) | 内部人交易 |
 | 2026-12-21 20:03 | PLTR | Palantir Technologies Inc. | [4](https://www.sec.gov/Archives/edgar/data/1321655/000182394026000016/xslF345X06/wk-form4_1797901421.xml) | 内部人交易 |
 | 2026-12-21 18:25 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000229/xslF345X06/form4.xml) | 内部人交易 |
@@ -81,4 +82,3 @@
 | 2026-12-21 17:27 | BRK-B | BERKSHIRE HATHAWAY INC | [3](https://www.sec.gov/Archives/edgar/data/1067983/000119312526505727/xslF345X06/ownership.xml) | 新任内部人持股 |
 | 2026-12-21 16:26 | CSCO | CISCO SYSTEMS, INC. | [4](https://www.sec.gov/Archives/edgar/data/858877/000085887726000220/xslF345X06/wk-form4_1797888382.xml) | 内部人交易 |
 | 2026-12-21 16:18 | SPCX | SPACE EXPLORATION TECHNOLOGIES CORP | [144](https://www.sec.gov/Archives/edgar/data/1181412/000195004726012541/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
-| 2026-12-21 16:13 | AVGO | Broadcom Inc. | [144](https://www.sec.gov/Archives/edgar/data/1730168/000192109426001356/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
