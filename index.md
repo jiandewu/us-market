@@ -25,7 +25,7 @@
 | 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-12-21 | 5.02 | 4.98 |
 | 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-12-22 | 0.17 | 0.16 |
 | VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-22 | 17.35 | 17.00 |
-| WTI 原油价格 | [DCOILWTICO](https://fred.stlouisfed.org/series/DCOILWTICO) | 日 | 2026-12-15 | 77.73 | 79.19 |
+| WTI 原油价格 | [DCOILWTICO](https://fred.stlouisfed.org/series/DCOILWTICO) | 日 | 2026-12-22 | 86.64 | 84.47 |
 | 广义美元指数 | [DTWEXBGS](https://fred.stlouisfed.org/series/DTWEXBGS) | 日 | 2026-12-18 | 125.8799 | 125.7824 |
 | 首次申请失业救济人数 | [ICSA](https://fred.stlouisfed.org/series/ICSA) | 周 | 2026-12-12 | 181000 | 195000 |
 | 30 年期房贷利率 | [MORTGAGE30US](https://fred.stlouisfed.org/series/MORTGAGE30US) | 周 | 2026-12-17 | 7.15 | 7.23 |
@@ -67,6 +67,7 @@
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-23 14:05 | TMUS | T-Mobile US, Inc. | [144](https://www.sec.gov/Archives/edgar/data/1283699/000195917326008976/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
 | 2026-12-23 06:00 | TSM | TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD | [4](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000883/xslF345X06/wk-form4_1798023635.xml) | 内部人交易 |
 | 2026-12-23 06:00 | TSM | TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD | [4](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000882/xslF345X06/wk-form4_1798023628.xml) | 内部人交易 |
 | 2026-12-22 17:18 | LLY | ELI LILLY & Co | [4](https://www.sec.gov/Archives/edgar/data/59478/000126238826000025/xslF345X06/wk-form4_1797977920.xml) | 内部人交易 |
@@ -81,4 +82,3 @@
 | 2026-12-21 20:03 | PLTR | Palantir Technologies Inc. | [4](https://www.sec.gov/Archives/edgar/data/1321655/000182394026000016/xslF345X06/wk-form4_1797901421.xml) | 内部人交易 |
 | 2026-12-21 18:25 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000229/xslF345X06/form4.xml) | 内部人交易 |
 | 2026-12-21 18:21 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000226/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-21 18:17 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000224/xslF345X06/form4.xml) | 内部人交易 |
