@@ -20,10 +20,10 @@
 
 | 指标 | FRED | 频率 | 最新日期 | 最新值 | 前值 |
 |---|---|---|---|---|---|
-| 联邦基金有效利率 | [DFF](https://fred.stlouisfed.org/series/DFF) | 日 | 2026-12-18 | 4.14 | 4.14 |
-| 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-12-18 | 4.81 | 4.81 |
-| 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-12-18 | 4.98 | 4.99 |
-| 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-12-21 | 0.16 | 0.17 |
+| 联邦基金有效利率 | [DFF](https://fred.stlouisfed.org/series/DFF) | 日 | 2026-12-21 | 4.14 | 4.14 |
+| 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-12-21 | 4.86 | 4.81 |
+| 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-12-21 | 5.02 | 4.98 |
+| 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-12-22 | 0.17 | 0.16 |
 | VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-21 | 17.00 | 17.39 |
 | WTI 原油价格 | [DCOILWTICO](https://fred.stlouisfed.org/series/DCOILWTICO) | 日 | 2026-12-15 | 77.73 | 79.19 |
 | 广义美元指数 | [DTWEXBGS](https://fred.stlouisfed.org/series/DTWEXBGS) | 日 | 2026-12-18 | 125.8799 | 125.7824 |
@@ -67,6 +67,13 @@
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-22 17:18 | LLY | ELI LILLY & Co | [4](https://www.sec.gov/Archives/edgar/data/59478/000126238826000025/xslF345X06/wk-form4_1797977920.xml) | 内部人交易 |
+| 2026-12-22 17:18 | LLY | ELI LILLY & Co | [4](https://www.sec.gov/Archives/edgar/data/59478/000005947826000131/xslF345X06/wk-form4_1797977879.xml) | 内部人交易 |
+| 2026-12-22 17:16 | LLY | ELI LILLY & Co | [4](https://www.sec.gov/Archives/edgar/data/59478/000131021526000023/xslF345X06/wk-form4_1797977775.xml) | 内部人交易 |
+| 2026-12-22 17:16 | LLY | ELI LILLY & Co | [4](https://www.sec.gov/Archives/edgar/data/59478/000005947826000129/xslF345X06/wk-form4_1797977808.xml) | 内部人交易 |
+| 2026-12-22 16:36 | CSCO | CISCO SYSTEMS, INC. | [4](https://www.sec.gov/Archives/edgar/data/858877/000085887726000222/xslF345X06/wk-form4_1797975371.xml) | 内部人交易 |
+| 2026-12-22 16:22 | AAPL | Apple Inc. | [144](https://www.sec.gov/Archives/edgar/data/320193/000195004726012600/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
+| 2026-12-22 16:20 | UNH | UNITEDHEALTH GROUP INC | [4](https://www.sec.gov/Archives/edgar/data/731766/000073176626000304/xslF345X06/wk-form4_1797974450.xml) | 内部人交易 |
 | 2026-12-22 12:56 | COST | COSTCO WHOLESALE CORP /NEW | [144](https://www.sec.gov/Archives/edgar/data/909832/000195917326008966/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
 | 2026-12-21 21:45 | SPCX | SPACE EXPLORATION TECHNOLOGIES CORP | [4](https://www.sec.gov/Archives/edgar/data/1181412/000110465926139807/xslF345X06/tm2632362-1_4seq1.xml) | 内部人交易 |
 | 2026-12-21 20:03 | PLTR | Palantir Technologies Inc. | [4](https://www.sec.gov/Archives/edgar/data/1321655/000182394026000016/xslF345X06/wk-form4_1797901421.xml) | 内部人交易 |
@@ -75,10 +82,3 @@
 | 2026-12-21 18:17 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000224/xslF345X06/form4.xml) | 内部人交易 |
 | 2026-12-21 18:12 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000222/xslF345X06/form4.xml) | 内部人交易 |
 | 2026-12-21 18:08 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000220/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-21 17:50 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000218/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-21 17:48 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000217/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-21 17:47 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000216/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-21 17:46 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000215/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-21 17:27 | BRK-B | BERKSHIRE HATHAWAY INC | [3](https://www.sec.gov/Archives/edgar/data/1067983/000119312526505727/xslF345X06/ownership.xml) | 新任内部人持股 |
-| 2026-12-21 16:26 | CSCO | CISCO SYSTEMS, INC. | [4](https://www.sec.gov/Archives/edgar/data/858877/000085887726000220/xslF345X06/wk-form4_1797888382.xml) | 内部人交易 |
-| 2026-12-21 16:18 | SPCX | SPACE EXPLORATION TECHNOLOGIES CORP | [144](https://www.sec.gov/Archives/edgar/data/1181412/000195004726012541/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
