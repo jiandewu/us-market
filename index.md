@@ -4,19 +4,19 @@
 
 ## 每日要闻
 
-2026-12-21，完整列表见 [news/news_digest.md](news/news_digest.md)。
+2026-12-22，完整列表见 [news/news_digest.md](news/news_digest.md)。
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
-| 1 | [10年期美债收益率重返5%关口，假期前市场聚焦通胀数据](news/2026/2026-12-21.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html) | 2026-12-21 16:07 | 利空 | DIA IVV QQQ SPY VOO |
-| 2 | [美国国会通过对华AI芯片出口限制法案，已递交白宫签署](news/2026/2026-12-21.md#news-2) | [MarketWatch](https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories) | 2026-12-21 17:07 | 利空 | AMD AVGO NVDA QCOM TSM |
-| 3 | [美联储宣布冻结摩根大通与美银资本附加费至2027年](news/2026/2026-12-21.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/economy/policy/articles/fed-holds-jpmorgan-bofa-capital-233022373.html?.tsrc=rss) | 2026-12-21 18:30 | 利好 | BAC GS JPM MS WFC |
-| 4 | [AI概念复苏推动标普500指数四连涨](news/2026/2026-12-21.md#news-4) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/s-and-p-500-jumps-for-fourth-session-amid-a-resurgence-in-ai-rally-nvda-ant-dkng-amzn-uber-in-focus/cNdWDooRaEV?.tsrc=rss) | 2026-12-21 19:17 | 利好 | AMZN NVDA QQQ SPY UBER |
-| 5 | [亚马逊达成AI购物合作，终结对外部AI Agent的封锁](news/2026/2026-12-21.md#news-5) | [CNBC Top News](https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html) | 2026-12-21 19:32 | 利好 | AMZN GOOGL MSFT |
+| 1 | [国会通过更严格的芯片出口管制法案，英伟达等半导体股承压下跌](news/2026/2026-12-22.md#news-1) | [Yahoo Finance](https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/?.tsrc=rss) | 2026-12-22 17:40 | 利空 | AMD AVGO MU NVDA QQQ SPY TSM |
+| 2 | [10年期美债收益率维持在5%上方，市场紧盯PCE通胀数据](news/2026/2026-12-22.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html) | 2026-12-22 16:02 | 利空 | DIA IVV QQQ SPY VOO |
+| 3 | [特朗普称若美联储降息300个基点，美国将在10年内获利20万亿美元](news/2026/2026-12-22.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/economy/policy/articles/trump-says-us-could-20-203005268.html?.tsrc=rss) | 2026-12-22 15:30 | 不确定 | DIA QQQ SPY |
+| 4 | [莫德纳今年大涨超700%，有望创下2020年特斯拉以来标普500最大年度涨幅](news/2026/2026-12-22.md#news-4) | [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/moderna-track-biggest-p-500-044214025.html?.tsrc=rss) | 2026-12-22 23:42 | 利好 | IVV SPY VOO |
+| 5 | [礼来口服GLP-1药物获批上市，同时深化AI与研发合作](news/2026/2026-12-22.md#news-5) | [Yahoo Finance](https://finance.yahoo.com/healthcare/articles/oral-glp-1-approval-require-020954726.html?.tsrc=rss) | 2026-12-22 21:09 | 利好 | LLY |
 
 ## 宏观数据
 
-**AI 解读（2026-12-17）**：在2026年12月16日至17日发布的数据中，美债收益率上升，其中10年期美债收益率升至4.90%，2年期升至4.71%，10年减2年利差略微收窄至0.18%。就业市场方面，截至12月12日当周首次申请失业救济人数减少1.4万人至18.1万人。波动率指数VIX下降6.42%至23.77，显示市场恐慌情绪在美股大涨日有所缓解。
+**AI 解读（2026-12-22）**：在2026年12月21日至22日期间，联邦基金有效利率维持在4.14%不变。长端利率方面，10年期美债收益率由4.98%上升4个基点至5.02%，2年期美债收益率上升5个基点至4.86%，10年与2年期美债利差微微扩大1个基点至0.17%。VIX波动率指数则下降0.39（-2.24%）至17.00，在10年期美债收益率升破5%以及市场等待PCE通胀数据之际，市场整体维持震荡格局。
 
 | 指标 | FRED | 频率 | 最新日期 | 最新值 | 前值 |
 |---|---|---|---|---|---|

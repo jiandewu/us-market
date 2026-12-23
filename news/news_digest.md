@@ -2,6 +2,11 @@
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
+| 1 | [国会通过更严格的芯片出口管制法案，英伟达等半导体股承压下跌](2026/2026-12-22.md#news-1) | [Yahoo Finance](https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/?.tsrc=rss) | 2026-12-22 17:40 | 利空 | AMD AVGO MU NVDA QQQ SPY TSM |
+| 2 | [10年期美债收益率维持在5%上方，市场紧盯PCE通胀数据](2026/2026-12-22.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html) | 2026-12-22 16:02 | 利空 | DIA IVV QQQ SPY VOO |
+| 3 | [特朗普称若美联储降息300个基点，美国将在10年内获利20万亿美元](2026/2026-12-22.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/economy/policy/articles/trump-says-us-could-20-203005268.html?.tsrc=rss) | 2026-12-22 15:30 | 不确定 | DIA QQQ SPY |
+| 4 | [莫德纳今年大涨超700%，有望创下2020年特斯拉以来标普500最大年度涨幅](2026/2026-12-22.md#news-4) | [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/moderna-track-biggest-p-500-044214025.html?.tsrc=rss) | 2026-12-22 23:42 | 利好 | IVV SPY VOO |
+| 5 | [礼来口服GLP-1药物获批上市，同时深化AI与研发合作](2026/2026-12-22.md#news-5) | [Yahoo Finance](https://finance.yahoo.com/healthcare/articles/oral-glp-1-approval-require-020954726.html?.tsrc=rss) | 2026-12-22 21:09 | 利好 | LLY |
 | 1 | [10年期美债收益率重返5%关口，假期前市场聚焦通胀数据](2026/2026-12-21.md#news-1) | [CNBC Top News](https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html) | 2026-12-21 16:07 | 利空 | DIA IVV QQQ SPY VOO |
 | 2 | [美国国会通过对华AI芯片出口限制法案，已递交白宫签署](2026/2026-12-21.md#news-2) | [MarketWatch](https://www.marketwatch.com/story/washingtons-on-track-to-curb-foreign-access-to-ai-chips-what-it-means-for-nvidia-and-the-u-s-china-trade-truce-a449ba26?mod=mw_rss_topstories) | 2026-12-21 17:07 | 利空 | AMD AVGO NVDA QCOM TSM |
 | 3 | [美联储宣布冻结摩根大通与美银资本附加费至2027年](2026/2026-12-21.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/economy/policy/articles/fed-holds-jpmorgan-bofa-capital-233022373.html?.tsrc=rss) | 2026-12-21 18:30 | 利好 | BAC GS JPM MS WFC |
