@@ -24,24 +24,25 @@
 | 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-12-21 | 4.86 | 4.81 |
 | 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-12-21 | 5.02 | 4.98 |
 | 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-12-22 | 0.17 | 0.16 |
-| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-21 | 17.00 | 17.39 |
+| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-22 | 17.35 | 17.00 |
 | WTI 原油价格 | [DCOILWTICO](https://fred.stlouisfed.org/series/DCOILWTICO) | 日 | 2026-12-15 | 77.73 | 79.19 |
 | 广义美元指数 | [DTWEXBGS](https://fred.stlouisfed.org/series/DTWEXBGS) | 日 | 2026-12-18 | 125.8799 | 125.7824 |
 | 首次申请失业救济人数 | [ICSA](https://fred.stlouisfed.org/series/ICSA) | 周 | 2026-12-12 | 181000 | 195000 |
 | 30 年期房贷利率 | [MORTGAGE30US](https://fred.stlouisfed.org/series/MORTGAGE30US) | 周 | 2026-12-17 | 7.15 | 7.23 |
 | CPI | [CPIAUCSL](https://fred.stlouisfed.org/series/CPIAUCSL) | 月 | 2026-11-01 | 337.196 | 337.476 |
 | 核心 CPI | [CPILFESL](https://fred.stlouisfed.org/series/CPILFESL) | 月 | 2026-11-01 | 340.732 | 339.900 |
-| 核心 PCE 物价指数 | [PCEPILFE](https://fred.stlouisfed.org/series/PCEPILFE) | 月 | 2026-10-01 | 131.312 | 130.929 |
+| 核心 PCE 物价指数 | [PCEPILFE](https://fred.stlouisfed.org/series/PCEPILFE) | 月 | 2026-11-01 | 131.710 | 131.387 |
 | 失业率 | [UNRATE](https://fred.stlouisfed.org/series/UNRATE) | 月 | 2026-11-01 | 4.0 | 4.1 |
 | 非农就业人数 | [PAYEMS](https://fred.stlouisfed.org/series/PAYEMS) | 月 | 2026-11-01 | 159209 | 159215 |
 | 零售销售 | [RSAFS](https://fred.stlouisfed.org/series/RSAFS) | 月 | 2026-11-01 | 748738 | 748693 |
 | 密歇根消费者信心 | [UMCSENT](https://fred.stlouisfed.org/series/UMCSENT) | 月 | 2026-11-01 | 51.5 | 48.0 |
-| 实际 GDP | [GDPC1](https://fred.stlouisfed.org/series/GDPC1) | 季 | 2026-07-01 | 24665.201 | 24408.011 |
+| 实际 GDP | [GDPC1](https://fred.stlouisfed.org/series/GDPC1) | 季 | 2026-07-01 | 24663.360 | 24408.011 |
 
 ## 最新公告
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-23 06:00 | TSM | TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD | [6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm) | 外国公司临时报告 |
 | 2026-12-22 08:02 | CRCL | Circle Internet Group, Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000331/crcl-20261222.htm) | 未注册股票发行；Reg FD 披露；其他事件；财务报表和附件 |
 | 2026-12-21 17:25 | BRK-B | BERKSHIRE HATHAWAY INC | [SCHEDULE 13D/A](https://www.sec.gov/Archives/edgar/data/1067983/000119312526505717/xslSCHEDULE_13D_X02/primary_doc.xml) | 5% 以上股东（主动，修订） |
 | 2026-12-17 19:07 | MU | MICRON TECHNOLOGY INC | [10-Q](https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm) | 季报 |
@@ -61,12 +62,13 @@
 | 2026-12-14 09:16 | JNJ | JOHNSON & JOHNSON | [8-K](https://www.sec.gov/Archives/edgar/data/200406/000020040626000221/jnj-20261214.htm) | 董事或高管变动；财务报表和附件 |
 | 2026-12-11 17:23 | WELL | WELLTOWER INC. | [8-K](https://www.sec.gov/Archives/edgar/data/766704/000162828026078686/well-20261211.htm) | 其他事件；财务报表和附件 |
 | 2026-12-10 17:03 | AXP | AMERICAN EXPRESS CO | [8-K](https://www.sec.gov/Archives/edgar/data/4962/000000496226000450/axp-20261209.htm) | 5.04；财务报表和附件 |
-| 2026-12-10 16:20 | COST | COSTCO WHOLESALE CORP /NEW | [8-K](https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/cost-20261210.htm) | 经营业绩；财务报表和附件 |
 
 ## 最新内部人交易（Form 3/4/144）
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-23 06:00 | TSM | TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD | [4](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000883/xslF345X06/wk-form4_1798023635.xml) | 内部人交易 |
+| 2026-12-23 06:00 | TSM | TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD | [4](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000882/xslF345X06/wk-form4_1798023628.xml) | 内部人交易 |
 | 2026-12-22 17:18 | LLY | ELI LILLY & Co | [4](https://www.sec.gov/Archives/edgar/data/59478/000126238826000025/xslF345X06/wk-form4_1797977920.xml) | 内部人交易 |
 | 2026-12-22 17:18 | LLY | ELI LILLY & Co | [4](https://www.sec.gov/Archives/edgar/data/59478/000005947826000131/xslF345X06/wk-form4_1797977879.xml) | 内部人交易 |
 | 2026-12-22 17:16 | LLY | ELI LILLY & Co | [4](https://www.sec.gov/Archives/edgar/data/59478/000131021526000023/xslF345X06/wk-form4_1797977775.xml) | 内部人交易 |
@@ -80,5 +82,3 @@
 | 2026-12-21 18:25 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000229/xslF345X06/form4.xml) | 内部人交易 |
 | 2026-12-21 18:21 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000226/xslF345X06/form4.xml) | 内部人交易 |
 | 2026-12-21 18:17 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000224/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-21 18:12 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000222/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-21 18:08 | CVX | CHEVRON CORP | [4](https://www.sec.gov/Archives/edgar/data/93410/000009341026000220/xslF345X06/form4.xml) | 内部人交易 |
