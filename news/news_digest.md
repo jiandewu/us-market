@@ -2,6 +2,11 @@
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
+| 1 | [美联储偏好的核心通胀指标加速升至三年高位](2026/2026-12-23.md#news-1) | [CNBC Economy](https://www.cnbc.com/2026/12/23/pce-inflation-november.html) | 2026-12-23 10:16 | 利空 | DIA IVV QQQ SPY VOO |
+| 2 | [通胀维持高位拖累债市 10年期美债收益率升至5.02%](2026/2026-12-23.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html) | 2026-12-23 16:10 | 利空 | QQQ SPY VGT |
+| 3 | [中美延长贸易休战六个月 特朗普对芯片出口法案持观望态度](2026/2026-12-23.md#news-3) | [CNBC Top News](https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html) | 2026-12-23 17:12 | 利好 | AMD AVGO NVDA QQQ TSM |
+| 4 | [英伟达据报获SpaceX价值2500亿美元芯片订单](2026/2026-12-23.md#news-4) | [Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-reported-250-billion-220946760.html?.tsrc=rss) | 2026-12-23 17:09 | 利好 | NVDA SPCX |
+| 5 | [派珀沙夫雷警告科技股失去支撑 S&P 500或在2027年回调至6800点](2026/2026-12-23.md#news-5) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/2027-market-call-sp500-6800-piper-sandler-craig-johnson-nvda-csco/cNdkgb2Ra7I?.tsrc=rss) | 2026-12-23 21:11 | 利空 | CSCO NVDA QQQ SPY |
 | 1 | [国会通过更严格的芯片出口管制法案，英伟达等半导体股承压下跌](2026/2026-12-22.md#news-1) | [Yahoo Finance](https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/?.tsrc=rss) | 2026-12-22 17:40 | 利空 | AMD AVGO MU NVDA QQQ SPY TSM |
 | 2 | [10年期美债收益率维持在5%上方，市场紧盯PCE通胀数据](2026/2026-12-22.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html) | 2026-12-22 16:02 | 利空 | DIA IVV QQQ SPY VOO |
 | 3 | [特朗普称若美联储降息300个基点，美国将在10年内获利20万亿美元](2026/2026-12-22.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/economy/policy/articles/trump-says-us-could-20-203005268.html?.tsrc=rss) | 2026-12-22 15:30 | 不确定 | DIA QQQ SPY |

@@ -4,19 +4,19 @@
 
 ## 每日要闻
 
-2026-12-22，完整列表见 [news/news_digest.md](news/news_digest.md)。
+2026-12-23，完整列表见 [news/news_digest.md](news/news_digest.md)。
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
-| 1 | [国会通过更严格的芯片出口管制法案，英伟达等半导体股承压下跌](news/2026/2026-12-22.md#news-1) | [Yahoo Finance](https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-nvidia-slides-after-congress-passes-tighter-chip-export-rules/?.tsrc=rss) | 2026-12-22 17:40 | 利空 | AMD AVGO MU NVDA QQQ SPY TSM |
-| 2 | [10年期美债收益率维持在5%上方，市场紧盯PCE通胀数据](news/2026/2026-12-22.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html) | 2026-12-22 16:02 | 利空 | DIA IVV QQQ SPY VOO |
-| 3 | [特朗普称若美联储降息300个基点，美国将在10年内获利20万亿美元](news/2026/2026-12-22.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/economy/policy/articles/trump-says-us-could-20-203005268.html?.tsrc=rss) | 2026-12-22 15:30 | 不确定 | DIA QQQ SPY |
-| 4 | [莫德纳今年大涨超700%，有望创下2020年特斯拉以来标普500最大年度涨幅](news/2026/2026-12-22.md#news-4) | [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/moderna-track-biggest-p-500-044214025.html?.tsrc=rss) | 2026-12-22 23:42 | 利好 | IVV SPY VOO |
-| 5 | [礼来口服GLP-1药物获批上市，同时深化AI与研发合作](news/2026/2026-12-22.md#news-5) | [Yahoo Finance](https://finance.yahoo.com/healthcare/articles/oral-glp-1-approval-require-020954726.html?.tsrc=rss) | 2026-12-22 21:09 | 利好 | LLY |
+| 1 | [美联储偏好的核心通胀指标加速升至三年高位](news/2026/2026-12-23.md#news-1) | [CNBC Economy](https://www.cnbc.com/2026/12/23/pce-inflation-november.html) | 2026-12-23 10:16 | 利空 | DIA IVV QQQ SPY VOO |
+| 2 | [通胀维持高位拖累债市 10年期美债收益率升至5.02%](news/2026/2026-12-23.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html) | 2026-12-23 16:10 | 利空 | QQQ SPY VGT |
+| 3 | [中美延长贸易休战六个月 特朗普对芯片出口法案持观望态度](news/2026/2026-12-23.md#news-3) | [CNBC Top News](https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html) | 2026-12-23 17:12 | 利好 | AMD AVGO NVDA QQQ TSM |
+| 4 | [英伟达据报获SpaceX价值2500亿美元芯片订单](news/2026/2026-12-23.md#news-4) | [Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-reported-250-billion-220946760.html?.tsrc=rss) | 2026-12-23 17:09 | 利好 | NVDA SPCX |
+| 5 | [派珀沙夫雷警告科技股失去支撑 S&P 500或在2027年回调至6800点](news/2026/2026-12-23.md#news-5) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/2027-market-call-sp500-6800-piper-sandler-craig-johnson-nvda-csco/cNdkgb2Ra7I?.tsrc=rss) | 2026-12-23 21:11 | 利空 | CSCO NVDA QQQ SPY |
 
 ## 宏观数据
 
-**AI 解读（2026-12-22）**：在2026年12月21日至22日期间，联邦基金有效利率维持在4.14%不变。长端利率方面，10年期美债收益率由4.98%上升4个基点至5.02%，2年期美债收益率上升5个基点至4.86%，10年与2年期美债利差微微扩大1个基点至0.17%。VIX波动率指数则下降0.39（-2.24%）至17.00，在10年期美债收益率升破5%以及市场等待PCE通胀数据之际，市场整体维持震荡格局。
+**AI 解读（2026-12-23）**：2026年11月核心PCE物价指数同比上涨3.41%，环比上涨0.25%，显示通胀黏性依然较强。12月22日10年期美债收益率维持在5.02%的高位，2年期美债收益率为4.85%，利差为0.17%。同时，WTI原油价格连续上涨至每桶86.64美元，油价反弹可能进一步增加未来的通胀压力，引发市场对美联储维持高利率政策的担忧。
 
 | 指标 | FRED | 频率 | 最新日期 | 最新值 | 前值 |
 |---|---|---|---|---|---|
