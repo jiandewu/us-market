@@ -48,9 +48,9 @@
    "id": "MORTGAGE30US",
    "name": "30 年期房贷利率",
    "unit": "%",
-   "date": "2026-12-17",
-   "value": 7.15,
-   "previous": 7.23
+   "date": "2026-12-24",
+   "value": 7.21,
+   "previous": 7.15
   }
  ]
 }
