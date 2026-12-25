@@ -4,19 +4,19 @@
 
 ## 每日要闻
 
-2026-12-23，完整列表见 [news/news_digest.md](news/news_digest.md)。
+2026-12-24，完整列表见 [news/news_digest.md](news/news_digest.md)。
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
-| 1 | [美联储偏好的核心通胀指标加速升至三年高位](news/2026/2026-12-23.md#news-1) | [CNBC Economy](https://www.cnbc.com/2026/12/23/pce-inflation-november.html) | 2026-12-23 10:16 | 利空 | DIA IVV QQQ SPY VOO |
-| 2 | [通胀维持高位拖累债市 10年期美债收益率升至5.02%](news/2026/2026-12-23.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html) | 2026-12-23 16:10 | 利空 | QQQ SPY VGT |
-| 3 | [中美延长贸易休战六个月 特朗普对芯片出口法案持观望态度](news/2026/2026-12-23.md#news-3) | [CNBC Top News](https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html) | 2026-12-23 17:12 | 利好 | AMD AVGO NVDA QQQ TSM |
-| 4 | [英伟达据报获SpaceX价值2500亿美元芯片订单](news/2026/2026-12-23.md#news-4) | [Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-reported-250-billion-220946760.html?.tsrc=rss) | 2026-12-23 17:09 | 利好 | NVDA SPCX |
-| 5 | [派珀沙夫雷警告科技股失去支撑 S&P 500或在2027年回调至6800点](news/2026/2026-12-23.md#news-5) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/2027-market-call-sp500-6800-piper-sandler-craig-johnson-nvda-csco/cNdkgb2Ra7I?.tsrc=rss) | 2026-12-23 21:11 | 利空 | CSCO NVDA QQQ SPY |
+| 1 | [SpaceX传出2500亿美元AI芯片支出计划，英伟达股价应声上涨](news/2026/2026-12-24.md#news-1) | [Yahoo Finance](https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/?.tsrc=rss) | 2026-12-24 17:24 | 利好 | NVDA QQQ SPY |
+| 2 | [标普500指数实现连续第二周上涨，特朗普表态不打算否决出口管制法案](news/2026/2026-12-24.md#news-2) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH?.tsrc=rss) | 2026-12-24 18:48 | 中性 | DIA QQQ SPY |
+| 3 | [分析师称苹果为AI高速公路收费员，上调目标价至400美元](news/2026/2026-12-24.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/apple-stock-forecast-top-analyst-200446047.html?.tsrc=rss) | 2026-12-24 15:04 | 利好 | AAPL QQQ SPY |
+| 4 | [特斯拉第四季度交付量指引在即，冲击年度历史新高](news/2026/2026-12-24.md#news-4) | [Yahoo Finance](https://www.fool.com/investing/2026/12/24/wall-street-expects-tesla-to-deliver-about-479-600-vehicles-in-q4-this-is-the-number-that-would-make-2026-a-record-year/?.tsrc=rss) | 2026-12-24 22:05 | 中性 | QQQ TSLA |
+| 5 | [Uber计划在德国柏林推出全自动无人驾驶网约车服务](news/2026/2026-12-24.md#news-5) | [Yahoo Finance](https://finance.yahoo.com/technology/articles/uber-technologies-uber-entering-germany-001118127.html?.tsrc=rss) | 2026-12-24 19:11 | 利好 | UBER |
 
 ## 宏观数据
 
-**AI 解读（2026-12-23）**：2026年11月核心PCE物价指数同比上涨3.41%，环比上涨0.25%，显示通胀黏性依然较强。12月22日10年期美债收益率维持在5.02%的高位，2年期美债收益率为4.85%，利差为0.17%。同时，WTI原油价格连续上涨至每桶86.64美元，油价反弹可能进一步增加未来的通胀压力，引发市场对美联储维持高利率政策的担忧。
+**AI 解读（2026-12-24）**：在截至2026年12月19日的一周中，首次申请失业救济人数保持在18.1万人，与前值一致，劳动力市场维持强劲。同时，截至12月24日，30年期房贷利率上升6个基点至7.21%，10年与2年期国债利差走阔2个基点至0.19%。12月23日的VIX波动率指数下降9.63%至15.68，显示市场避险情绪有所缓和。
 
 | 指标 | FRED | 频率 | 最新日期 | 最新值 | 前值 |
 |---|---|---|---|---|---|

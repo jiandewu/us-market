@@ -2,6 +2,11 @@
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
+| 1 | [SpaceX传出2500亿美元AI芯片支出计划，英伟达股价应声上涨](2026/2026-12-24.md#news-1) | [Yahoo Finance](https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/?.tsrc=rss) | 2026-12-24 17:24 | 利好 | NVDA QQQ SPY |
+| 2 | [标普500指数实现连续第二周上涨，特朗普表态不打算否决出口管制法案](2026/2026-12-24.md#news-2) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH?.tsrc=rss) | 2026-12-24 18:48 | 中性 | DIA QQQ SPY |
+| 3 | [分析师称苹果为AI高速公路收费员，上调目标价至400美元](2026/2026-12-24.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/apple-stock-forecast-top-analyst-200446047.html?.tsrc=rss) | 2026-12-24 15:04 | 利好 | AAPL QQQ SPY |
+| 4 | [特斯拉第四季度交付量指引在即，冲击年度历史新高](2026/2026-12-24.md#news-4) | [Yahoo Finance](https://www.fool.com/investing/2026/12/24/wall-street-expects-tesla-to-deliver-about-479-600-vehicles-in-q4-this-is-the-number-that-would-make-2026-a-record-year/?.tsrc=rss) | 2026-12-24 22:05 | 中性 | QQQ TSLA |
+| 5 | [Uber计划在德国柏林推出全自动无人驾驶网约车服务](2026/2026-12-24.md#news-5) | [Yahoo Finance](https://finance.yahoo.com/technology/articles/uber-technologies-uber-entering-germany-001118127.html?.tsrc=rss) | 2026-12-24 19:11 | 利好 | UBER |
 | 1 | [美联储偏好的核心通胀指标加速升至三年高位](2026/2026-12-23.md#news-1) | [CNBC Economy](https://www.cnbc.com/2026/12/23/pce-inflation-november.html) | 2026-12-23 10:16 | 利空 | DIA IVV QQQ SPY VOO |
 | 2 | [通胀维持高位拖累债市 10年期美债收益率升至5.02%](2026/2026-12-23.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html) | 2026-12-23 16:10 | 利空 | QQQ SPY VGT |
 | 3 | [中美延长贸易休战六个月 特朗普对芯片出口法案持观望态度](2026/2026-12-23.md#news-3) | [CNBC Top News](https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html) | 2026-12-23 17:12 | 利好 | AMD AVGO NVDA QQQ TSM |
