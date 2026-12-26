@@ -4,15 +4,15 @@
 
 ## 每日要闻
 
-2026-12-24，完整列表见 [news/news_digest.md](news/news_digest.md)。
+2026-12-25，完整列表见 [news/news_digest.md](news/news_digest.md)。
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
-| 1 | [SpaceX传出2500亿美元AI芯片支出计划，英伟达股价应声上涨](news/2026/2026-12-24.md#news-1) | [Yahoo Finance](https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-nvidia-stock-climbs-as-spacex-reportedly-plans-usd250-billion-ai-chip-spending-spree/?.tsrc=rss) | 2026-12-24 17:24 | 利好 | NVDA QQQ SPY |
-| 2 | [标普500指数实现连续第二周上涨，特朗普表态不打算否决出口管制法案](news/2026/2026-12-24.md#news-2) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH?.tsrc=rss) | 2026-12-24 18:48 | 中性 | DIA QQQ SPY |
-| 3 | [分析师称苹果为AI高速公路收费员，上调目标价至400美元](news/2026/2026-12-24.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/apple-stock-forecast-top-analyst-200446047.html?.tsrc=rss) | 2026-12-24 15:04 | 利好 | AAPL QQQ SPY |
-| 4 | [特斯拉第四季度交付量指引在即，冲击年度历史新高](news/2026/2026-12-24.md#news-4) | [Yahoo Finance](https://www.fool.com/investing/2026/12/24/wall-street-expects-tesla-to-deliver-about-479-600-vehicles-in-q4-this-is-the-number-that-would-make-2026-a-record-year/?.tsrc=rss) | 2026-12-24 22:05 | 中性 | QQQ TSLA |
-| 5 | [Uber计划在德国柏林推出全自动无人驾驶网约车服务](news/2026/2026-12-24.md#news-5) | [Yahoo Finance](https://finance.yahoo.com/technology/articles/uber-technologies-uber-entering-germany-001118127.html?.tsrc=rss) | 2026-12-24 19:11 | 利好 | UBER |
+| 1 | [核心PCE通胀达3.4%加重加息预期，美联储利率压力考验银行股](news/2026/2026-12-25.md#news-1) | [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/bank-america-stock-2-banks-051421628.html?.tsrc=rss) | 2026-12-25 00:14 | 利空 | BAC JPM SPY WFC |
+| 2 | [科技板块四季度独自走低，拖累标普500大盘表现](news/2026/2026-12-25.md#news-2) | [Yahoo Finance](https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/?.tsrc=rss) | 2026-12-25 16:02 | 利空 | AMD NVDA QQQ SPY |
+| 3 | [特斯拉第四季度交付量预计突破50万辆创历史新高](news/2026/2026-12-25.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-could-top-500-030825077.html?.tsrc=rss) | 2026-12-25 22:08 | 利好 | TSLA |
+| 4 | [博通AI芯片销售强劲，下季度相关收入指引达260亿美元](news/2026/2026-12-25.md#news-4) | [Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/investors-reacting-broadcom-avgo-ai-230904051.html?.tsrc=rss) | 2026-12-25 18:09 | 利好 | AVGO NVDA |
+| 5 | [国会与商务部发出警告，AMD对华出口业务仍面临高波动](news/2026/2026-12-25.md#news-5) | [Yahoo Finance](https://247wallst.com/investing/2026/12/25/hold-amd-near-480-export-headlines-keep-volatility-high-heres-what-i-need-to-see-to-add-more/?.tsrc=rss) | 2026-12-25 12:47 | 不确定 | AMD NVDA |
 
 ## 宏观数据
 
