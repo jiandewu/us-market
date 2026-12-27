@@ -1,22 +1,22 @@
 {
- "date": "2026-12-25",
- "updated": "2026-12-26T05:42:49+00:00",
- "summary": "今日美股主要受到宏观利率担忧与科技股回调风险的交织影响。市场普遍关注核心PCE处于3.4%所带来的加息压力，以及科技板块走弱对标普500指数的拖累，资金部分流向传统防御与大宗商品领域。",
+ "date": "2026-12-26",
+ "updated": "2026-12-27T05:33:25+00:00",
+ "summary": "",
  "items": [
   {
-   "title": "核心PCE通胀达3.4%加重加息预期，美联储利率压力考验银行股",
-   "impact": "利空",
-   "url": "news/2026/2026-12-25.html#news-1"
+   "title": "Should You Buy Vanguard's S&P 500 ETF Now or Wait for Another Drop?",
+   "impact": "不确定",
+   "url": "news/2026/2026-12-26.html#news-1"
   },
   {
-   "title": "科技板块四季度独自走低，拖累标普500大盘表现",
-   "impact": "利空",
-   "url": "news/2026/2026-12-25.html#news-2"
+   "title": "S&P Global Just Lowered Nvidia’s Credit Rating. What That Actually Means for NVDA Stock",
+   "impact": "不确定",
+   "url": "news/2026/2026-12-26.html#news-2"
   },
   {
-   "title": "特斯拉第四季度交付量预计突破50万辆创历史新高",
-   "impact": "利好",
-   "url": "news/2026/2026-12-25.html#news-3"
+   "title": "Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why.",
+   "impact": "不确定",
+   "url": "news/2026/2026-12-26.html#news-3"
   }
  ],
  "macro": [

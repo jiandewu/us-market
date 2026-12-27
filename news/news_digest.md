@@ -2,6 +2,11 @@
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
+| 1 | [Should You Buy Vanguard's S&P 500 ETF Now or Wait for Another Drop?](2026/2026-12-26.md#news-1) | [Yahoo Finance](https://www.fool.com/investing/2026/12/26/should-you-buy-vanguard-s-s-and-p-500-etf-now-or-wait-for-another-drop/?.tsrc=rss) | 2026-12-26 20:54 | 不确定 | NOW |
+| 2 | [S&P Global Just Lowered Nvidia’s Credit Rating. What That Actually Means for NVDA Stock](2026/2026-12-26.md#news-2) | [Yahoo Finance](https://www.barchart.com/story/news/9444237/s-p-global-just-lowered-nvidias-credit-rating-what-that-actually-means-for-nvda-stock?.tsrc=rss) | 2026-12-26 16:16 | 不确定 | NVDA |
+| 3 | [Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why.](2026/2026-12-26.md#news-3) | [Yahoo Finance](https://www.fool.com/investing/2026/12/26/prediction-anthropic-stock-will-underperform-the-s-and-p-500-in-2027-here-s-why/?.tsrc=rss) | 2026-12-26 19:53 | 不确定 |  |
+| 4 | [Does Greg Abel Know Something Wall Street Doesn’t? Berkshire Hathaway’s Buying a Stock Just 13% of Analysts Rate a Buy.](2026/2026-12-26.md#news-4) | [Yahoo Finance](https://www.fool.com/investing/2026/12/26/does-greg-abel-know-something-wall-street-doesnt-berkshire-hathaways-buying-a-stock-just-13-of-analysts-rate-a-buy/?.tsrc=rss) | 2026-12-26 12:20 | 不确定 |  |
+| 5 | [S&P Global vs. Visa: Which Financial Stock Is a Better Buy for 2027?](2026/2026-12-26.md#news-5) | [Yahoo Finance](https://www.fool.com/coverage/better-buy/2026/12/26/s-and-p-global-vs-visa-which-financial-stock-is-a-better-buy-for-2027/?.tsrc=rss) | 2026-12-26 11:50 | 不确定 |  |
 | 1 | [核心PCE通胀达3.4%加重加息预期，美联储利率压力考验银行股](2026/2026-12-25.md#news-1) | [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/bank-america-stock-2-banks-051421628.html?.tsrc=rss) | 2026-12-25 00:14 | 利空 | BAC JPM SPY WFC |
 | 2 | [科技板块四季度独自走低，拖累标普500大盘表现](2026/2026-12-25.md#news-2) | [Yahoo Finance](https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/?.tsrc=rss) | 2026-12-25 16:02 | 利空 | AMD NVDA QQQ SPY |
 | 3 | [特斯拉第四季度交付量预计突破50万辆创历史新高](2026/2026-12-25.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-could-top-500-030825077.html?.tsrc=rss) | 2026-12-25 22:08 | 利好 | TSLA |
