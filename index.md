@@ -4,15 +4,15 @@
 
 ## 每日要闻
 
-2026-12-26，完整列表见 [news/news_digest.md](news/news_digest.md)。
+2026-12-27，完整列表见 [news/news_digest.md](news/news_digest.md)。
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
-| 1 | [Should You Buy Vanguard's S&P 500 ETF Now or Wait for Another Drop?](news/2026/2026-12-26.md#news-1) | [Yahoo Finance](https://www.fool.com/investing/2026/12/26/should-you-buy-vanguard-s-s-and-p-500-etf-now-or-wait-for-another-drop/?.tsrc=rss) | 2026-12-26 20:54 | 不确定 | NOW |
-| 2 | [S&P Global Just Lowered Nvidia’s Credit Rating. What That Actually Means for NVDA Stock](news/2026/2026-12-26.md#news-2) | [Yahoo Finance](https://www.barchart.com/story/news/9444237/s-p-global-just-lowered-nvidias-credit-rating-what-that-actually-means-for-nvda-stock?.tsrc=rss) | 2026-12-26 16:16 | 不确定 | NVDA |
-| 3 | [Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why.](news/2026/2026-12-26.md#news-3) | [Yahoo Finance](https://www.fool.com/investing/2026/12/26/prediction-anthropic-stock-will-underperform-the-s-and-p-500-in-2027-here-s-why/?.tsrc=rss) | 2026-12-26 19:53 | 不确定 |  |
-| 4 | [Does Greg Abel Know Something Wall Street Doesn’t? Berkshire Hathaway’s Buying a Stock Just 13% of Analysts Rate a Buy.](news/2026/2026-12-26.md#news-4) | [Yahoo Finance](https://www.fool.com/investing/2026/12/26/does-greg-abel-know-something-wall-street-doesnt-berkshire-hathaways-buying-a-stock-just-13-of-analysts-rate-a-buy/?.tsrc=rss) | 2026-12-26 12:20 | 不确定 |  |
-| 5 | [S&P Global vs. Visa: Which Financial Stock Is a Better Buy for 2027?](news/2026/2026-12-26.md#news-5) | [Yahoo Finance](https://www.fool.com/coverage/better-buy/2026/12/26/s-and-p-global-vs-visa-which-financial-stock-is-a-better-buy-for-2027/?.tsrc=rss) | 2026-12-26 11:50 | 不确定 |  |
+| 1 | [特朗普表态将允许收紧AI芯片出口限制法案生效 芯片股及股指期货承压](news/2026/2026-12-27.md#news-1) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/dow-sp500-nasdaq-futures-today-trump-china-chip-export-cuba-iran-fed-minutes/cNdMIN2RaBD?.tsrc=rss) | 2026-12-27 22:26 | 利空 | AMD NVDA QQQ SPY |
+| 2 | [特朗普再次强烈批评美联储 并呼吁降低利率](news/2026/2026-12-27.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html) | 2026-12-27 21:29 | 不确定 | DIA QQQ SPY |
+| 3 | [摩根大通预测科技巨头面临5950亿美元现金流缺口](news/2026/2026-12-27.md#news-3) | [Yahoo Finance](https://www.tikr.com/blog/jpmorgan-maps-a-595-billion-hole-in-big-techs-cash-flow-bond-buyers-will-have-to-help-fill-it?ref=yahoofinance&tlnk=yf-261227-hj95jprc&.tsrc=rss) | 2026-12-27 14:48 | 利空 | AMZN GOOGL JPM META MSFT |
+| 4 | [本周美股重点聚焦美联储12月会议纪要](news/2026/2026-12-27.md#news-4) | [CNBC Top News](https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html) | 2026-12-27 17:30 | 中性 | DIA QQQ SPY |
+| 5 | [谷歌推出Gemini加密安全防护 缓解金融行业AI解密隐忧](news/2026/2026-12-27.md#news-5) | [Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/google-rolls-gemini-safeguards-ai-230009879.html?.tsrc=rss) | 2026-12-27 18:00 | 利好 | GOOG GOOGL |
 
 ## 宏观数据
 

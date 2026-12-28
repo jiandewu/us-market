@@ -1,22 +1,22 @@
 {
- "date": "2026-12-26",
- "updated": "2026-12-27T05:33:25+00:00",
- "summary": "",
+ "date": "2026-12-27",
+ "updated": "2026-12-28T06:05:26+00:00",
+ "summary": "今日美股大盘及股指期货略有回落，特朗普表态允许收紧对华先进AI芯片出口控制的法案在无签名下自动生效，引发半导体板块及整体市场的谨慎情绪。市场同时密切关注即将公布的联储会议纪要及高利率对科技巨头自由现金流和企业资本支出的潜在压力。",
  "items": [
   {
-   "title": "Should You Buy Vanguard's S&P 500 ETF Now or Wait for Another Drop?",
-   "impact": "不确定",
-   "url": "news/2026/2026-12-26.html#news-1"
+   "title": "特朗普表态将允许收紧AI芯片出口限制法案生效 芯片股及股指期货承压",
+   "impact": "利空",
+   "url": "news/2026/2026-12-27.html#news-1"
   },
   {
-   "title": "S&P Global Just Lowered Nvidia’s Credit Rating. What That Actually Means for NVDA Stock",
+   "title": "特朗普再次强烈批评美联储 并呼吁降低利率",
    "impact": "不确定",
-   "url": "news/2026/2026-12-26.html#news-2"
+   "url": "news/2026/2026-12-27.html#news-2"
   },
   {
-   "title": "Prediction: Anthropic Stock Will Underperform the S&P 500 in 2027. Here's Why.",
-   "impact": "不确定",
-   "url": "news/2026/2026-12-26.html#news-3"
+   "title": "摩根大通预测科技巨头面临5950亿美元现金流缺口",
+   "impact": "利空",
+   "url": "news/2026/2026-12-27.html#news-3"
   }
  ],
  "macro": [
