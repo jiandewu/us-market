@@ -24,7 +24,7 @@
 | 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-12-22 | 4.85 | 4.86 |
 | 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-12-22 | 5.02 | 5.02 |
 | 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-12-24 | 0.19 | 0.17 |
-| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-23 | 15.68 | 17.35 |
+| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-24 | 14.82 | 15.68 |
 | WTI 原油价格 | [DCOILWTICO](https://fred.stlouisfed.org/series/DCOILWTICO) | 日 | 2026-12-22 | 86.64 | 84.47 |
 | 广义美元指数 | [DTWEXBGS](https://fred.stlouisfed.org/series/DTWEXBGS) | 日 | 2026-12-18 | 125.8799 | 125.7824 |
 | 首次申请失业救济人数 | [ICSA](https://fred.stlouisfed.org/series/ICSA) | 周 | 2026-12-19 | 181000 | 181000 |
@@ -67,6 +67,9 @@
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-28 08:55 | INTU | INTUIT INC. | [144](https://www.sec.gov/Archives/edgar/data/896878/000195004726012650/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
+| 2026-12-28 06:10 | MS | MORGAN STANLEY | [4](https://www.sec.gov/Archives/edgar/data/895421/000119312526509125/xslF345X06/ownership.xml) | 内部人交易 |
+| 2026-12-28 06:01 | TSM | TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD | [4](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000886/xslF345X06/wk-form4_1798455682.xml) | 内部人交易 |
 | 2026-12-23 21:45 | SPCX | SPACE EXPLORATION TECHNOLOGIES CORP | [4](https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/xslF345X06/tm2632362-2_4seq1.xml) | 内部人交易 |
 | 2026-12-23 19:03 | AVGO | Broadcom Inc. | [4](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000104/xslF345X06/wk-form4_1798070586.xml) | 内部人交易 |
 | 2026-12-23 18:49 | MU | MICRON TECHNOLOGY INC | [4](https://www.sec.gov/Archives/edgar/data/723125/000135411626000004/xslF345X06/primarydocument.xml) | 内部人交易 |
@@ -79,6 +82,3 @@
 | 2026-12-23 17:21 | CRM | Salesforce, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000272/xslF345X06/form4.xml) | 内部人交易 |
 | 2026-12-23 17:12 | CRM | Salesforce, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000270/xslF345X06/form4.xml) | 内部人交易 |
 | 2026-12-23 17:10 | CRM | Salesforce, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000268/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-23 17:01 | CRCL | Circle Internet Group, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000333/xslF345X06/wk-form4_1798063261.xml) | 内部人交易 |
-| 2026-12-23 16:40 | CRM | Salesforce, Inc. | [144](https://www.sec.gov/Archives/edgar/data/1108524/000195004726012638/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
-| 2026-12-23 16:26 | AVGO | Broadcom Inc. | [144](https://www.sec.gov/Archives/edgar/data/1730168/000192109426001368/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
