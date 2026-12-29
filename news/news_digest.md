@@ -2,6 +2,11 @@
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
+| 1 | [美军突袭古巴引发地缘震荡 美股周一收跌资金流向防守板块](2026/2026-12-28.md#news-1) | [Yahoo Finance](https://www.kiplinger.com/investing/stocks/stocks-end-lower-after-us-attacks-cuba-stock-market-today?.tsrc=rss) | 2026-12-28 16:11 | 利空 | DIA QQQ SPY |
+| 2 | [特朗普表态将允许AI芯片出口管制法案生效](2026/2026-12-28.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html) | 2026-12-28 09:21 | 利空 | AMD MU NVDA QQQ |
+| 3 | [特朗普抨击美联储为“最大敌人”呼吁降息](2026/2026-12-28.md#news-3) | [CNBC Top News](https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html) | 2026-12-28 09:33 | 不确定 | DIA QQQ SPY |
+| 4 | [联合健康主动发起要约收购手术护理提供商](2026/2026-12-28.md#news-4) | [Yahoo Finance](https://finance.yahoo.com/healthcare/articles/unitedhealth-group-unh-made-unsolicited-200659936.html?.tsrc=rss) | 2026-12-28 15:06 | 中性 | SPY UNH |
+| 5 | [特斯拉纯电重卡Semi启动交付商业化提速](2026/2026-12-28.md#news-5) | [Yahoo Finance](https://washingtonpost.com/technology/2026/12/22/elon-musk-is-ready-transform-trucking-will-it-work/?.tsrc=rss) | 2026-12-28 16:12 | 利好 | QQQ TSLA |
 | 1 | [特朗普表态将允许收紧AI芯片出口限制法案生效 芯片股及股指期货承压](2026/2026-12-27.md#news-1) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/dow-sp500-nasdaq-futures-today-trump-china-chip-export-cuba-iran-fed-minutes/cNdMIN2RaBD?.tsrc=rss) | 2026-12-27 22:26 | 利空 | AMD NVDA QQQ SPY |
 | 2 | [特朗普再次强烈批评美联储 并呼吁降低利率](2026/2026-12-27.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html) | 2026-12-27 21:29 | 不确定 | DIA QQQ SPY |
 | 3 | [摩根大通预测科技巨头面临5950亿美元现金流缺口](2026/2026-12-27.md#news-3) | [Yahoo Finance](https://www.tikr.com/blog/jpmorgan-maps-a-595-billion-hole-in-big-techs-cash-flow-bond-buyers-will-have-to-help-fill-it?ref=yahoofinance&tlnk=yf-261227-hj95jprc&.tsrc=rss) | 2026-12-27 14:48 | 利空 | AMZN GOOGL JPM META MSFT |

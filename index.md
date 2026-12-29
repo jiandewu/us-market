@@ -4,19 +4,19 @@
 
 ## 每日要闻
 
-2026-12-27，完整列表见 [news/news_digest.md](news/news_digest.md)。
+2026-12-28，完整列表见 [news/news_digest.md](news/news_digest.md)。
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
-| 1 | [特朗普表态将允许收紧AI芯片出口限制法案生效 芯片股及股指期货承压](news/2026/2026-12-27.md#news-1) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/dow-sp500-nasdaq-futures-today-trump-china-chip-export-cuba-iran-fed-minutes/cNdMIN2RaBD?.tsrc=rss) | 2026-12-27 22:26 | 利空 | AMD NVDA QQQ SPY |
-| 2 | [特朗普再次强烈批评美联储 并呼吁降低利率](news/2026/2026-12-27.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html) | 2026-12-27 21:29 | 不确定 | DIA QQQ SPY |
-| 3 | [摩根大通预测科技巨头面临5950亿美元现金流缺口](news/2026/2026-12-27.md#news-3) | [Yahoo Finance](https://www.tikr.com/blog/jpmorgan-maps-a-595-billion-hole-in-big-techs-cash-flow-bond-buyers-will-have-to-help-fill-it?ref=yahoofinance&tlnk=yf-261227-hj95jprc&.tsrc=rss) | 2026-12-27 14:48 | 利空 | AMZN GOOGL JPM META MSFT |
-| 4 | [本周美股重点聚焦美联储12月会议纪要](news/2026/2026-12-27.md#news-4) | [CNBC Top News](https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html) | 2026-12-27 17:30 | 中性 | DIA QQQ SPY |
-| 5 | [谷歌推出Gemini加密安全防护 缓解金融行业AI解密隐忧](news/2026/2026-12-27.md#news-5) | [Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/google-rolls-gemini-safeguards-ai-230009879.html?.tsrc=rss) | 2026-12-27 18:00 | 利好 | GOOG GOOGL |
+| 1 | [美军突袭古巴引发地缘震荡 美股周一收跌资金流向防守板块](news/2026/2026-12-28.md#news-1) | [Yahoo Finance](https://www.kiplinger.com/investing/stocks/stocks-end-lower-after-us-attacks-cuba-stock-market-today?.tsrc=rss) | 2026-12-28 16:11 | 利空 | DIA QQQ SPY |
+| 2 | [特朗普表态将允许AI芯片出口管制法案生效](news/2026/2026-12-28.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html) | 2026-12-28 09:21 | 利空 | AMD MU NVDA QQQ |
+| 3 | [特朗普抨击美联储为“最大敌人”呼吁降息](news/2026/2026-12-28.md#news-3) | [CNBC Top News](https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html) | 2026-12-28 09:33 | 不确定 | DIA QQQ SPY |
+| 4 | [联合健康主动发起要约收购手术护理提供商](news/2026/2026-12-28.md#news-4) | [Yahoo Finance](https://finance.yahoo.com/healthcare/articles/unitedhealth-group-unh-made-unsolicited-200659936.html?.tsrc=rss) | 2026-12-28 15:06 | 中性 | SPY UNH |
+| 5 | [特斯拉纯电重卡Semi启动交付商业化提速](news/2026/2026-12-28.md#news-5) | [Yahoo Finance](https://washingtonpost.com/technology/2026/12/22/elon-musk-is-ready-transform-trucking-will-it-work/?.tsrc=rss) | 2026-12-28 16:12 | 利好 | QQQ TSLA |
 
 ## 宏观数据
 
-**AI 解读（2026-12-24）**：在截至2026年12月19日的一周中，首次申请失业救济人数保持在18.1万人，与前值一致，劳动力市场维持强劲。同时，截至12月24日，30年期房贷利率上升6个基点至7.21%，10年与2年期国债利差走阔2个基点至0.19%。12月23日的VIX波动率指数下降9.63%至15.68，显示市场避险情绪有所缓和。
+**AI 解读（2026-12-28）**：最新发布的12月24日芝加哥期权交易所波动率指数（VIX）为14.82，较前值的15.68下降0.86点（降幅5.48%）。该读数反映出圣诞假期前市场恐慌情绪曾处于相对低位，但今日突发的地缘袭击与出口管制正给平稳的低波动环境带来新考验。
 
 | 指标 | FRED | 频率 | 最新日期 | 最新值 | 前值 |
 |---|---|---|---|---|---|
