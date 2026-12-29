@@ -24,7 +24,7 @@
 | 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-12-24 | 4.85 | 4.86 |
 | 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-12-24 | 5.04 | 5.03 |
 | 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-12-28 | 0.19 | 0.19 |
-| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-24 | 14.82 | 15.68 |
+| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-28 | 15.43 | 14.82 |
 | WTI 原油价格 | [DCOILWTICO](https://fred.stlouisfed.org/series/DCOILWTICO) | 日 | 2026-12-22 | 86.64 | 84.47 |
 | 广义美元指数 | [DTWEXBGS](https://fred.stlouisfed.org/series/DTWEXBGS) | 日 | 2026-12-24 | 125.3748 | 125.7082 |
 | 首次申请失业救济人数 | [ICSA](https://fred.stlouisfed.org/series/ICSA) | 周 | 2026-12-19 | 181000 | 181000 |
@@ -42,6 +42,7 @@
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-29 09:24 | GOOGL | Alphabet Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm) | 网络安全事件 |
 | 2026-12-23 16:01 | MU | MICRON TECHNOLOGY INC | [SCHEDULE 13G](https://www.sec.gov/Archives/edgar/data/723125/000110465926140573/xslSCHEDULE_13G_X02/primary_doc.xml) | 5% 以上股东（被动） |
 | 2026-12-23 06:00 | TSM | TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD | [6-K](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000884/tsm-monthend6kx20261223.htm) | 外国公司临时报告 |
 | 2026-12-22 08:02 | CRCL | Circle Internet Group, Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/1876042/000187604226000331/crcl-20261222.htm) | 未注册股票发行；Reg FD 披露；其他事件；财务报表和附件 |
@@ -61,7 +62,6 @@
 | 2026-12-14 16:15 | ORCL | ORACLE CORP | [8-K](https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm) | 经营业绩；其他事件；财务报表和附件 |
 | 2026-12-14 16:06 | PM | Philip Morris International Inc. | [8-K](https://www.sec.gov/Archives/edgar/data/1413329/000162828026078899/pm-20261210.htm) | 董事或高管变动 |
 | 2026-12-14 09:16 | JNJ | JOHNSON & JOHNSON | [8-K](https://www.sec.gov/Archives/edgar/data/200406/000020040626000221/jnj-20261214.htm) | 董事或高管变动；财务报表和附件 |
-| 2026-12-11 17:23 | WELL | WELLTOWER INC. | [8-K](https://www.sec.gov/Archives/edgar/data/766704/000162828026078686/well-20261211.htm) | 其他事件；财务报表和附件 |
 
 ## 最新内部人交易（Form 3/4/144）
 
