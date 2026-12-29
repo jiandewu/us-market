@@ -20,13 +20,13 @@
 
 | 指标 | FRED | 频率 | 最新日期 | 最新值 | 前值 |
 |---|---|---|---|---|---|
-| 联邦基金有效利率 | [DFF](https://fred.stlouisfed.org/series/DFF) | 日 | 2026-12-22 | 4.14 | 4.14 |
-| 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-12-22 | 4.85 | 4.86 |
-| 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-12-22 | 5.02 | 5.02 |
-| 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-12-24 | 0.19 | 0.17 |
+| 联邦基金有效利率 | [DFF](https://fred.stlouisfed.org/series/DFF) | 日 | 2026-12-25 | 4.14 | 4.14 |
+| 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-12-24 | 4.85 | 4.86 |
+| 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-12-24 | 5.04 | 5.03 |
+| 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-12-28 | 0.19 | 0.19 |
 | VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-24 | 14.82 | 15.68 |
 | WTI 原油价格 | [DCOILWTICO](https://fred.stlouisfed.org/series/DCOILWTICO) | 日 | 2026-12-22 | 86.64 | 84.47 |
-| 广义美元指数 | [DTWEXBGS](https://fred.stlouisfed.org/series/DTWEXBGS) | 日 | 2026-12-18 | 125.8799 | 125.7824 |
+| 广义美元指数 | [DTWEXBGS](https://fred.stlouisfed.org/series/DTWEXBGS) | 日 | 2026-12-24 | 125.3748 | 125.7082 |
 | 首次申请失业救济人数 | [ICSA](https://fred.stlouisfed.org/series/ICSA) | 周 | 2026-12-19 | 181000 | 181000 |
 | 30 年期房贷利率 | [MORTGAGE30US](https://fred.stlouisfed.org/series/MORTGAGE30US) | 周 | 2026-12-24 | 7.21 | 7.15 |
 | CPI | [CPIAUCSL](https://fred.stlouisfed.org/series/CPIAUCSL) | 月 | 2026-11-01 | 337.196 | 337.476 |
@@ -67,6 +67,13 @@
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-28 18:31 | INTU | INTUIT INC. | [4](https://www.sec.gov/Archives/edgar/data/896878/000162828026081334/xslF345X06/wk-form4_1798500669.xml) | 内部人交易 |
+| 2026-12-28 16:47 | NVDA | NVIDIA CORP | [4](https://www.sec.gov/Archives/edgar/data/1045810/000121988826000004/xslF345X06/wk-form4_1798494426.xml) | 内部人交易 |
+| 2026-12-28 16:46 | NVDA | NVIDIA CORP | [4](https://www.sec.gov/Archives/edgar/data/1045810/000119764926000017/xslF345X06/wk-form4_1798494380.xml) | 内部人交易 |
+| 2026-12-28 16:04 | META | Meta Platforms, Inc. | [144](https://www.sec.gov/Archives/edgar/data/1326801/000192109426001371/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
+| 2026-12-28 13:27 | CAT | CATERPILLAR INC | [4](https://www.sec.gov/Archives/edgar/data/18230/000110465926140912/xslF345X06/tm2632801-3_4seq1.xml) | 内部人交易 |
+| 2026-12-28 13:26 | CAT | CATERPILLAR INC | [4](https://www.sec.gov/Archives/edgar/data/18230/000110465926140911/xslF345X06/tm2632801-2_4seq1.xml) | 内部人交易 |
+| 2026-12-28 13:23 | CAT | CATERPILLAR INC | [4](https://www.sec.gov/Archives/edgar/data/18230/000110465926140909/xslF345X06/tm2632801-1_4seq1.xml) | 内部人交易 |
 | 2026-12-28 08:55 | INTU | INTUIT INC. | [144](https://www.sec.gov/Archives/edgar/data/896878/000195004726012650/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
 | 2026-12-28 06:10 | MS | MORGAN STANLEY | [4](https://www.sec.gov/Archives/edgar/data/895421/000119312526509125/xslF345X06/ownership.xml) | 内部人交易 |
 | 2026-12-28 06:01 | TSM | TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD | [4](https://www.sec.gov/Archives/edgar/data/1046179/000104617926000886/xslF345X06/wk-form4_1798455682.xml) | 内部人交易 |
@@ -75,10 +82,3 @@
 | 2026-12-23 18:49 | MU | MICRON TECHNOLOGY INC | [4](https://www.sec.gov/Archives/edgar/data/723125/000135411626000004/xslF345X06/primarydocument.xml) | 内部人交易 |
 | 2026-12-23 18:37 | META | Meta Platforms, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1326801/000095010326019780/xslF345X06/ownership.xml) | 内部人交易 |
 | 2026-12-23 18:33 | AVGO | Broadcom Inc. | [4](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000102/xslF345X06/wk-form4_1798068837.xml) | 内部人交易 |
-| 2026-12-23 18:31 | AAPL | Apple Inc. | [4](https://www.sec.gov/Archives/edgar/data/320193/000114036126049485/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-23 18:27 | AVGO | Broadcom Inc. | [4](https://www.sec.gov/Archives/edgar/data/1730168/000160842526000004/xslF345X06/wk-form4_1798068457.xml) | 内部人交易 |
-| 2026-12-23 18:22 | AVGO | Broadcom Inc. | [4](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000100/xslF345X06/wk-form4_1798068148.xml) | 内部人交易 |
-| 2026-12-23 17:25 | CRM | Salesforce, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000274/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-23 17:21 | CRM | Salesforce, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000272/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-23 17:12 | CRM | Salesforce, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000270/xslF345X06/form4.xml) | 内部人交易 |
-| 2026-12-23 17:10 | CRM | Salesforce, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000268/xslF345X06/form4.xml) | 内部人交易 |
