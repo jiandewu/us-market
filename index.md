@@ -4,19 +4,19 @@
 
 ## 每日要闻
 
-2026-12-28，完整列表见 [news/news_digest.md](news/news_digest.md)。
+2026-12-29，完整列表见 [news/news_digest.md](news/news_digest.md)。
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
-| 1 | [美军突袭古巴引发地缘震荡 美股周一收跌资金流向防守板块](news/2026/2026-12-28.md#news-1) | [Yahoo Finance](https://www.kiplinger.com/investing/stocks/stocks-end-lower-after-us-attacks-cuba-stock-market-today?.tsrc=rss) | 2026-12-28 16:11 | 利空 | DIA QQQ SPY |
-| 2 | [特朗普表态将允许AI芯片出口管制法案生效](news/2026/2026-12-28.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html) | 2026-12-28 09:21 | 利空 | AMD MU NVDA QQQ |
-| 3 | [特朗普抨击美联储为“最大敌人”呼吁降息](news/2026/2026-12-28.md#news-3) | [CNBC Top News](https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html) | 2026-12-28 09:33 | 不确定 | DIA QQQ SPY |
-| 4 | [联合健康主动发起要约收购手术护理提供商](news/2026/2026-12-28.md#news-4) | [Yahoo Finance](https://finance.yahoo.com/healthcare/articles/unitedhealth-group-unh-made-unsolicited-200659936.html?.tsrc=rss) | 2026-12-28 15:06 | 中性 | SPY UNH |
-| 5 | [特斯拉纯电重卡Semi启动交付商业化提速](news/2026/2026-12-28.md#news-5) | [Yahoo Finance](https://washingtonpost.com/technology/2026/12/22/elon-musk-is-ready-transform-trucking-will-it-work/?.tsrc=rss) | 2026-12-28 16:12 | 利好 | QQQ TSLA |
+| 1 | [谷歌Gemini遭网络攻击引发科技股抛售 标普与纳指创一周最大跌幅](news/2026/2026-12-29.md#news-1) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-most-in-a-week-after-cyberattack-targets-google-s-gemini-nvda-goog-sbux-spcx-coin-in-focus/cNdDIwbRafX?.tsrc=rss) | 2026-12-29 17:53 | 利空 | GOOG GOOGL NVDA QQQ SPY |
+| 2 | [美联储即将公布会议纪要 市场静待2027年加息与政策路径线索](news/2026/2026-12-29.md#news-2) | [Yahoo Finance](https://www.fool.com/investing/2026/12/29/wednesdays-fed-minutes-could-set-the-tone-for-the-stock-market-heading-into-2027/?.tsrc=rss) | 2026-12-29 20:20 | 中性 | DIA QQQ SPY |
+| 3 | [英伟达面临竞争加剧 科技巨头转向自研芯片与AMD替代方案](news/2026/2026-12-29.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html?.tsrc=rss) | 2026-12-29 16:30 | 利空 | AMD GOOG GOOGL NVDA |
+| 4 | [美光科技连跌七日 供需预期引发半导体板块调整](news/2026/2026-12-29.md#news-4) | [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/micron-technology-mu-keeps-declining-023837921.html?.tsrc=rss) | 2026-12-29 21:38 | 利空 | AMD MU NVDA |
+| 5 | [特斯拉第四季度交付量预计同比增长15% 环比或略有下滑](news/2026/2026-12-29.md#news-5) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/tesla-q4-deliveries-forecast-to-rise-15-yo-y-despite-slight-sequential-dip/cNdy0v5RafW?.tsrc=rss) | 2026-12-29 19:17 | 中性 | QQQ TSLA |
 
 ## 宏观数据
 
-**AI 解读（2026-12-28）**：最新发布的12月24日芝加哥期权交易所波动率指数（VIX）为14.82，较前值的15.68下降0.86点（降幅5.48%）。该读数反映出圣诞假期前市场恐慌情绪曾处于相对低位，但今日突发的地缘袭击与出口管制正给平稳的低波动环境带来新考验。
+**AI 解读（2026-12-29）**：最新公布的宏观数据显示，截至2026年12月28日，联邦基金有效利率维持在4.14%不变，10年期与2年期美债收益率分别保持在5.04%和4.85%。12月29日的10年减2年期美债利差扩宽3个基点至0.22%，而12月28日的VIX波动率指数上涨4.12%至15.43，反映出市场避险情绪有所升温。在利率水平居高不下与波动率回升的背景下，美股大盘持续承压。
 
 | 指标 | FRED | 频率 | 最新日期 | 最新值 | 前值 |
 |---|---|---|---|---|---|
