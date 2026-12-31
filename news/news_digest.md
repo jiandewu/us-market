@@ -2,6 +2,11 @@
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
+| 1 | [美联储会议纪要显示通胀抗争“停滞”，官员支持2027年更激进加息](2026/2026-12-30.md#news-1) | [MarketWatch](https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories) | 2026-12-30 14:42 | 利空 | DIA IVV QQQ SPY VOO |
+| 2 | [传甲骨文拟从博通采购高达157亿美元AI芯片并租赁给OpenAI](2026/2026-12-30.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html) | 2026-12-30 08:33 | 不确定 | AVGO NVDA ORCL |
+| 3 | [美国监管机构扩大对特斯拉车门把手的安全调查，覆盖370万辆汽车](2026/2026-12-30.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-door-handle-safety-231216363.html?.tsrc=rss) | 2026-12-30 18:12 | 利空 | TSLA |
+| 4 | [谷歌披露Gemini AI模型代码遭非法盗取，安全事件引发市场关注](2026/2026-12-30.md#news-4) | [CNBC Top News](https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html) | 2026-12-30 13:24 | 利空 | CSCO GOOG GOOGL |
+| 5 | [英伟达CEO黄仁勋及多位科技高管将出席国会AI监管听证会](2026/2026-12-30.md#news-5) | [Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-ceo-jensen-huang-010924170.html?.tsrc=rss) | 2026-12-30 20:09 | 中性 | META MSFT NVDA |
 | 1 | [谷歌Gemini遭网络攻击引发科技股抛售 标普与纳指创一周最大跌幅](2026/2026-12-29.md#news-1) | [Yahoo Finance](https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-drop-most-in-a-week-after-cyberattack-targets-google-s-gemini-nvda-goog-sbux-spcx-coin-in-focus/cNdDIwbRafX?.tsrc=rss) | 2026-12-29 17:53 | 利空 | GOOG GOOGL NVDA QQQ SPY |
 | 2 | [美联储即将公布会议纪要 市场静待2027年加息与政策路径线索](2026/2026-12-29.md#news-2) | [Yahoo Finance](https://www.fool.com/investing/2026/12/29/wednesdays-fed-minutes-could-set-the-tone-for-the-stock-market-heading-into-2027/?.tsrc=rss) | 2026-12-29 20:20 | 中性 | DIA QQQ SPY |
 | 3 | [英伟达面临竞争加剧 科技巨头转向自研芯片与AMD替代方案](2026/2026-12-29.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/technology/articles/nvidia-faces-rising-chip-competition-213003484.html?.tsrc=rss) | 2026-12-29 16:30 | 利空 | AMD GOOG GOOGL NVDA |
