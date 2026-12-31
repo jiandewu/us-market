@@ -24,10 +24,10 @@
 | 2 年期美债收益率 | [DGS2](https://fred.stlouisfed.org/series/DGS2) | 日 | 2026-12-29 | 4.85 | 4.85 |
 | 10 年期美债收益率 | [DGS10](https://fred.stlouisfed.org/series/DGS10) | 日 | 2026-12-29 | 5.07 | 5.04 |
 | 10 年减 2 年期利差 | [T10Y2Y](https://fred.stlouisfed.org/series/T10Y2Y) | 日 | 2026-12-30 | 0.23 | 0.22 |
-| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-29 | 15.55 | 15.43 |
+| VIX 波动率指数 | [VIXCLS](https://fred.stlouisfed.org/series/VIXCLS) | 日 | 2026-12-30 | 16.82 | 15.55 |
 | WTI 原油价格 | [DCOILWTICO](https://fred.stlouisfed.org/series/DCOILWTICO) | 日 | 2026-12-29 | 80.90 | 82.42 |
 | 广义美元指数 | [DTWEXBGS](https://fred.stlouisfed.org/series/DTWEXBGS) | 日 | 2026-12-24 | 125.3748 | 125.7082 |
-| 首次申请失业救济人数 | [ICSA](https://fred.stlouisfed.org/series/ICSA) | 周 | 2026-12-19 | 181000 | 181000 |
+| 首次申请失业救济人数 | [ICSA](https://fred.stlouisfed.org/series/ICSA) | 周 | 2026-12-26 | 188000 | 182000 |
 | 30 年期房贷利率 | [MORTGAGE30US](https://fred.stlouisfed.org/series/MORTGAGE30US) | 周 | 2026-12-24 | 7.21 | 7.15 |
 | CPI | [CPIAUCSL](https://fred.stlouisfed.org/series/CPIAUCSL) | 月 | 2026-11-01 | 337.196 | 337.476 |
 | 核心 CPI | [CPILFESL](https://fred.stlouisfed.org/series/CPILFESL) | 月 | 2026-11-01 | 340.732 | 339.900 |
@@ -67,6 +67,7 @@
 
 | 美东时间 | 代码 | 公司 | 类型 | 说明 |
 |---|---|---|---|---|
+| 2026-12-31 08:31 | MCD | MCDONALDS CORP | [4](https://www.sec.gov/Archives/edgar/data/63908/000196294426000011/xslF345X06/form4.xml) | 内部人交易 |
 | 2026-12-30 21:45 | SPCX | SPACE EXPLORATION TECHNOLOGIES CORP | [4](https://www.sec.gov/Archives/edgar/data/1181412/000110465926141783/xslF345X06/tm2632913-1_4seq1.xml) | 内部人交易 |
 | 2026-12-30 18:46 | META | Meta Platforms, Inc. | [4](https://www.sec.gov/Archives/edgar/data/1326801/000095010326020033/xslF345X06/ownership.xml) | 内部人交易 |
 | 2026-12-30 18:30 | AAPL | Apple Inc. | [4](https://www.sec.gov/Archives/edgar/data/320193/000114036126049908/xslF345X06/form4.xml) | 内部人交易 |
@@ -81,4 +82,3 @@
 | 2026-12-29 16:16 | WMT | Walmart Inc. | [144](https://www.sec.gov/Archives/edgar/data/104169/000195004726012705/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
 | 2026-12-29 16:11 | WELL | WELLTOWER INC. | [4](https://www.sec.gov/Archives/edgar/data/766704/000119312526513463/xslF345X06/ownership.xml) | 内部人交易 |
 | 2026-12-29 15:54 | MU | MICRON TECHNOLOGY INC | [144](https://www.sec.gov/Archives/edgar/data/723125/000195917326009007/xsl144X01/primary_doc.xml) | 拟出售受限股票 |
-| 2026-12-28 18:31 | INTU | INTUIT INC. | [4](https://www.sec.gov/Archives/edgar/data/896878/000162828026081334/xslF345X06/wk-form4_1798500669.xml) | 内部人交易 |
