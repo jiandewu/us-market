@@ -32,9 +32,9 @@
    "id": "DGS10",
    "name": "10 年期美债收益率",
    "unit": "%",
-   "date": "2026-12-29",
-   "value": 5.07,
-   "previous": 5.04
+   "date": "2026-12-30",
+   "value": 5.06,
+   "previous": 5.07
   },
   {
    "id": "DCOILWTICO",
@@ -48,9 +48,9 @@
    "id": "MORTGAGE30US",
    "name": "30 年期房贷利率",
    "unit": "%",
-   "date": "2026-12-24",
-   "value": 7.21,
-   "previous": 7.15
+   "date": "2026-12-31",
+   "value": 7.25,
+   "previous": 7.21
   }
  ]
 }
