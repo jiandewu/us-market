@@ -1,22 +1,22 @@
 {
- "date": "2026-12-30",
- "updated": "2026-12-31T03:55:33+00:00",
- "summary": "美联储12月会议纪要释放鹰派信号，官员支持在2027年进一步加息，导致美股三大股指承压下行。与此同时，科技巨头面临监管与供应链变动，Oracle被传拟采购博通定制芯片以减少对英伟达依赖，特斯拉受安全调查扩大拖累，大盘整体情绪偏向谨慎。",
+ "date": "2026-12-31",
+ "updated": "2027-01-01T04:00:53+00:00",
+ "summary": "",
  "items": [
   {
-   "title": "美联储会议纪要显示通胀抗争“停滞”，官员支持2027年更激进加息",
-   "impact": "利空",
-   "url": "news/2026/2026-12-30.html#news-1"
-  },
-  {
-   "title": "传甲骨文拟从博通采购高达157亿美元AI芯片并租赁给OpenAI",
+   "title": "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins",
    "impact": "不确定",
-   "url": "news/2026/2026-12-30.html#news-2"
+   "url": "news/2026/2026-12-31.html#news-1"
   },
   {
-   "title": "美国监管机构扩大对特斯拉车门把手的安全调查，覆盖370万辆汽车",
-   "impact": "利空",
-   "url": "news/2026/2026-12-30.html#news-3"
+   "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
+   "impact": "不确定",
+   "url": "news/2026/2026-12-31.html#news-2"
+  },
+  {
+   "title": "Can the S&P 500 (SPX) Hit 8,800 in 2027? Here’s Why Evercore Sees Growth Stocks and NVDA Leading",
+   "impact": "不确定",
+   "url": "news/2026/2026-12-31.html#news-3"
   }
  ],
  "macro": [

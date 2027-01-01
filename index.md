@@ -4,15 +4,15 @@
 
 ## 每日要闻
 
-2026-12-30，完整列表见 [news/news_digest.md](news/news_digest.md)。
+2026-12-31，完整列表见 [news/news_digest.md](news/news_digest.md)。
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
-| 1 | [美联储会议纪要显示通胀抗争“停滞”，官员支持2027年更激进加息](news/2026/2026-12-30.md#news-1) | [MarketWatch](https://www.marketwatch.com/story/how-far-is-the-fed-willing-to-go-to-smother-inflation-meeting-minutes-may-offer-more-clues-about-the-december-vote-and-the-next-one-494a11a5?mod=mw_rss_topstories) | 2026-12-30 14:42 | 利空 | DIA IVV QQQ SPY VOO |
-| 2 | [传甲骨文拟从博通采购高达157亿美元AI芯片并租赁给OpenAI](news/2026/2026-12-30.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html) | 2026-12-30 08:33 | 不确定 | AVGO NVDA ORCL |
-| 3 | [美国监管机构扩大对特斯拉车门把手的安全调查，覆盖370万辆汽车](news/2026/2026-12-30.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-door-handle-safety-231216363.html?.tsrc=rss) | 2026-12-30 18:12 | 利空 | TSLA |
-| 4 | [谷歌披露Gemini AI模型代码遭非法盗取，安全事件引发市场关注](news/2026/2026-12-30.md#news-4) | [CNBC Top News](https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html) | 2026-12-30 13:24 | 利空 | CSCO GOOG GOOGL |
-| 5 | [英伟达CEO黄仁勋及多位科技高管将出席国会AI监管听证会](news/2026/2026-12-30.md#news-5) | [Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/nvidia-nvda-ceo-jensen-huang-010924170.html?.tsrc=rss) | 2026-12-30 20:09 | 中性 | META MSFT NVDA |
+| 1 | [Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins](news/2026/2026-12-31.md#news-1) | [Yahoo Finance](https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-jetblue-falls-13-as-oil-spike-squeezes-airline-margins/?.tsrc=rss) | 2026-12-31 18:19 | 不确定 |  |
+| 2 | [This Boring Dollar Fund Beat the S&P 500 in 2026](news/2026/2026-12-31.md#news-2) | [Yahoo Finance](https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/?.tsrc=rss) | 2026-12-31 13:02 | 不确定 |  |
+| 3 | [Can the S&P 500 (SPX) Hit 8,800 in 2027? Here’s Why Evercore Sees Growth Stocks and NVDA Leading](news/2026/2026-12-31.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/news/p-500-spx-hit-8-163742007.html?.tsrc=rss) | 2026-12-31 11:37 | 不确定 | NVDA |
+| 4 | [The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%](news/2026/2026-12-31.md#news-4) | [Yahoo Finance](https://247wallst.com/investing/2026/12/31/the-fed-now-lists-an-ai-spending-pullback-as-a-risk-to-the-economy-and-nvidia-stock-is-down-27/?.tsrc=rss) | 2026-12-31 12:32 | 不确定 | NOW |
+| 5 | [Your S&P 500 Index Fund Doesn't Own SpaceX or Anthropic. Here's My Estimate of the Cost So Far on Every $10,000.](news/2026/2026-12-31.md#news-5) | [Yahoo Finance](https://www.fool.com/investing/2026/12/31/your-s-and-p-500-index-fund-doesn-t-own-spacex-or-anthropic-here-s-my-estimate-of-the-cost-so-far-on-every-usd10-000/?.tsrc=rss) | 2026-12-31 17:53 | 不确定 | COST |
 
 ## 宏观数据
 
