@@ -1,22 +1,22 @@
 {
- "date": "2026-12-31",
- "updated": "2027-01-01T04:00:53+00:00",
- "summary": "",
+ "date": "2027-01-01",
+ "updated": "2027-01-02T05:55:29+00:00",
+ "summary": "新年伊始地缘局势急剧升温，美军对伊朗实施空袭引发原油离岸价格飙升，加剧了市场对通胀与供应链的担忧。贸易端特朗普对加拿大汽车及精炼铜加征高额关税，进一步推升滞胀风险。科技巨头面临定制芯片融资竞赛与更严厉的AI监管落地，大盘短期承压。",
  "items": [
   {
-   "title": "Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins",
-   "impact": "不确定",
-   "url": "news/2026/2026-12-31.html#news-1"
+   "title": "特朗普证实美军对伊朗实施空袭，原油价格大涨",
+   "impact": "利空",
+   "url": "news/2027/2027-01-01.html#news-1"
   },
   {
-   "title": "This Boring Dollar Fund Beat the S&P 500 in 2026",
-   "impact": "不确定",
-   "url": "news/2026/2026-12-31.html#news-2"
+   "title": "特朗普将加拿大汽车进口关税上调至35%",
+   "impact": "利空",
+   "url": "news/2027/2027-01-01.html#news-2"
   },
   {
-   "title": "Can the S&P 500 (SPX) Hit 8,800 in 2027? Here’s Why Evercore Sees Growth Stocks and NVDA Leading",
-   "impact": "不确定",
-   "url": "news/2026/2026-12-31.html#news-3"
+   "title": "特朗普加征15%精炼铜关税，铜价创近一年半最大单日涨幅",
+   "impact": "利空",
+   "url": "news/2027/2027-01-01.html#news-3"
   }
  ],
  "macro": [

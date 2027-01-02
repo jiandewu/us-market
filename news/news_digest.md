@@ -2,6 +2,11 @@
 
 | Rank | Title (ZH) | Source | Published (ET) | Impact | Related Symbols |
 |---|---|---|---|---|---|
+| 1 | [特朗普证实美军对伊朗实施空袭，原油价格大涨](2027/2027-01-01.md#news-1) | [CNBC Top News](https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html) | 2027-01-01 20:47 | 利空 | CVX DIA QQQ SPY XOM |
+| 2 | [特朗普将加拿大汽车进口关税上调至35%](2027/2027-01-01.md#news-2) | [CNBC Top News](https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html) | 2026-12-31 18:22 | 利空 | DIA SPY TSLA |
+| 3 | [特朗普加征15%精炼铜关税，铜价创近一年半最大单日涨幅](2027/2027-01-01.md#news-3) | [CNBC Top News](https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html) | 2026-12-31 14:21 | 利空 | CAT GE SPY |
+| 4 | [博通与甲骨文拟提供157亿美元支持OpenAI定制芯片](2027/2027-01-01.md#news-4) | [Yahoo Finance](https://www.thestreet.com/technology/oracle-and-broadcom-line-up-15-7-billion-bet-on-openai?.tsrc=rss) | 2027-01-01 13:32 | 中性 | AVGO NVDA ORCL QQQ |
+| 5 | [纽约州AI安全法规RAISE法案正式生效，巨头面临严格报告要求](2027/2027-01-01.md#news-5) | [CNBC Top News](https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html) | 2027-01-01 12:22 | 利空 | GOOG GOOGL META MSFT QQQ |
 | 1 | [Stock Market Today, Dec. 31: JetBlue Falls 13% as Oil Spike Squeezes Airline Margins](2026/2026-12-31.md#news-1) | [Yahoo Finance](https://www.fool.com/coverage/stock-market-today/2026/12/31/stock-market-today-dec-31-jetblue-falls-13-as-oil-spike-squeezes-airline-margins/?.tsrc=rss) | 2026-12-31 18:19 | 不确定 |  |
 | 2 | [This Boring Dollar Fund Beat the S&P 500 in 2026](2026/2026-12-31.md#news-2) | [Yahoo Finance](https://247wallst.com/investing/2026/12/31/this-boring-dollar-fund-beat-the-sp-500-in-2026/?.tsrc=rss) | 2026-12-31 13:02 | 不确定 |  |
 | 3 | [Can the S&P 500 (SPX) Hit 8,800 in 2027? Here’s Why Evercore Sees Growth Stocks and NVDA Leading](2026/2026-12-31.md#news-3) | [Yahoo Finance](https://finance.yahoo.com/news/p-500-spx-hit-8-163742007.html?.tsrc=rss) | 2026-12-31 11:37 | 不确定 | NVDA |
